@@ -2286,3 +2286,7 @@ a.article-card { text-decoration: none; color: inherit; }
 .footer-soc a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); color: var(--ink-dim); transition: color 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease); }
 .footer-soc a:hover { color: #111; background: var(--brass); border-color: var(--brass); }
 .footer-soc svg { width: 19px; height: 19px; }
+
+/* "Website by Ship to Live": show it's a link */
+.footer-credit a { color: var(--brass); text-decoration: underline; text-decoration-color: rgba(201, 165, 103, 0.45); text-underline-offset: 3px; transition: color 0.2s var(--ease); }
+.footer-credit a:hover { color: var(--brass-bright, var(--brass)); text-decoration-color: currentColor; }
