@@ -222,6 +222,8 @@ function ContactPage({ lang, go }) {
                 {[
                   [lang==="en"?"Phone":"電話", D4.agent.phone, lang==="en"?"Direct line, 9am – 7pm PT":"直線，太平洋時間 9 - 19 時", "tel:" + D4.agent.phone.replace(/[^0-9+]/g, "")],
                   [lang==="en"?"Email":"電子郵件", D4.agent.email, lang==="en"?"Replies within one business day":"一個工作日內回覆", "mailto:" + D4.agent.email],
+                  ["LINE", lang==="en"?"Add Jean on LINE":"加 Jean 的 LINE", lang==="en"?"Tap to open LINE, or scan the code below":"點一下開啟 LINE，或掃描下方 QR code", D4.agent.line],
+                  ["WeChat", lang==="en"?"Scan to add Jean":"掃碼加 Jean 好友", lang==="en"?"Open WeChat and scan the code below":"打開微信掃描下方 QR code", null],
                   [lang==="en"?"Office":"辦公室", "9888 Carroll Centre Rd, Ste 200", "San Diego, California 92126", "https://maps.google.com/?q=9888+Carroll+Centre+Rd+Ste+200+San+Diego+CA+92126"],
                   [lang==="en"?"Languages":"語言", "English · 中文 · 台語", lang==="en"?"All documents reviewable in either language":"所有檔案支援中英雙語審閱", null],
                 ].map(([k, v, d, href]) => (
@@ -235,6 +237,18 @@ function ContactPage({ lang, go }) {
                     <div style={{ color:'var(--ink-dim)', fontSize: 14, marginTop: 4 }}>{d}</div>
                   </div>
                 ))}
+
+                {/* LINE and WeChat: scan from a phone camera (LINE) or inside WeChat (WeChat has no web link). */}
+                <div className="contact-im">
+                  <figure>
+                    <a href={D4.agent.line} target="_blank" rel="noopener noreferrer"><img loading="lazy" src={D4.agent.lineQr} alt={lang==="en"?"LINE QR code to add Jean Riley":"加 Jean Riley LINE 好友的 QR code"} width="150" height="150" /></a>
+                    <figcaption>LINE</figcaption>
+                  </figure>
+                  <figure>
+                    <img loading="lazy" src={D4.agent.wechatQr} alt={lang==="en"?"WeChat QR code to add Jean Riley":"加 Jean Riley 微信好友的 QR code"} width="150" height="203" />
+                    <figcaption>{lang==="en"?"WeChat":"微信 WeChat"}</figcaption>
+                  </figure>
+                </div>
 
                 {/* Scan-to-save digital card. The QR encodes the /card page, which
                     serves a vCard — so a phone camera gets Jean into contacts in

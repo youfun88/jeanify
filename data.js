@@ -12,6 +12,9 @@ window.JR_DATA = {
     youtube: "https://www.youtube.com/@soldbyjean",
     youtubeHandle: "@soldbyjean",
     zillow: "https://www.zillow.com/profile/JeanSD",
+    line: "https://line.me/ti/p/rgReXM2fJe",
+    lineQr: "uploads/jean-line-qr.jpg",
+    wechatQr: "uploads/jean-wechat-qr.png",
     totalSold: "200+",
   },
 

@@ -156,6 +156,14 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
         <span class="card-row-k">Email</span>
         <span class="card-row-v">${esc(AGENT.email)}</span>
       </a>
+      <a class="card-row" href="https://line.me/ti/p/rgReXM2fJe" target="_blank" rel="noopener noreferrer">
+        <span class="card-row-k">LINE</span>
+        <span class="card-row-v">Add Jean on LINE</span>
+      </a>
+      <a class="card-row" href="../uploads/jean-wechat-qr.png" target="_blank" rel="noopener noreferrer">
+        <span class="card-row-k">WeChat</span>
+        <span class="card-row-v">Scan to add Jean</span>
+      </a>
       <a class="card-row" href="${mapUrl}" target="_blank" rel="noopener noreferrer">
         <span class="card-row-k">Office</span>
         <span class="card-row-v">${esc(AGENT.street)}<br />${AGENT.city}, ${AGENT.region} ${AGENT.postal}</span>

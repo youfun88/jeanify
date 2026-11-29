@@ -2243,3 +2243,9 @@ a.article-card { text-decoration: none; color: inherit; }
   .process { grid-template-columns: 1fr; }
   .hero-credit { font-size: 12px; bottom: 10px; right: 12px; }
 }
+
+/* LINE and WeChat QR codes on the contact page */
+.contact-im { display: flex; gap: 24px; flex-wrap: wrap; }
+.contact-im figure { margin: 0; text-align: center; }
+.contact-im img { display: block; width: 150px; height: auto; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.contact-im figcaption { margin-top: 8px; font-size: 13px; color: var(--ink-dim); letter-spacing: 0.04em; }
