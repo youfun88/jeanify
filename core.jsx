@@ -269,6 +269,8 @@ function Nav({ route, go, lang, setLang }) {
           <a className="nav-contact" href={(lang === "zh" ? "/zh" : "") + "/contact/#reach"}>{lang === "zh" ? "聯絡 Jean" : "Contact Jean"}</a>
           <LangToggle route={route} go={go} lang={lang} setLang={setLang} />
         </div>
+        {/* Phones and tablets: the top bar collapses, so 聯絡 Jean floats at the bottom right instead. Same text, so admin counts it the same way. */}
+        <a className="nav-contact-fab" href={(lang === "zh" ? "/zh" : "") + "/contact/#reach"}>{lang === "zh" ? "聯絡 Jean" : "Contact Jean"}</a>
         <button
           type="button"
           className={"nav-burger" + (open ? " open" : "")}

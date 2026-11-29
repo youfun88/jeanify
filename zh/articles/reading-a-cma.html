@@ -2087,6 +2087,15 @@ transition: background 0.2s var(--ease);
 }
 .nav-contact:hover { background: var(--brass-bright, var(--brass)); }
 @media (min-width: 1025px) and (max-width: 1260px) { .nav-contact { padding: 6px 12px; font-size: 13px; } }
+.nav-contact-fab { display: none; }
+@media (max-width: 1024px) {
+.nav-contact-fab {
+display: inline-flex; align-items: center; position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom));
+z-index: 90; padding: 12px 20px; border-radius: 999px; text-decoration: none; white-space: nowrap;
+font-size: 15px; font-weight: 600; letter-spacing: 0.04em;
+background: var(--brass); color: #111; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+}
 </style>
 <script type="application/ld+json">
 {
