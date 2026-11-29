@@ -180,6 +180,16 @@ function EstimatorPage({ lang, go }) {
 
 // ---------- CONTACT ----------
 function ContactPage({ lang, go }) {
+  // WeChat has no web link that adds a contact: copy her ID, say so, and show the QR code.
+  const [wcNote, setWcNote] = uS4("");
+  const wechatTap = (e) => {
+    e.preventDefault();
+    const id = D4.agent.wechatId;
+    const done = () => setWcNote(lang==="en" ? "WeChat ID copied: " + id + ". Open WeChat and search it, or scan the code below." : "已複製微信 ID：" + id + "。打開微信搜尋即可，或掃描下方 QR code。");
+    try { navigator.clipboard.writeText(id).then(done, done); } catch (_) { done(); }
+    const qr = document.getElementById("wechat-qr");
+    if (qr) qr.scrollIntoView({ behavior: "smooth", block: "center" });
+  };
   const [status, setStatus] = uS4("idle"); // idle | sending | sent | error
   const [errorMsg, setErrorMsg] = uS4("");
   const onSubmit = async (e) => {
@@ -221,13 +231,13 @@ function ContactPage({ lang, go }) {
                 {/* One tap to chat or call. Each is a link, so admin's 客戶詢問 records which one was used. */}
                 <div className="reach-btns">
                   <a className="reach-btn reach-line" href={D4.agent.line} target="_blank" rel="noopener noreferrer">LINE</a>
-                  <a className="reach-btn reach-wa" href={D4.agent.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                  <a className="reach-btn reach-wechat" href="#wechat-qr" data-stl-contact="WeChat" onClick={wechatTap}>{lang==="en"?"WeChat":"微信"}</a>
                   <a className="reach-btn reach-call" href={"tel:" + D4.agent.phone.replace(/[^0-9+]/g, "")}>{lang==="en"?"Call":"打電話"}</a>
                 </div>
+                {wcNote && <p className="reach-note" role="status">{wcNote}</p>}
                 {/* Phone and email are links — on mobile these are the primary conversion. */}
                 {[
                   ["LINE", lang==="en"?"Add Jean on LINE":"加 Jean 的 LINE", (lang==="en"?"LINE ID: ":"LINE ID：") + D4.agent.lineId + (lang==="en"?" · or scan the code below":" · 或掃描下方 QR code"), D4.agent.line],
-                  ["WhatsApp", lang==="en"?"Message Jean on WhatsApp":"用 WhatsApp 傳訊息給 Jean", "+1 (858) 598-3888", D4.agent.whatsapp],
                   ["WeChat", (lang==="en"?"WeChat ID: ":"微信 ID：") + D4.agent.wechatId, lang==="en"?"Search the ID in WeChat, or scan the code below":"在微信搜尋 ID，或掃描下方 QR code", null],
                   [lang==="en"?"Phone":"電話", D4.agent.phone, lang==="en"?"Direct line, 9am – 7pm PT":"直線，太平洋時間 9 - 19 時", "tel:" + D4.agent.phone.replace(/[^0-9+]/g, "")],
                   [lang==="en"?"Email":"電子郵件", D4.agent.email, lang==="en"?"Replies within one business day":"一個工作日內回覆", "mailto:" + D4.agent.email],
@@ -251,7 +261,7 @@ function ContactPage({ lang, go }) {
                     <a href={D4.agent.line} target="_blank" rel="noopener noreferrer"><img loading="lazy" src={D4.agent.lineQr} alt={lang==="en"?"LINE QR code to add Jean Riley":"加 Jean Riley LINE 好友的 QR code"} width="150" height="150" /></a>
                     <figcaption>LINE</figcaption>
                   </figure>
-                  <figure>
+                  <figure id="wechat-qr" style={{ scrollMarginTop: 120 }}>
                     <img loading="lazy" src={D4.agent.wechatQr} alt={lang==="en"?"WeChat QR code to add Jean Riley":"加 Jean Riley 微信好友的 QR code"} width="150" height="203" />
                     <figcaption>{lang==="en"?"WeChat":"微信 WeChat"}</figcaption>
                   </figure>

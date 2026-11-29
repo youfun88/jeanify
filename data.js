@@ -15,7 +15,6 @@ window.JR_DATA = {
     line: "https://line.me/ti/p/rgReXM2fJe",
     lineId: "JeanRiley8585983888",
     wechatId: "JeanRiley8585983888",
-    whatsapp: "https://wa.me/18585983888",
     lineQr: "uploads/jean-line-qr.jpg",
     wechatQr: "uploads/jean-wechat-qr.png",
     totalSold: "200+",
