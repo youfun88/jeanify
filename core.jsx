@@ -439,6 +439,7 @@ function Footer({ lang, go }) {
         <div className="footer-bottom">
           <span>© 2026 Jean Riley · {D.agent.license} · {D.agent.brokerage}</span>
           <span>{lang === "en" ? "Equal Housing Opportunity · MLS Member" : "公平住房機會 · MLS 會員"}</span>
+          <span>{lang === "en" ? "Website by " : "網站設計："}<a href={lang === "en" ? "https://www.shiptolive.com/en/" : "https://www.shiptolive.com/"}>{lang === "en" ? "Ship to Live" : "夏裕科技 Ship to Live"}</a></span>
         </div>
       </div>
     </footer>
