@@ -2109,6 +2109,15 @@ background: var(--brass); color: #111; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35
 .footer-soc svg { width: 19px; height: 19px; }
 .footer-credit a { color: var(--brass); text-decoration: underline; text-decoration-color: rgba(201, 165, 103, 0.45); text-underline-offset: 3px; transition: color 0.2s var(--ease); }
 .footer-credit a:hover { color: var(--brass-bright, var(--brass)); text-decoration-color: currentColor; }
+@media (min-width: 1025px) and (max-width: 1440px) {
+.nav-brand-name small { display: none; }
+.nav-links { gap: 22px; margin: 0 20px; }
+.nav-link { font-size: 13px; white-space: nowrap; }
+.nav-right { gap: 14px; }
+}
+@media (min-width: 1025px) and (max-width: 1320px) {
+.nav-phone { display: none; }
+}
 </style>
 <script type="application/ld+json">
 {

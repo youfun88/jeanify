@@ -2290,3 +2290,15 @@ a.article-card { text-decoration: none; color: inherit; }
 /* "Website by Ship to Live": show it's a link */
 .footer-credit a { color: var(--brass); text-decoration: underline; text-decoration-color: rgba(201, 165, 103, 0.45); text-underline-offset: 3px; transition: color 0.2s var(--ease); }
 .footer-credit a:hover { color: var(--brass-bright, var(--brass)); text-decoration-color: currentColor; }
+
+/* Nav fit with the 聯絡 Jean button: keep one line on mid-width laptops (1025–1440px). */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .nav-brand-name small { display: none; }
+  .nav-links { gap: 22px; margin: 0 20px; }
+  .nav-link { font-size: 13px; white-space: nowrap; }
+  .nav-right { gap: 14px; }
+}
+/* The phone number is also on the Contact Jean page and in the footer; drop it where the bar is tight. */
+@media (min-width: 1025px) and (max-width: 1320px) {
+  .nav-phone { display: none; }
+}

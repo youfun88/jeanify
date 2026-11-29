@@ -88,8 +88,8 @@ window.JR_DATA = {
     // Active listings Jean asked to add (Suggestions, 2026-11-21). Only the address and
     // her Zillow listing link are verified; price, beds/baths, size and photos are asked
     // in the /pending Questions box. `url` = the listing's own page.
-    { id: "a1", status: "active", street: "8646 New Salem St Unit 9", area: "San Diego, CA 92126", url: "https://www.zillow.com/homedetails/8646-New-Salem-St-UNIT-9-San-Diego-CA-92126/16788110_zpid/" },
-    { id: "a2", status: "active", street: "12252 Horado Rd", area: "San Diego, CA 92128", url: "https://www.zillow.com/homedetails/12252-Horado-Rd-San-Diego-CA-92128/16743501_zpid/" },
+    { id: "a1", status: "active", street: "8646 New Salem St Unit 9", area: "San Diego, CA 92126", url: "https://www.zillow.com/homedetails/8646-New-Salem-St-UNIT-9-San-Diego-CA-92126/16788110_zpid/" , image: "uploads/house/8646 New Salem St Unit 9.webp" },
+    { id: "a2", status: "active", street: "12252 Horado Rd", area: "San Diego, CA 92128", url: "https://www.zillow.com/homedetails/12252-Horado-Rd-San-Diego-CA-92128/16743501_zpid/" , image: "uploads/house/12252 Horado Rd.webp" },
 
     // Real sold history from Zillow (jean's profile @JeanSD) — closings ≥ $1M
     // Total Zillow-verified sales: 197 (this list is the >$1M subset).
