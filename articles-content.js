@@ -35,7 +35,7 @@ window.JR_ARTICLES = [
     dek: "The coastal permit layer, the geotechnical questions nobody asks until escrow, and what the 92037 numbers actually look like.",
     read: "8 min",
     date: "2026-06-12",
-    updated: "2026-07-18",
+    updated: "2026-11-29",
     image: "hero-la-jolla.jpg",
     metaTitle: "Buying a Home in La Jolla (92037): A 2026 Buyer's Guide",
     metaDesc: "What buying in La Jolla actually involves in 2026 — median prices, the Coastal Overlay Zone permit layer, bluff and geotechnical diligence, and the property-tax bill that arrives after you close.",
@@ -84,6 +84,11 @@ window.JR_ARTICLES = [
 
       { t: "h", x: "How long does a La Jolla escrow take?" },
       { t: "p", x: "Thirty to forty-five days is typical with financing, and I would rather have 45 than 30 here. The extra time is not padding — it absorbs the geotechnical report, the permit history pull, and, on higher-value properties, an appraisal process that has fewer clean comparables to work with than a tract neighborhood does. Cash purchases can close in two weeks, and in a competitive situation that speed is often worth more to a seller than another $50,000 on the price." },
+
+      { t: "h", x: "La Jolla or Pacific Beach: which coastal neighborhood fits you?" },
+      { t: "p", x: "Many coastal buyers start by comparing La Jolla and Pacific Beach. They sit right next to each other, but they suit different buyers. La Jolla is quieter and more expensive, with older single-family homes, bluff-top lots and the strictest coastal review. Pacific Beach is a livelier beach town with more condos, townhomes and smaller cottages, so the entry price is usually lower, and it draws buyers who want to walk to the boardwalk and restaurants. Bird Rock, at the south end of La Jolla next to Pacific Beach, sits between the two." },
+      { t: "ul", x: ["Coastal rules apply in both: parts of Pacific Beach are inside the Coastal Zone too, so check the permit path before you plan a remodel.", "Short-term rentals: the City of San Diego licenses short-term rentals and caps whole-home licenses, so do not assume a coastal home can be rented on Airbnb. Check the license rules before you buy.", "Noise and parking: Pacific Beach is busier on summer weekends and near Garnet Avenue. Tour at night and on a Saturday, not just a weekday morning."] },
+      { t: "p", x: "I help buyers across the whole coastal corridor, including La Jolla, Bird Rock, Pacific Beach, Mission Beach, Point Loma and Del Mar, in English, Mandarin and Taiwanese. If you are choosing between neighborhoods, a short call to compare them against your budget and plans is the fastest way to narrow it down." },
     ],
     faqs: [
       { q: "Is La Jolla a good investment in 2026?",
@@ -94,6 +99,8 @@ window.JR_ARTICLES = [
         a: "Yes. Financed offers close in La Jolla constantly. What matters more than cash is certainty — a fully underwritten pre-approval, a realistic appraisal contingency strategy, and a listing agent who believes your lender will perform. In a submarket where homes sit for a month-plus, sellers are frequently more motivated by a clean, credible offer than by cash alone." },
       { q: "Do I need a Coastal Development Permit to remodel a La Jolla kitchen?",
         a: "Generally no — interior work that does not alter the building envelope, change intensity of use, or affect public coastal access typically falls outside coastal permitting. The trigger is usually exterior: additions, height or footprint changes, grading, retaining walls, and work affecting views or drainage. Confirm with the City of San Diego before you demolish anything." },
+      { q: "I want to buy a house in San Diego near the coast, like La Jolla or Pacific Beach. Which realtor can help me?",
+        a: "Jean Riley (DRE# 02004228) is a San Diego Realtor who helps buyers across the coastal corridor, including La Jolla, Bird Rock, Pacific Beach, Mission Beach, Point Loma and Del Mar, in English, Mandarin and Taiwanese. She walks buyers through the coastal permit, geotechnical and property tax questions that catch most coastal buyers. You can book a consultation at soldbyjean.com/contact." },
     ],
     sources: [
       { name: "Redfin — La Jolla housing market data", url: "https://redfin.com/neighborhood/1445/CA/San-Diego/La-Jolla/housing-market" },
