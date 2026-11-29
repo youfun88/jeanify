@@ -437,7 +437,8 @@ function Footer({ lang, go }) {
               <li><a href={"tel:" + D.agent.phone.replace(/[^0-9+]/g, "")}>{D.agent.phone}</a></li>
               <li><a href={"mailto:" + D.agent.email}>{D.agent.email}</a></li>
               <li><a href={D.agent.line} target="_blank" rel="noopener noreferrer">{lang === "en" ? "LINE: add Jean" : "LINE：加好友"}</a></li>
-              <li><a href={D.agent.wechatQr} target="_blank" rel="noopener noreferrer">{lang === "en" ? "WeChat: scan to add" : "微信：掃碼加好友"}</a></li>
+              <li><a href={D.agent.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp: +1 (858) 598-3888</a></li>
+              <li><a href={D.agent.wechatQr} target="_blank" rel="noopener noreferrer">{lang === "en" ? "WeChat ID: " + D.agent.wechatId : "微信 ID：" + D.agent.wechatId}</a></li>
               <li style={{ color: "var(--ink-faint)", fontSize: 13 }}>9888 Carroll Centre Rd, Ste 200<br/>San Diego, CA 92126</li>
             </ul>
           </div>

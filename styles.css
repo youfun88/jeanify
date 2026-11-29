@@ -2271,3 +2271,11 @@ a.article-card { text-decoration: none; color: inherit; }
     background: var(--brass); color: #111; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
   }
 }
+
+/* Contact: one-tap LINE / WhatsApp / Call */
+.reach-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.reach-btn { flex: 1 1 140px; display: inline-flex; justify-content: center; align-items: center; min-height: 52px; padding: 0 20px; border-radius: 999px; font-size: 16px; font-weight: 700; letter-spacing: 0.04em; text-decoration: none; color: #fff; }
+.reach-line { background: #06c755; }
+.reach-wa { background: #25d366; color: #0b2e13; }
+.reach-call { background: var(--brass); color: #111; }
+.reach-btn:hover { filter: brightness(1.08); }
