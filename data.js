@@ -14,7 +14,7 @@ window.JR_DATA = {
     zillow: "https://www.zillow.com/profile/JeanSD",
     line: "https://line.me/ti/p/rgReXM2fJe",
     lineId: "JeanRiley8585983888",
-    wechatId: "JeanRiley8585983888",
+    wechatId: "SoldByJean",
     lineQr: "uploads/jean-line-qr.jpg",
     wechatQr: "uploads/jean-wechat-qr.png",
     totalSold: "200+",

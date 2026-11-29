@@ -162,7 +162,7 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
       </a>
       <a class="card-row" href="../uploads/jean-wechat-qr.png" target="_blank" rel="noopener noreferrer">
         <span class="card-row-k">WeChat</span>
-        <span class="card-row-v">ID: JeanRiley8585983888</span>
+        <span class="card-row-v">ID: SoldByJean</span>
       </a>
       <a class="card-row" href="${mapUrl}" target="_blank" rel="noopener noreferrer">
         <span class="card-row-k">Office</span>
