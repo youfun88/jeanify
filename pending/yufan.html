@@ -99,7 +99,7 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </script>
 <h1>Developer review · SEO / AEO / GEO</h1>
 <p>Search and AI-visibility changes for Yufan to approve: titles, descriptions, schema, internal links, llms.txt, sitemap, keywords. Content changes go to Jean at <a href="/pending/">/pending</a>. Not linked from the site and not indexed. The GX10 job applies approved changes at its next run (once a day).</p>
-<p class="updated">Updated 2026-11-28.</p>
+<p class="updated">Updated 2026-11-30.</p>
 
 <!-- review-ui (/pending/review-ui.js + .css, shared by /pending and /pending/yufan):
   - Language: an EN / 中文 switch shows one language. Write every explanation, note, label and question twice, each in
@@ -130,7 +130,25 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </div>
 -->
 <h2>Waiting for approval</h2>
-<p class="empty">Nothing yet.</p>
+<div class="item" data-item="[Yufan] Seller Guide: English title says how to sell a house in San Diego" data-type="setting" data-page="Seller Guide" data-page-zh="賣家指南" data-status="approved" data-approved="2026-11-30">
+<h3>1. [Yufan] Seller Guide: English title says how to sell a house in San Diego</h3>
+<p lang="en"><strong>Why:</strong> Keyword research (2026-11-29): "sell my house san diego" 40/mo, "sell my house in san diego" 20/mo, "sell my san diego house" 20/mo, difficulty 17, the site ranks for none. The English Seller Guide title is the generic "The Seller's Guide", while the Buyer Guide already uses "How to Buy a House in San Diego". Same pattern here; also helps AI question 3 (selling in Carmel Valley / 4S Ranch). The H1 and page text stay the same. Branch <code>seo/seller-guide-title</code>.</p>
+<p lang="zh-Hant"><strong>為什麼：</strong>關鍵字研究（2026-11-29）：「sell my house san diego」每月 40 次、「sell my house in san diego」20 次、「sell my san diego house」20 次，難度 17，網站都沒有排名。英文賣家指南的標題只是「The Seller's Guide」，買家指南已經用「How to Buy a House in San Diego」，這裡比照辦理；也有助於 AI 問題 3（在 Carmel Valley / 4S Ranch 賣房）。H1 和內文不變。分支 <code>seo/seller-guide-title</code>。</p>
+<ul>
+<li><strong lang="en">&lt;title&gt; (EN):</strong><strong lang="zh-Hant">&lt;title&gt;（英文）：</strong><span class="ba was"><b>Before</b>The Seller's Guide | Jean Riley, San Diego Realtor®</span><span class="ba now"><b>After</b>How to Sell a House in San Diego | Jean Riley, Realtor®</span></li>
+<li><strong lang="en">Meta description (EN):</strong><strong lang="zh-Hant">頁面描述（英文）：</strong><span class="ba was"><b>Before</b>The Seller's Guide: pricing, preparation, marketing and negotiation. Valuation, preparation, photography, marketing, showings, negotiation, escrow and hand-off.</span><span class="ba now"><b>After</b>How to sell a house in San Diego, step by step: valuation, preparation, photography, marketing, showings, negotiation, escrow and hand-off. From Realtor® Jean Riley.</span></li>
+</ul>
+<div class="links"><a href="/guides/seller/" target="_blank" rel="noopener">Live page</a><a href="https://github.com/youfun88/jeanify/compare/main...seo/seller-guide-title" target="_blank" rel="noopener">Diff</a></div>
+</div>
+<div class="item" data-item="[Yufan] Home: English description says San Diego real estate agent" data-type="setting" data-page="Home" data-page-zh="首頁" data-status="approved" data-approved="2026-11-30">
+<h3>2. [Yufan] Home: English description says San Diego real estate agent</h3>
+<p lang="en"><strong>Why:</strong> Keyword research (2026-11-29): "san diego real estate agent" 3,600/mo difficulty 0, "real estate agent in san diego" 3,600/mo difficulty 3, no ranking. The English home page never uses the words "real estate agent" (only "Realtor®"). This adds them to the meta description, which Google shows as the snippet. Title and page text unchanged. Branch <code>seo/home-desc-real-estate-agent</code>.</p>
+<p lang="zh-Hant"><strong>為什麼：</strong>關鍵字研究（2026-11-29）：「san diego real estate agent」每月 3,600 次、難度 0，「real estate agent in san diego」3,600 次、難度 3，網站都沒有排名。英文首頁完全沒有出現「real estate agent」這幾個字（只有 Realtor®）。這次只在頁面描述（Google 搜尋結果的摘要）加上，標題和內文不變。分支 <code>seo/home-desc-real-estate-agent</code>。</p>
+<ul>
+<li><strong lang="en">Meta description (EN):</strong><strong lang="zh-Hant">頁面描述（英文）：</strong><span class="ba was"><b>Before</b>San Diego Realtor® Jean Riley (DRE# 02004228) works in English, Mandarin and Taiwanese: homes, commercial property and 1031 exchanges. 200+ Zillow closings.</span><span class="ba now"><b>After</b>San Diego real estate agent and Realtor® Jean Riley (DRE# 02004228) works in English, Mandarin and Taiwanese: homes, commercial property and 1031 exchanges. 200+ Zillow closings.</span></li>
+</ul>
+<div class="links"><a href="/" target="_blank" rel="noopener">Live page</a><a href="https://github.com/youfun88/jeanify/compare/main...seo/home-desc-real-estate-agent" target="_blank" rel="noopener">Diff</a></div>
+</div>
 <script>
 (function(){
   var API='https://admin.shiptolive.com/api/contact';
