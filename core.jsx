@@ -265,6 +265,8 @@ function Nav({ route, go, lang, setLang }) {
         </div>
         <div className="nav-right">
           <a className="nav-phone" href={"tel:" + D.agent.phone.replace(/[^0-9+]/g, "")}>{D.agent.phone}</a>
+          {/* 聯絡 Jean: jumps to LINE / WeChat / phone on the contact page. Its text is the label admin's 客戶詢問 shows. */}
+          <a className="nav-contact" href={(lang === "zh" ? "/zh" : "") + "/contact/#reach"}>{lang === "zh" ? "聯絡 Jean" : "Contact Jean"}</a>
           <LangToggle route={route} go={go} lang={lang} setLang={setLang} />
         </div>
         <button

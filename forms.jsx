@@ -217,13 +217,13 @@ function ContactPage({ lang, go }) {
           <div className="contact-layout">
             <div>
               <p className="lede" style={{ marginBottom: 40 }}>{lang==="en"?"Whether you're considering a move next month or next year — the conversation begins the same way. Reach out, and we'll find time for an unhurried first call.":"無論您計劃下月還是明年置業，對話的起點都一樣。請聯絡我，我們安排一次從容的初次通話。"}</p>
-              <div style={{ display:'flex', flexDirection:'column', gap: 32 }}>
+              <div id="reach" style={{ display:'flex', flexDirection:'column', gap: 32, scrollMarginTop: 96 }}>
                 {/* Phone and email are links — on mobile these are the primary conversion. */}
                 {[
-                  [lang==="en"?"Phone":"電話", D4.agent.phone, lang==="en"?"Direct line, 9am – 7pm PT":"直線，太平洋時間 9 - 19 時", "tel:" + D4.agent.phone.replace(/[^0-9+]/g, "")],
-                  [lang==="en"?"Email":"電子郵件", D4.agent.email, lang==="en"?"Replies within one business day":"一個工作日內回覆", "mailto:" + D4.agent.email],
                   ["LINE", lang==="en"?"Add Jean on LINE":"加 Jean 的 LINE", lang==="en"?"Tap to open LINE, or scan the code below":"點一下開啟 LINE，或掃描下方 QR code", D4.agent.line],
                   ["WeChat", lang==="en"?"Scan to add Jean":"掃碼加 Jean 好友", lang==="en"?"Open WeChat and scan the code below":"打開微信掃描下方 QR code", null],
+                  [lang==="en"?"Phone":"電話", D4.agent.phone, lang==="en"?"Direct line, 9am – 7pm PT":"直線，太平洋時間 9 - 19 時", "tel:" + D4.agent.phone.replace(/[^0-9+]/g, "")],
+                  [lang==="en"?"Email":"電子郵件", D4.agent.email, lang==="en"?"Replies within one business day":"一個工作日內回覆", "mailto:" + D4.agent.email],
                   [lang==="en"?"Office":"辦公室", "9888 Carroll Centre Rd, Ste 200", "San Diego, California 92126", "https://maps.google.com/?q=9888+Carroll+Centre+Rd+Ste+200+San+Diego+CA+92126"],
                   [lang==="en"?"Languages":"語言", "English · 中文 · 台語", lang==="en"?"All documents reviewable in either language":"所有檔案支援中英雙語審閱", null],
                 ].map(([k, v, d, href]) => (

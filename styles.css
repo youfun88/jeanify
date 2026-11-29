@@ -2249,3 +2249,14 @@ a.article-card { text-decoration: none; color: inherit; }
 .contact-im figure { margin: 0; text-align: center; }
 .contact-im img { display: block; width: 150px; height: auto; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
 .contact-im figcaption { margin-top: 8px; font-size: 13px; color: var(--ink-dim); letter-spacing: 0.04em; }
+
+/* 聯絡 Jean (top right): goes to LINE / WeChat / phone on the contact page. */
+.nav-contact {
+  display: inline-flex; align-items: center; white-space: nowrap; text-decoration: none;
+  font-size: 14px; font-weight: 600; letter-spacing: 0.04em;
+  padding: 8px 16px; border-radius: 999px;
+  background: var(--brass); color: #111;
+  transition: background 0.2s var(--ease);
+}
+.nav-contact:hover { background: var(--brass-bright, var(--brass)); }
+@media (min-width: 1025px) and (max-width: 1260px) { .nav-contact { padding: 6px 12px; font-size: 13px; } }
