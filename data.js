@@ -15,8 +15,8 @@ window.JR_DATA = {
     line: "https://line.me/ti/p/rgReXM2fJe",
     lineId: "JeanRiley8585983888",
     wechatId: "SoldByJean",
-    lineQr: "uploads/jean-line-qr.jpg",
-    wechatQr: "uploads/jean-wechat-qr.png",
+    lineQr: "/uploads/jean-line-qr.jpg",
+    wechatQr: "/uploads/jean-wechat-qr.png",
     totalSold: "200+",
   },
 
@@ -28,7 +28,7 @@ window.JR_DATA = {
       hero: {
         eyebrow: "San Diego · Established 2015",
         h1: ["A discerning approach to", "California coastal living."],
-        sub: "A decade guiding buyers, sellers and investors through San Diego's most coveted neighborhoods — from La Jolla bluff homes to Mission Hills craftsmans and 1031 portfolio plays.",
+        sub: "A decade guiding buyers, sellers and investors through San Diego's most coveted neighborhoods, in English, Mandarin or Taiwanese — from La Jolla bluff homes to Mission Hills craftsmans and 1031 portfolio plays.",
         cta1: "Schedule a Consultation",
         cta2: "View Featured Listings",
       },
@@ -54,7 +54,7 @@ window.JR_DATA = {
       hero: {
         eyebrow: "聖地牙哥 · 始於 2015",
         h1: ["以專業態度", "服務加州海岸生活"],
-        sub: "十年深耕聖地牙哥最受歡迎的社區：從 La Jolla 的海崖住宅、Mission Hills 的工藝美術風老宅，到 1031 投資配置，全程陪伴買家、賣家與投資人。",
+        sub: "十年深耕聖地牙哥最受歡迎的社區：從 La Jolla 的海崖住宅、Mission Hills 的工藝美術風老宅，到 1031 投資配置，全程以國語、台語或英語陪伴買家、賣家與投資人。",
         cta1: "預約諮詢",
         cta2: "檢視精選房源",
       },
@@ -347,7 +347,7 @@ window.JR_DATA = {
   faqs: [
     { g: "working", q: "What areas of San Diego do you focus on?", qZh: "聖地牙哥哪些區域是您的守備範圍？", aZh: "我主要經營沿海一帶：La Jolla、Bird Rock、Pacific Beach、Mission Beach、Point Loma、Del Mar，以及市區核心的 Mission Hills、Hillcrest、North Park 與 South Park。北郡的規劃社區我也熟悉：Carmel Valley、Pacific Highlands Ranch、4S Ranch、Del Sur、Carlsbad 與 Rancho Santa Fe。如果您要找的區域超出這個範圍，我會替您轉介信任的同業，而不是勉強接下。", a: "I work the coastal corridor primarily — La Jolla, Bird Rock, Pacific Beach, Mission Beach, Point Loma, Del Mar — along with the inner urban neighborhoods of Mission Hills, Hillcrest, North Park and South Park. I also work the North County master-planned communities: Carmel Valley, Pacific Highlands Ranch, 4S Ranch, Del Sur, Carlsbad and Rancho Santa Fe. If you're looking outside this footprint, I'm happy to refer you to a vetted colleague rather than stretch beyond my expertise." },
     { g: "working", q: "Do you work with first-time buyers?", qZh: "您接首購族嗎？", aZh: "經常。我的買方客戶大約三分之一是第一次買房。我會多留一些時間做說明、介紹貸款專員，並用白話帶您走過每一項條件與但書。", a: "Frequently. About a third of my buyer clients are buying their first home. I budget extra time for education, lender introductions, and walking you through every contingency without jargon." },
-    { g: "working", q: "Do you offer services in Mandarin?", qZh: "可以用中文溝通嗎？", aZh: "可以。我約有四成客戶偏好以中文洽談。我能以英語、國語與台語溝通，文件也可以中英對照說明。", a: "I do. About 40% of my clients prefer to conduct business in Mandarin. I work in English, Mandarin and Taiwanese, and all documents can be reviewed in either language." },
+    { g: "working", q: "Do you offer services in Mandarin and Taiwanese?", qZh: "可以用國語或台語溝通嗎？", aZh: "可以。我約有四成客戶偏好以中文洽談。我能以英語、國語與台語溝通，文件也可以中英對照說明。", a: "I do. About 40% of my clients prefer to conduct business in Mandarin. I work in English, Mandarin and Taiwanese, and all documents can be reviewed in either language." },
     { g: "working", q: "How do you charge, and who pays your commission?", qZh: "佣金怎麼算？由誰支付？", aZh: "佣金可以談，而且一定會在我開始作業前以書面約定清楚，並沒有所謂的公定價。依 2024 年的產業和解結果，買方委託是您與我之間另行簽署的書面協議；實際由賣方支付、由您支付，或雙方分攤，取決於該筆交易怎麼談。在您簽任何文件之前，我會先把這筆交易的實際數字說明清楚。", a: "Commission is negotiable and always set out in writing before I do any work — there is no standard or fixed rate. Following the 2024 industry settlement, buyer representation is agreed directly between you and me in a written buyer agreement, and compensation may be paid by the seller, by you, or split, depending on what we negotiate in the transaction. I'll walk you through the specific numbers on your deal before you sign anything." },
 
     { g: "selling", q: "Why is the property estimator a form rather than an instant number?", qZh: "為什麼估價要填表，而不是直接給數字？", aZh: "自動估價模型常常抓不準聖地牙哥的微型市場。以 Zillow 自己公布的數據為例，未上市房屋的誤差中位數約 7.5%，換算到一間 200 萬美元的房子就是約 15 萬美元。與其給您一個可能誤導的數字，我寧可依照房屋實際的屋況、景觀與裝修，親自做一份 CMA，通常 48 小時內完成。", a: "Automated valuation models routinely miss San Diego's micro-markets. Zillow's own published median error rate is about 7.5% for off-market homes — roughly $150,000 on a $2 million property. Rather than give you a number that may mislead, I'll prepare a personal CMA, usually within 48 hours, based on the actual condition, view and finishes of your home." },
@@ -420,6 +420,24 @@ window.JR_DATA = {
         { q: "Where can I see your track record?", qZh: "哪裡可以看到您的成交紀錄？",
           a: "On my Zillow profile: more than 200 closings, with photography and verified client reviews. A selection of closings at $1 million and above is on the Listings page.",
           aZh: "在我的 Zillow 主頁，有 200 套以上的成交紀錄、房源照片與經驗證的客戶評價。100 萬美元以上的部分成交，也整理在本站的房源頁。" },
+      ],
+    },
+    "guides/buyer": {
+      h: "What do San Diego buyers ask most?",
+      hZh: "聖地牙哥買家最常問什麼？",
+      items: [
+        { q: "Do I have to sign an agreement before you show me homes?", qZh: "看房前一定要先簽約嗎？",
+          a: "Yes. Since the 2024 NAR settlement, agents using the MLS must have a written buyer agreement in place before touring a home with you. It is fully negotiable: it states what I do, how long it runs, and exactly how I'm paid. I'm happy to start with a short, single-property or limited-term agreement.",
+          aZh: "是的。自 2024 年產業和解後，使用 MLS 的經紀人在帶看之前，必須先與買方簽署書面委託。內容完全可以談：協議會寫明我提供什麼服務、期間多長、報酬怎麼算。我也很樂意從單一物件或短期的委託開始。" },
+        { q: "What are closing costs for a buyer in San Diego?", qZh: "在聖地牙哥買房，過戶費用大概多少？",
+          a: "Typically 2%–5% of the purchase price: lender charges, the lender's title policy and your share of escrow. Budget separately for the supplemental property tax bill that arrives 3–9 months after closing, which your lender does not escrow for.",
+          aZh: "通常是房價的 2% 到 5%，包括貸款相關費用、貸方產權保險，以及您負擔的履約保證費用。另外要單獨預留補充房屋稅：它在交割後 3 到 9 個月才寄來，而且不會由貸款方代收。" },
+        { q: "What is Mello-Roos and will I have to pay it?", qZh: "什麼是 Mello-Roos？我需要繳嗎？",
+          a: "Mello-Roos is a special tax funding infrastructure in newer California developments. In newer master-planned communities such as 4S Ranch, Del Sur and Pacific Highlands Ranch it commonly runs $1,000 to $5,000+ per year, while older Carmel Valley tracts often have none. It is parcel-specific, so check it before you write an offer.",
+          aZh: "Mello-Roos 是加州較新開發社區用來支應公共建設的特別稅。在 4S Ranch、Del Sur、Pacific Highlands Ranch 這類新規劃社區，每年常見落在 1,000 到 5,000 美元以上；Carmel Valley 較早期的社區則往往完全沒有。它是逐筆地號認定的，下斡旋前務必先查清楚。" },
+        { q: "Do you work with first-time buyers?", qZh: "您接首購族嗎？",
+          a: "Frequently. About a third of my buyer clients are buying their first home. I budget extra time for education, lender introductions, and walking you through every contingency without jargon, in English, Mandarin or Taiwanese.",
+          aZh: "經常。我的買方客戶大約三分之一是第一次買房。我會多留一些時間做說明、介紹貸款專員，並用白話帶您走過每一項條件與但書，國語、台語或英語都可以。" },
       ],
     },
     "guides/seller": {
