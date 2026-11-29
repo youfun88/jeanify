@@ -440,6 +440,21 @@ function Footer({ lang, go }) {
               <li><a href={D.agent.wechatQr} target="_blank" rel="noopener noreferrer">{lang === "en" ? "WeChat ID: " + D.agent.wechatId : "微信 ID：" + D.agent.wechatId}</a></li>
               <li style={{ color: "var(--ink-faint)", fontSize: 13 }}>9888 Carroll Centre Rd, Ste 200<br/>San Diego, CA 92126</li>
             </ul>
+            {/* Icon row: Jean's own channels (rel=me). WeChat has no web link, so it opens her QR code. */}
+            <div className="footer-soc">
+              <a href={D.agent.line} target="_blank" rel="noopener noreferrer me" aria-label="LINE">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11.1c0 4 3.6 7.4 8.4 8 .3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s6-3.5 8.2-6c1.5-1.6 2.2-3.3 2.2-5.1C22.5 6.6 17.5 3 12 3zM8.3 13.6H6.4c-.3 0-.5-.2-.5-.5V9.2c0-.3.2-.5.5-.5s.5.2.5.5v3.4h1.4c.3 0 .5.2.5.5s-.2.5-.5.5zm2 -.5c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.2c0-.3.2-.5.5-.5s.5.2.5.5v3.9zm4.6 0c0 .2-.1.4-.3.5h-.2c-.2 0-.3-.1-.4-.2L12 10.7v2.4c0 .3-.2.5-.5.5s-.5-.2-.5-.5V9.2c0-.2.1-.4.3-.5h.2c.2 0 .3.1.4.2l2 2.7V9.2c0-.3.2-.5.5-.5s.5.2.5.5v3.9zm3.1-2.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4c.3 0 .5.2.5.5s-.2.5-.5.5h-1.9c-.3 0-.5-.2-.5-.5V9.2c0-.3.2-.5.5-.5h1.9c.3 0 .5.2.5.5s-.2.5-.5.5h-1.4v.9h1.4z"/></svg>
+              </a>
+              <a href={D.agent.wechatQr} target="_blank" rel="noopener noreferrer" aria-label={lang === "en" ? "WeChat QR code" : "微信 QR code"}>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 4C5.1 4 2 6.6 2 9.9c0 1.9 1 3.6 2.7 4.7l-.7 2.1 2.5-1.3c.8.2 1.6.4 2.5.4h.4a5.3 5.3 0 0 1-.2-1.5c0-3.3 3.2-5.9 7.1-5.9h.4C16.1 5.7 12.9 4 9 4zM6.7 7.6a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8zm4.7 0a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8zM16.3 9.6c-3.3 0-6 2.2-6 4.9s2.7 4.9 6 4.9c.7 0 1.4-.1 2-.3l2 1.1-.5-1.8c1.4-.9 2.3-2.3 2.3-3.9.1-2.7-2.5-4.9-5.8-4.9zm-2 2.9a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6zm4 0a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6z"/></svg>
+              </a>
+              <a href={D.agent.youtube} target="_blank" rel="noopener noreferrer me" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg>
+              </a>
+              <a href={D.agent.zillow} target="_blank" rel="noopener noreferrer me" aria-label="Zillow">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5 2 10v11.5h7v-6h6v6h7V10L12 2.5z"/></svg>
+              </a>
+            </div>
           </div>
         </div>
         <div className="footer-bottom">

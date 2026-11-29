@@ -2280,3 +2280,9 @@ a.article-card { text-decoration: none; color: inherit; }
 .reach-note { margin: 0; padding: 10px 14px; border-radius: 10px; background: rgba(7, 193, 96, 0.12); color: var(--ink); font-size: 14px; line-height: 1.6; }
 .reach-call { background: var(--brass); color: #111; }
 .reach-btn:hover { filter: brightness(1.08); }
+
+/* Footer icon row: LINE, WeChat, YouTube, Zillow */
+.footer-soc { display: flex; gap: 10px; margin-top: 18px; }
+.footer-soc a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); color: var(--ink-dim); transition: color 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease); }
+.footer-soc a:hover { color: #111; background: var(--brass); border-color: var(--brass); }
+.footer-soc svg { width: 19px; height: 19px; }
