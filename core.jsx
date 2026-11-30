@@ -97,7 +97,7 @@ function useRoute(initial) {
 const SUFFIX = { en: " | Jean Riley, San Diego Realtor®", zh: " | Jean Riley 聖地牙哥地產經紀" };
 const PAGE_META = {
   home: {
-    en: ["Jean Riley — San Diego Realtor® · Mandarin & Taiwanese", "San Diego Realtor® Jean Riley (DRE# 02004228) works in English, Mandarin and Taiwanese: homes, commercial property and 1031 exchanges. 200+ Zillow closings."],
+    en: ["Jean Riley — San Diego Realtor® · Mandarin & Taiwanese", "San Diego real estate agent and Realtor® Jean Riley (DRE# 02004228) works in English, Mandarin and Taiwanese: homes, commercial property and 1031 exchanges. 200+ Zillow closings."],
     zh: ["Jean Riley — 聖地牙哥地產經紀 · 國語、台語、英語服務", "聖地牙哥地產經紀 Jean Riley（DRE# 02004228）可用國語、台語與英語服務：住宅、商業不動產與 1031 交換，Zillow 已驗證成交 200+。"],
   },
   about: {
@@ -133,7 +133,7 @@ const PAGE_META = {
     zh: ["買家指南" + SUFFIX.zh, "買家指南：從預先批貸到拿到鑰匙。貸款預審、了解需求、搜尋物件、盡職查核、出價、驗屋、鑑價與交割。"],
   },
   "guides/seller": {
-    en: ["The Seller's Guide" + SUFFIX.en, "The Seller's Guide: pricing, preparation, marketing and negotiation. Valuation, preparation, photography, marketing, showings, negotiation, escrow and hand-off."],
+    en: ["How to Sell a House in San Diego | Jean Riley, Realtor®", "How to sell a house in San Diego, step by step: valuation, preparation, photography, marketing, showings, negotiation, escrow and hand-off. From Realtor® Jean Riley."],
     zh: ["聖地牙哥賣房指南 · 中文房仲 Jean Riley", "想賣掉聖地牙哥的房子？賣家指南：估價、整理準備、攝影、行銷、帶看、談判、履約保證與交屋。Jean Riley 可用國語、台語與英語服務。"],
   },
   "guides/1031": {
