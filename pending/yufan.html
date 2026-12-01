@@ -130,7 +130,15 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </div>
 -->
 <h2>Waiting for approval</h2>
-<p class="empty">Nothing yet.</p>
+<div class="item" data-item="[Yufan] Home: English description back under the length limit" data-type="setting" data-page="Home" data-page-zh="首頁" data-status="approved" data-approved="2026-12-02">
+<h3>1. [Yufan] Home: English description back under the length limit</h3>
+<p lang="en"><strong>Why:</strong> Site health 2026-12-01: new warning "Meta description: 178 characters" on the English home page (it passed before). The cause is the 12-01 change that added "real estate agent and" to the description. This shortens it to 150 characters so Google shows it whole, and keeps "San Diego real estate agent" (3,600/mo, difficulty 0) at the start. Title and page text unchanged. Branch <code>seo/home-desc-length</code>.</p>
+<p lang="zh-Hant"><strong>為什麼：</strong>網站健康檢查（2026-12-01）新增一個警告：英文首頁的頁面描述有 178 個字元（之前是通過的）。原因是 12-01 在描述裡加了「real estate agent and」。這次把描述縮短到 150 個字元，讓 Google 能完整顯示，開頭仍保留「San Diego real estate agent」（每月 3,600 次、難度 0）。標題和內文不變。分支 <code>seo/home-desc-length</code>。</p>
+<ul>
+<li><strong lang="en">Meta description (EN):</strong><strong lang="zh-Hant">頁面描述（英文）：</strong><span class="ba was"><b>Before</b>San Diego real estate agent and Realtor® Jean Riley (DRE# 02004228) works in English, Mandarin and Taiwanese: homes, commercial property and 1031 exchanges. 200+ Zillow closings.</span><span class="ba now"><b>After</b>San Diego real estate agent Jean Riley (DRE# 02004228): homes, commercial and 1031 exchanges in English, Mandarin and Taiwanese. 200+ Zillow closings.</span></li>
+</ul>
+<div class="links"><a href="/" target="_blank" rel="noopener">Live page</a><a href="https://github.com/youfun88/jeanify/compare/main...seo/home-desc-length" target="_blank" rel="noopener">Diff</a></div>
+</div>
 <script>
 (function(){
   var API='https://admin.shiptolive.com/api/contact';
