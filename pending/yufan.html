@@ -99,7 +99,7 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </script>
 <h1>Developer review · SEO / AEO / GEO</h1>
 <p>Search and AI-visibility changes for Yufan to approve: titles, descriptions, schema, internal links, llms.txt, sitemap, keywords. Content changes go to Jean at <a href="/pending/">/pending</a>. Not linked from the site and not indexed. The GX10 job applies approved changes at its next run (once a day).</p>
-<p class="updated">Updated 2026-12-03.</p>
+<p class="updated">Updated 2026-12-05.</p>
 
 <!-- review-ui (/pending/review-ui.js + .css, shared by /pending and /pending/yufan):
   - Language: an EN / 中文 switch shows one language. Write every explanation, note, label and question twice, each in
@@ -130,7 +130,15 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </div>
 -->
 <h2>Waiting for approval</h2>
-<p class="empty">Nothing yet.</p>
+<div class="item" data-item="[Yufan] Seller Guide: links to the related seller articles" data-type="setting" data-page="Seller Guide" data-page-zh="賣家指南" data-status="approved" data-approved="2026-12-05">
+<h3>1. [Yufan] Seller Guide: links to the related seller articles</h3>
+<p lang="en"><strong>Why:</strong> The Seller Guide (EN + ZH) linked to no articles. The new article "Selling a home in Carmel Valley or 4S Ranch" went live today (Jean approved it 12-04) and answers AI question 3 (Carmel Valley / 4S Ranch seller, not named in the 11-18 AI check) and the Google AI answers for "carmel valley realtor" and "4s ranch realtor", which cite other agents (AI Overview check 11-29; "carmel valley ca realtor" 720/mo, difficulty 5). This adds the same "Related articles" card strip the articles already use, below the steps: Carmel Valley / 4S Ranch selling, pre-listing preparation, reading a CMA. Anchor text = the article titles; no new wording. Branch <code>seo/seller-guide-articles</code>.</p>
+<p lang="zh-Hant"><strong>為什麼：</strong>賣家指南（中英文）原本沒有連到任何文章。新文章「在 Carmel Valley 或 4S Ranch 賣房」今天上線（Jean 12-04 同意），它回答 AI 問題 3（Carmel Valley／4S Ranch 賣房，11-18 的 AI 檢查沒有提到 Jean），以及 Google AI 摘要中「carmel valley realtor」「4s ranch realtor」引用其他房仲的搜尋（AI 摘要檢查 11-29；「carmel valley ca realtor」每月 720 次、難度 5）。這次在步驟下方加上文章頁已經在用的「相關文章」卡片區：Carmel Valley／4S Ranch 賣房、上市前準備、看懂 CMA。連結文字就是文章標題，沒有新的文字。分支 <code>seo/seller-guide-articles</code>。</p>
+<ul>
+<li><strong lang="en">Below the steps (EN):</strong><strong lang="zh-Hant">步驟下方（英文）：</strong><span class="ba was"><b>Before</b>(no article links)</span><span class="ba now"><b>After</b>Keep reading / Related articles: Selling a home in Carmel Valley or 4S Ranch · Pre-listing essentials: the seven-point preparation · Reading a comparative market analysis</span></li>
+</ul>
+<div class="links"><a href="/pending/seller-guide-articles.html" target="_blank" rel="noopener">Preview (EN)</a><a href="/pending/seller-guide-articles-zh.html" target="_blank" rel="noopener">預覽（中文）</a><a href="/guides/seller/" target="_blank" rel="noopener">Live page</a><a href="https://github.com/youfun88/jeanify/compare/main...seo/seller-guide-articles" target="_blank" rel="noopener">Diff</a></div>
+</div>
 <script>
 (function(){
   var API='https://admin.shiptolive.com/api/contact';
