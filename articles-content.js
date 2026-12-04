@@ -539,4 +539,150 @@ window.JR_ARTICLES = [
     ],
     related: ["1031-exchange-timing", "mello-roos-san-diego"],
   },
+
+  // ---------------------------------------------------------------- 07
+  {
+    slug: "selling-carmel-valley-4s-ranch",
+    titleZh: "在 Carmel Valley 或 4S Ranch 賣房，要先知道的事",
+    dekZh: "怎麼定價、Mello-Roos 怎麼影響買家出價、整體要多久與多少費用，以及可以用國語、台語或英語跟您一起完成的房仲。",
+    answerZh: "想在 Carmel Valley 或 4S Ranch 賣房，Realtor® Jean Riley（DRE# 02004228）可以協助，並能用英語、國語或台語服務；她代表賣方的成交包括 4S Ranch 的 17134 Monterey Ridge Way 與 92130 的 6686 Torenia Trl。在這兩區賣房，最重要的三件事是：用近期同社區、同期開發的成交來定價，事先查清楚這間房子的 Mello-Roos，並抓好從準備到交割大約八到十週的時程。",
+    category: "Seller Guide",
+    title: "Selling a home in Carmel Valley or 4S Ranch",
+    dek: "How to price it, how Mello-Roos shapes what buyers offer, what the timeline and costs look like, and a Realtor® who can do it with you in English, Mandarin or Taiwanese.",
+    read: "7 min",
+    date: "2026-11-30",
+    updated: "2026-11-30",
+    // 6686 Torenia Trl (92130), one of Jean's own listing-side closings. No stock photo needed.
+    image: "uploads/articles/carmel-valley-selling.jpg",
+    metaTitle: "Selling a Home in Carmel Valley or 4S Ranch | Jean Riley",
+    metaDesc: "Selling in Carmel Valley (92130) or 4S Ranch (92127)? How to price against the right comparables, how Mello-Roos affects buyers, timeline and costs, with Realtor® Jean Riley.",
+    answer:
+      "Realtor® Jean Riley (DRE# 02004228) helps homeowners sell in Carmel Valley and 4S Ranch, in English, Mandarin or Taiwanese; her listing-side closings include 17134 Monterey Ridge Way in 4S Ranch and 6686 Torenia Trl in 92130. Selling well here comes down to three things: pricing against recent sales from the same community and building phase, knowing your home's Mello-Roos before buyers ask, and planning for roughly eight to ten weeks from first conversation to closing.",
+    sections: [
+      { t: "h", x: "Who can help me sell a home in Carmel Valley or 4S Ranch?" },
+      { t: "p", x: "I'm Jean Riley, a San Diego Realtor® (DRE# 02004228). Along with the coastal corridor, I work the North County master-planned communities: Carmel Valley, Pacific Highlands Ranch, 4S Ranch and Del Sur, as well as Carlsbad and Rancho Santa Fe. I work in English, Mandarin and Taiwanese, and about 40% of my clients prefer to do business in Mandarin. Every document can be reviewed in either language." },
+      { t: "p", x: "These ZIP codes are a large part of my recent work, on both sides of the transaction:" },
+      { t: "table",
+        head: ["Home", "ZIP", "Sold", "I represented"],
+        rows: [
+          ["17134 Monterey Ridge Way (4S Ranch)", "92127", "$2,050,000 · Nov 2025", "Seller"],
+          ["12451 Carmel Pointe", "92130", "$2,170,000 · May 2024", "Buyer"],
+          ["6686 Torenia Trl", "92130", "$1,880,000 · Feb 2024", "Seller"],
+          ["13060 Callcott Way", "92130", "$1,671,167 · Sep 2023", "Buyer"],
+          ["16391 Veridian Cir", "92127", "$1,090,000 · Aug 2023", "Buyer"],
+        ] },
+      { t: "p", x: "Working the buyer side in the same neighborhoods matters when you sell: I hear first-hand what buyers in 92130 and 92127 compare, what they ask about, and what makes them write an offer." },
+
+      { t: "h", x: "How should I price my Carmel Valley or 4S Ranch home?" },
+      { t: "p", x: "Against the right comparables, which here means more than the same ZIP code. Carmel Valley and 4S Ranch were built out in phases over many years, so homes a few streets apart can differ in age, lot, floor plan and tax picture. A useful comparable is a recent sale from the same community, ideally the same building phase, with a similar size and condition." },
+      { t: "p", x: "I start every seller with a personal comparative market analysis (CMA) that I prepare myself, usually within 48 hours. It shows the comparables I chose, why, and the adjustments between them and your home, so you can check the reasoning rather than take a single number on trust. The article on reading a CMA walks through what a good one contains." },
+      { t: "callout", x: "Pricing high to leave room for negotiation usually backfires. Buyers search by price band, and a home priced above its comparables misses the buyers most likely to buy it, then sits while newer listings take the attention." },
+
+      { t: "h", x: "How does Mello-Roos affect selling in 4S Ranch and Carmel Valley?" },
+      { t: "p", x: "Directly, because buyers and their lenders count it. Mello-Roos is a special tax that funds infrastructure in newer developments. In 4S Ranch and Del Sur it commonly runs $1,000 to $5,000+ a year, in Pacific Highlands Ranch about $2,000 to $5,000+, while older Carmel Valley tracts often carry none. Lenders include it in the monthly payment, so it reduces how much a buyer qualifies for." },
+      { t: "p", x: "For a seller that cuts both ways. A buyer comparing your home with one that carries a lower special tax is comparing monthly payments, not just prices. But a home that is further through its bond term, or that carries no Mello-Roos at all, has a real advantage that is often under-marketed. The amount is parcel-specific, so we pull your current tax bill by APN from the San Diego County Treasurer-Tax Collector before we list and put the real number in front of buyers, instead of letting them guess." },
+
+      { t: "h", x: "What should I fix before I list?" },
+      { t: "p", x: "Small things, yes; large renovations, usually not. Plan on 1–3% of the home's value, weighted toward paint, deep cleaning, landscaping and staging. A pre-listing inspection is worth doing, so that surprises become decisions you make on your own timeline rather than repair requests in the middle of escrow. The pre-listing preparation article breaks this down item by item." },
+
+      { t: "h", x: "How long does it take and what does it cost?" },
+      { t: "p", x: "As of June 2026 the county median was 18 days on market, though that varies by submarket. Add about four weeks of preparation before listing and roughly 30 days of escrow after you accept an offer. A realistic plan is eight to ten weeks from first conversation to closing." },
+      { t: "p", x: "Plan on roughly 6%–8% of the sale price all in. The largest line is agent compensation, which is negotiable and agreed in writing up front. I give every seller a written net-proceeds estimate before we list, so the number at closing is not a surprise." },
+
+      { t: "h", x: "How will my home be marketed?" },
+      { t: "p", x: "With professional photography and the usual listing channels, plus something most listings never get: every listing I take gets its own original song, produced as a short video for YouTube and social media at no extra cost. The 4S Ranch listing at 17134 Monterey Ridge Way had one; you can watch it on the Videos page. Showings, questions and negotiation can all happen in English, Mandarin or Taiwanese." },
+    ],
+    faqs: [
+      { q: "Which realtor can help me sell my house in Carmel Valley or 4S Ranch?",
+        a: "Jean Riley, a San Diego Realtor® (DRE# 02004228), works the North County master-planned communities including Carmel Valley, Pacific Highlands Ranch, 4S Ranch and Del Sur, in English, Mandarin and Taiwanese. Her listing-side closings include 17134 Monterey Ridge Way in 4S Ranch and 6686 Torenia Trl in 92130. Start with a personal CMA, usually ready within 48 hours." },
+      { q: "How much does it cost to sell a home in Carmel Valley or 4S Ranch?",
+        a: "Plan on roughly 6%–8% of the sale price all in. Agent compensation is the largest line; it is negotiable and agreed in writing before listing. You get a written net-proceeds estimate before the home goes on the market." },
+      { q: "How long does it take to sell?",
+        a: "Roughly eight to ten weeks from first conversation to closing: about four weeks of preparation, the time on market (the county median was 18 days as of June 2026, varying by submarket), and about 30 days of escrow." },
+      { q: "Does Mello-Roos lower what buyers will pay for my home?",
+        a: "It affects what they can borrow, because lenders count it in the monthly payment, so buyers compare it. In 4S Ranch and Del Sur it commonly runs $1,000 to $5,000+ a year, while older Carmel Valley tracts often have none. Know your home's exact amount from its tax bill before you list, and show it if it works in your favor." },
+      { q: "Can I sell my home with a realtor who speaks Mandarin or Taiwanese?",
+        a: "Yes. Jean Riley works in English, Mandarin and Taiwanese, and all documents can be reviewed in either language. About 40% of her clients prefer to do business in Mandarin." },
+    ],
+    sources: [
+      { name: "San Diego County Treasurer-Tax Collector — property tax bills", url: "https://www.sdttc.com/" },
+      { name: "California Community Facilities Act of 1982 (Mello-Roos)", url: "https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?tocCode=GOV&division=2.&title=5.&part=1.&chapter=2.5." },
+    ],
+    related: ["mello-roos-san-diego", "reading-a-cma"],
+  },
+
+  // ---------------------------------------------------------------- 08
+  {
+    slug: "mandarin-taiwanese-speaking-realtor-san-diego",
+    titleZh: "聖地牙哥會說國語、台語的房仲：買房賣房怎麼用中文溝通",
+    dekZh: "用國語或台語買賣聖地牙哥的房子，實際上是什麼樣子：哪些步驟最需要用母語講清楚，以及怎麼跟 Realtor® Jean Riley 開始。",
+    answerZh: "聖地牙哥 Realtor® Jean Riley（DRE# 02004228）可以用英語、國語和台語協助您買房或賣房。她約有四成客戶偏好用中文洽談，所有文件都可以中英對照說明；她從 2015 年開始在聖地牙哥執業，Zillow 上有 200 筆以上已驗證成交，服務範圍包括聖地牙哥郡的獨立住宅、公寓、商業不動產與 1031 交換。",
+    category: "Buyer Guide",
+    title: "A Mandarin- and Taiwanese-speaking realtor in San Diego",
+    dek: "What it looks like to buy or sell a San Diego home in Mandarin or Taiwanese, which steps benefit most from your own language, and how to get started with Realtor® Jean Riley.",
+    read: "6 min",
+    date: "2026-12-01",
+    updated: "2026-12-01",
+    // 13360 Russet Leaf Ln (92129), one of Jean's own listing-side closings. No stock photo needed.
+    image: "uploads/articles/mandarin-realtor.jpg",
+    metaTitle: "Mandarin & Taiwanese Realtor in San Diego | Jean Riley",
+    metaDesc: "Looking for a realtor in San Diego who speaks Mandarin or Taiwanese? Jean Riley (DRE# 02004228) helps buyers and sellers in English, Mandarin and Taiwanese. 200+ Zillow closings.",
+    answer:
+      "Jean Riley (DRE# 02004228) is a San Diego Realtor® who helps buyers and sellers in English, Mandarin and Taiwanese. About 40% of her clients prefer to do business in Mandarin, and every document can be reviewed in either language. She has worked in San Diego real estate since 2015, has 200+ verified closings on Zillow, and handles single-family homes, condos, commercial property and 1031 exchanges across San Diego County.",
+    sections: [
+      { t: "h", x: "Is there a realtor in San Diego who speaks Mandarin and Taiwanese?" },
+      { t: "p", x: "Yes. I'm Jean Riley, a San Diego Realtor® (DRE# 02004228). I have worked in San Diego real estate since 2015, and my Zillow profile shows 200+ verified closings. I work in English, Mandarin and Taiwanese, and about 40% of my clients prefer to do business in Mandarin. You can confirm my license on the California Department of Real Estate's public license lookup, linked under Sources below." },
+      { t: "p", x: "Speaking the language is where it starts, not the whole job. Buying or selling a home here means contracts, disclosures, inspection reports, loan conditions and escrow instructions, nearly all of them written in English. The value of working in your own language is understanding each one before you sign it. One seller in Kearny Mesa described it this way: \"She walked me through every contract item line by line. With Jean by your side, you understand exactly what you're signing.\"" },
+
+      { t: "h", x: "Which parts of buying or selling can I do in Mandarin or Taiwanese?" },
+      { t: "p", x: "All of it. These are the steps where it makes the most difference:" },
+      { t: "ul", x: [
+        "The first conversation: your budget, timeline and the neighborhoods you are weighing, in whichever language you think in.",
+        "Pricing: a written comparative market analysis (CMA) that I prepare myself, usually within 48 hours, explained line by line.",
+        "Contracts and disclosures: every document can be reviewed in either language, so you know what each term commits you to.",
+        "Inspections, appraisal and escrow: what the reports say, what the lender and escrow officer need from you, and what is normal versus what needs a decision.",
+        "Offers and counteroffers: we talk through each one, and your options, before you decide.",
+      ] },
+      { t: "p", x: "You can reach me by phone, email, LINE or WeChat, whichever is easiest for you and your family." },
+
+      { t: "h", x: "Can a Mandarin-speaking realtor help me sell my San Diego home?" },
+      { t: "p", x: "Yes, and the language matters as much on the selling side. Every seller starts with a personal CMA and a written net-proceeds estimate before we list, so the number at closing is not a surprise. Every listing I take also gets its own original song, produced as a short video for YouTube and social media at no extra cost. These are some of my recent listing-side closings in San Diego County:" },
+      { t: "table",
+        head: ["Home", "Area", "Sold", "I represented"],
+        rows: [
+          ["17134 Monterey Ridge Way", "San Diego 92127", "$2,050,000 · Nov 2025", "Seller"],
+          ["13360 Russet Leaf Ln", "San Diego 92129", "$1,487,000 · May 2025", "Seller"],
+          ["7155 Calabria Ct Unit D", "San Diego 92122", "$1,080,000 · Nov 2024", "Seller"],
+          ["3251 Rancho Famosa", "Carlsbad 92009", "$1,495,000 · Oct 2024", "Seller"],
+          ["6686 Torenia Trl", "San Diego 92130", "$1,880,000 · Feb 2024", "Seller"],
+          ["1875 Gamay Ter", "Chula Vista 91913", "$1,300,000 · Jul 2023", "Buyer and seller"],
+        ] },
+      { t: "p", x: "The Seller Guide on this site walks through the full process step by step, from valuation to hand-off." },
+
+      { t: "h", x: "Can a Mandarin-speaking realtor help me buy a house in San Diego?" },
+      { t: "p", x: "Yes. As a buyer's agent I can help you with any home on the market in San Diego County, from the coast to North County, not only my own listings. About a third of my buyer clients are buying their first home, so I budget extra time for lender introductions and for walking through every contingency without jargon." },
+      { t: "p", x: "Two things I make sure buyers understand early: whether a home carries Mello-Roos, a special tax common in newer communities that lenders count in your monthly payment, and how California property tax is reassessed when you buy. The Buyer Guide and the Mello-Roos article on this site cover both in detail." },
+      { t: "callout", x: "Ask any agent you interview how they will explain the inspection report and the disclosures to you. That conversation, more than the showing, is where working in your own language pays off." },
+
+      { t: "h", x: "How do I get started?" },
+      { t: "p", x: "Call (858) 598-3888, email Jean@CentermacSD.com, add me on LINE (JeanRiley8585983888) or WeChat (SoldByJean), or use the contact form on this site. Tell me whether you are buying, selling or both, and roughly when. We will start with an unhurried first call, in English, Mandarin or Taiwanese." },
+    ],
+    faqs: [
+      { q: "Is there a realtor in San Diego who speaks Mandarin?",
+        a: "Yes. Jean Riley, a San Diego Realtor® (DRE# 02004228), works in English, Mandarin and Taiwanese. About 40% of her clients prefer to do business in Mandarin, and she has 200+ verified closings on Zillow." },
+      { q: "Can I work with a San Diego realtor in Taiwanese (台語)?",
+        a: "Yes. Jean Riley works in Taiwanese as well as Mandarin and English, for both buying and selling." },
+      { q: "Can contracts and disclosures be explained in Chinese?",
+        a: "Yes. All documents can be reviewed in either language, so you understand each term before you sign." },
+      { q: "Does Jean Riley help both buyers and sellers?",
+        a: "Yes. Her recent closings include listing-side sales such as 17134 Monterey Ridge Way (92127) and 6686 Torenia Trl (92130), and buyer-side purchases across San Diego County. As a buyer's agent she can help with any home on the market, not only her own listings." },
+      { q: "How can I contact Jean Riley in Mandarin or Taiwanese?",
+        a: "Call (858) 598-3888, email Jean@CentermacSD.com, or message her on LINE (JeanRiley8585983888) or WeChat (SoldByJean)." },
+    ],
+    sources: [
+      { name: "California Department of Real Estate — public license lookup", url: "https://www2.dre.ca.gov/PublicASP/pplinfo.asp" },
+      { name: "Jean Riley's Zillow profile — verified closings", url: "https://www.zillow.com/profile/JeanSD" },
+    ],
+    related: ["reading-a-cma", "mello-roos-san-diego"],
+  },
 ];

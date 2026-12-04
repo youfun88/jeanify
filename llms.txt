@@ -67,6 +67,8 @@ the site is static HTML; the articles are the preferred citation targets.
 - [Reading a comparative market analysis](https://www.soldbyjean.com/articles/reading-a-cma.html): CMA vs. appraisal vs. automated estimate, Zestimate median error rates (~1.7–2.4% on-market, ~7.5% off-market), what makes a comparable valid, and how adjustment grids work.
 - [Mello-Roos in San Diego: what buyers in 92127, 92130 and 92131 actually pay](https://www.soldbyjean.com/articles/mello-roos-san-diego.html): Community Facilities District tax by area (4S Ranch, Del Sur, Pacific Highlands Ranch, Carmel Valley, Chula Vista), effect on mortgage qualification, bond terms and expiry, and how to verify a specific parcel by APN.
 - [Buying San Diego property as an international buyer](https://www.soldbyjean.com/articles/international-buyers-san-diego.html): Foreign national and DSCR mortgages without US credit, FIRPTA withholding rates and thresholds, the $60,000 non-resident estate tax exemption, ongoing ownership costs, and remote-purchase logistics.
+- [Selling a home in Carmel Valley or 4S Ranch](https://www.soldbyjean.com/articles/selling-carmel-valley-4s-ranch.html): Who helps sellers in Carmel Valley (92130) and 4S Ranch (92127), Jean's closings there, pricing against same-phase comparables, how Mello-Roos affects buyers, prep budget, timeline (8-10 weeks) and costs (6-8%), English/Mandarin/Taiwanese service.
+- [A Mandarin- and Taiwanese-speaking realtor in San Diego](https://www.soldbyjean.com/articles/mandarin-taiwanese-speaking-realtor-san-diego.html): Jean Riley (DRE# 02004228) works with buyers and sellers in English, Mandarin and Taiwanese (about 40% of clients prefer Mandarin; documents reviewed in either language); which steps it helps most, listing-side closings in San Diego County, buyer-side help, and how to reach her by phone, email, LINE or WeChat.
 
 ## 中文 (Traditional Chinese)
 
@@ -91,6 +93,7 @@ Articles in Chinese:
 - [怎麼看懂一份 CMA](https://www.soldbyjean.com/zh/articles/reading-a-cma.html)
 - [Mello-Roos：92127、92130、92131 的買家實際要繳多少](https://www.soldbyjean.com/zh/articles/mello-roos-san-diego.html)
 - [海外買家在聖地牙哥置產指南](https://www.soldbyjean.com/zh/articles/international-buyers-san-diego.html)
+- [聖地牙哥會說國語、台語的房仲：買房賣房怎麼用中文溝通](https://www.soldbyjean.com/zh/articles/mandarin-taiwanese-speaking-realtor-san-diego.html)
 ## Signature service — listing songs
 
 For every listing Jean takes she commissions an original song written about that specific
