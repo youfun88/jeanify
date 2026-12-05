@@ -130,7 +130,16 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </div>
 -->
 <h2>Waiting for approval</h2>
-<p class="empty">Nothing yet.</p>
+<div class="item" data-item="[Yufan] Buyer Guide: links to the related buyer articles" data-type="setting" data-page="Buyer Guide" data-page-zh="買家指南" data-status="approved" data-approved="2026-12-06">
+<h3>1. [Yufan] Buyer Guide: links to the related buyer articles</h3>
+<p lang="en"><strong>Why:</strong> The Buyer Guide (EN + ZH) links to no articles. AI question 5 ("I want to buy a house in San Diego. Who can help me?") named Jean in 0 of 4 answers and the Chinese buyer question (聖地牙哥買房，有推薦會說中文或台語的房仲嗎？) in 1 of 4 (AI check 11-18). Google's AI answers for "chinese speaking realtor san diego", "mandarin speaking real estate agent san diego" and "what to know before buying a home in la jolla" cite other sites (AI Overview check 11-29). The articles that answer those searches are live but the guide buyers land on does not point to them. This adds the same "Related articles" card strip the Seller Guide got yesterday, below the steps: the Mandarin/Taiwanese-speaking realtor article, Mello-Roos, buying in La Jolla. Anchor text = the article titles; no new wording. Branch <code>seo/buyer-guide-articles</code> (one line in pages.jsx).</p>
+<p lang="zh-Hant"><strong>為什麼：</strong>買家指南（中英文）沒有連到任何文章。AI 問題 5（I want to buy a house in San Diego. Who can help me?）4 個回答中 0 個提到 Jean，中文買房問題（聖地牙哥買房，有推薦會說中文或台語的房仲嗎？）4 個中 1 個（AI 檢查 11-18）。Google AI 摘要中「chinese speaking realtor san diego」「mandarin speaking real estate agent san diego」「what to know before buying a home in la jolla」都引用其他網站（AI 摘要檢查 11-29）。回答這些搜尋的文章已經上線，但買家會先看到的指南頁沒有連過去。這次在步驟下方加上賣家指南昨天加的同一種「相關文章」卡片區：會說國語、台語的房仲、Mello-Roos、在 La Jolla 買房。連結文字就是文章標題，沒有新的文字。分支 <code>seo/buyer-guide-articles</code>（pages.jsx 一行）。</p>
+<ul>
+<li data-pair="1"><strong lang="en">Below the steps (EN):</strong><strong lang="zh-Hant">步驟下方（英文）：</strong><span class="ba was"><b>Before</b>(no article links)</span><span class="ba now"><b>After</b>Keep reading / Related articles: A Mandarin- and Taiwanese-speaking realtor in San Diego · Mello-Roos in San Diego: what buyers in 92127, 92130 and 92131 actually pay · What to expect when buying in La Jolla</span></li>
+<li data-pair="2"><strong lang="en">Below the steps (ZH):</strong><strong lang="zh-Hant">步驟下方（中文）：</strong><span class="ba was"><b>Before</b>（沒有文章連結）</span><span class="ba now"><b>After</b>延伸閱讀／相關文章：聖地牙哥會說國語、台語的房仲：買房賣房怎麼用中文溝通 · Mello-Roos：92127、92130、92131 的買家實際要繳多少 · 在 La Jolla 買房，該有的心理準備</span></li>
+</ul>
+<div class="links"><a href="/pending/buyer-guide-articles.html" target="_blank" rel="noopener">Preview (EN)</a><a href="/pending/buyer-guide-articles-zh.html" target="_blank" rel="noopener">預覽（中文）</a><a href="/guides/buyer/" target="_blank" rel="noopener">Live page</a><a href="https://github.com/youfun88/jeanify/compare/main...seo/buyer-guide-articles" target="_blank" rel="noopener">Diff</a></div>
+</div>
 <script>
 (function(){
   var API='https://admin.shiptolive.com/api/contact';
