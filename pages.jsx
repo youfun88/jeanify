@@ -706,6 +706,10 @@ function GuideDetail({ kind, lang, go }) {
   // Fall back the same way `meta` does. Without this an unrecognised kind —
   // #/guides/anything — throws on steps.map and blanks the whole app until reload.
   const steps = stepsAll[kind] || stepsAll.buyer;
+  const GUIDE_RELATED = {
+    seller: ["selling-carmel-valley-4s-ranch", "pre-listing-preparation", "reading-a-cma"],
+  };
+  const guideRelated = (GUIDE_RELATED[kind] || []).map(bySlug).filter(Boolean);
 
   return (
     <div className="page-fade">
@@ -737,6 +741,23 @@ function GuideDetail({ kind, lang, go }) {
           </div>
         </div>
       </section>
+
+      {/* Related articles for this guide (internal links to the matching articles). */}
+      {guideRelated.length > 0 && (
+        <section className="section">
+          <div className="container">
+            <div className="sect-head">
+              <div className="sect-head-title">
+                <span className="eyebrow">{lang==="en"?"Keep reading":"延伸閱讀"}</span>
+                <h2 style={{ marginTop: 16 }}>{lang==="en"?"Related articles":"相關文章"}</h2>
+              </div>
+            </div>
+            <div className="grid-3">
+              {guideRelated.map(r => <ArticleCard key={r.slug} a={r} go={go} lang={lang} />)}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* The matching seasonal PDF, where one exists for this guide. Buyers also get
           the first-time guide — that is the audience most likely to be reading this. */}
