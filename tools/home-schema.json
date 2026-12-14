@@ -101,6 +101,10 @@
       {
         "@type": "Place",
         "name": "North County San Diego"
+      },
+      {
+        "@type": "Place",
+        "name": "Downtown San Diego"
       }
     ],
     "knowsAbout": [

@@ -708,7 +708,8 @@ function GuideDetail({ kind, lang, go }) {
   const steps = stepsAll[kind] || stepsAll.buyer;
   const GUIDE_RELATED = {
     seller: ["selling-carmel-valley-4s-ranch", "pre-listing-preparation", "reading-a-cma"],
-    buyer: ["mandarin-taiwanese-speaking-realtor-san-diego", "mello-roos-san-diego", "buying-in-la-jolla"],
+    buyer: ["buying-a-house-in-san-diego", "mandarin-taiwanese-speaking-realtor-san-diego", "buying-in-la-jolla"],
+    "1031": ["1031-exchange-realtor-san-diego", "1031-exchange-timing"],
   };
   const guideRelated = (GUIDE_RELATED[kind] || []).map(bySlug).filter(Boolean);
 
