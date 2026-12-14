@@ -1,6 +1,6 @@
 /* global React */
 const { useState: uS4 } = React;
-const { D: D4, VideoCard: VC4 } = window.JR_CORE;
+const { D: D4, VideoCard: VC4, copyToAdmin } = window.JR_CORE;
 
 // Web3Forms relays submissions to Jean's inbox. The key is a public submission
 // token, not a secret — it only permits posting to this one destination address.
@@ -8,7 +8,17 @@ const WEB3FORMS_KEY = "b5f6ae82-dc56-42c1-b3a0-79ee29d3586d";
 
 // Shared submit helper. Every form on the site goes through this so that a lead can
 // never be silently dropped — the caller must render the returned status.
-async function submitLead(fields, { subject, formName }) {
+async function submitLead(fields, { subject, formName, interest }) {
+  // Copy for the admin inbox (fire-and-forget, after Web3Forms answers or fails): name, email, phone as they are,
+  // every other field as "key: value" lines in the message.
+  const { name, email, phone, ...rest } = fields;
+  const extra = Object.entries(rest).filter(([, v]) => v != null && String(v).trim() !== "").map(([k, v]) => k.replace(/_/g, " ") + ": " + v).join("\n");
+  const copy = () => copyToAdmin({ formName, name, email, phone, interest, message: extra });
+  try { return await sendWeb3(fields, subject, formName); }
+  finally { copy(); }
+}
+
+async function sendWeb3(fields, subject, formName) {
   const body = new FormData();
   Object.entries(fields).forEach(([k, v]) => body.set(k, v == null ? "" : String(v)));
   body.set("access_key", WEB3FORMS_KEY);
@@ -58,6 +68,7 @@ function EstimatorPage({ lang, go }) {
       }, {
         subject: "SoldByJean.com — Home valuation request: " + (data.address || data.name || "no address given"),
         formName: "SoldByJean.com Home Valuation",
+        interest: "Home valuation",
       });
       setStatus("sent");
     } catch (err) {
@@ -211,6 +222,9 @@ function ContactPage({ lang, go }) {
     } catch (err) {
       setStatus("error");
       setErrorMsg("Network error. Please call or email Jean directly.");
+    } finally {
+      // Copy for Jean's admin inbox, sent or not (fire-and-forget). fd was read before the form reset.
+      copyToAdmin({ formName: "SoldByJean.com Contact Form", name: fd.get("name"), email: fd.get("email"), phone: fd.get("phone"), interest: fd.get("interest"), message: fd.get("message"), botcheck: fd.get("botcheck") });
     }
   };
   return (

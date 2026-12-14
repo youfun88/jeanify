@@ -332,6 +332,21 @@ function scrollToId(e, id) {
 }
 
 // ---------- Newsletter ----------
+// Copy of each form message for Jean's inbox in the Ship to Live admin (客戶詢問 → 表單訊息). Fire-and-forget:
+// never awaited, never blocks or changes what the visitor sees, errors swallowed. The Web3Forms email is unchanged.
+// text/plain body = no CORS preflight; keepalive lets it finish if the page changes.
+const LEADS_ENDPOINT = "https://admin.shiptolive.com/api/leads";
+function copyToAdmin(fields) {
+  try {
+    const body = { site: "soldbyjean", page: location.pathname };
+    ["formName", "name", "email", "phone", "interest", "message", "botcheck"].forEach((k) => {
+      const v = fields[k];
+      if (v != null && v !== "" && v !== false) body[k] = String(v);
+    });
+    fetch(LEADS_ENDPOINT, { method: "POST", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(body), keepalive: true }).catch(() => {});
+  } catch (_) {}
+}
+
 // This used to be a bare input + button with no handler — it accepted an email
 // address and did nothing with it. It now posts to the same inbox as the contact form.
 function NewsletterSignup({ lang, go }) {
@@ -355,6 +370,7 @@ function NewsletterSignup({ lang, go }) {
       if (res.ok && data.success) { setStatus("sent"); setEmail(""); }
       else setStatus("error");
     } catch { setStatus("error"); }
+    finally { copyToAdmin({ formName: "SoldByJean.com Newsletter", email, interest: "Market briefing signup" }); }
   };
 
   if (status === "sent") {
@@ -607,4 +623,4 @@ function ListingCard({ l, go, lang }) {
   );
 }
 
-window.JR_CORE = { useRoute, routePath, pathRoute, pageMeta, storedLang, LANG_KEY, HASH_MODE, TWEAK_DEFAULTS, FONT_PAIRS, ACCENT_OPTIONS, Nav, Footer, ListingCard, VideoCard, useLazyBg, ytThumb, ytEmbed, ytWatch, scrollToId, D };
+window.JR_CORE = { copyToAdmin, useRoute, routePath, pathRoute, pageMeta, storedLang, LANG_KEY, HASH_MODE, TWEAK_DEFAULTS, FONT_PAIRS, ACCENT_OPTIONS, Nav, Footer, ListingCard, VideoCard, useLazyBg, ytThumb, ytEmbed, ytWatch, scrollToId, D };
