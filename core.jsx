@@ -488,6 +488,7 @@ const VIDEO_CAT_ZH = {
   "Listing Song": "房源主題曲",
   "Client Voice-Over": "客戶配音",
   "Listing Tour": "房源導覽",
+  "Listing Video": "房源影片",
   "Neighborhood": "社區介紹",
   "Agent Testimonial": "同業推薦",
 };

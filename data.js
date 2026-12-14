@@ -88,8 +88,8 @@ window.JR_DATA = {
     // Active listings Jean asked to add (Suggestions, 2026-11-21). Only the address and
     // her Zillow listing link are verified; price, beds/baths, size and photos are asked
     // in the /pending Questions box. `url` = the listing's own page.
-    { id: "a1", status: "active", street: "8646 New Salem St Unit 9", area: "San Diego, CA 92126", url: "https://www.zillow.com/homedetails/8646-New-Salem-St-UNIT-9-San-Diego-CA-92126/16788110_zpid/" , image: "uploads/house/8646 New Salem St Unit 9.webp" },
-    { id: "a2", status: "active", street: "12252 Horado Rd", area: "San Diego, CA 92128", url: "https://www.zillow.com/homedetails/12252-Horado-Rd-San-Diego-CA-92128/16743501_zpid/" , image: "uploads/house/12252 Horado Rd.webp" },
+    { id: "a1", status: "active", street: "8646 New Salem St Unit 9", area: "San Diego, CA 92126", beds: 1, baths: 1, videoId: "jOOeVsYNECI", url: "https://www.zillow.com/homedetails/8646-New-Salem-St-UNIT-9-San-Diego-CA-92126/16788110_zpid/" , image: "uploads/house/8646 New Salem St Unit 9.webp" },
+    { id: "a2", status: "active", street: "12252 Horado Rd", area: "San Diego, CA 92128", beds: 2, baths: 2, sqft: "1,402", videoId: "Cxh2R15_ZcE", url: "https://www.zillow.com/homedetails/12252-Horado-Rd-San-Diego-CA-92128/16743501_zpid/" , image: "uploads/house/12252 Horado Rd.webp" },
 
     // Real sold history from Zillow (jean's profile @JeanSD) — closings ≥ $1M
     // Total Zillow-verified sales: 197 (this list is the >$1M subset).
@@ -186,6 +186,11 @@ window.JR_DATA = {
     { id: "xig-8fQ3AjM", title: "Dream Home in UTC — 7155 Calabria Ct, Unit D", category: "Listing Tour", group: "tour" },
     { id: "l3FbdLmGV-c", title: "Dream Home in Carlsbad — 3251 Rancho Famosa", category: "Listing Tour", group: "tour", start: 223 },
     { id: "dJWsjTBRoZs", title: "Dream Home in 4S Ranch — 17134 Monterey Ridge Way", category: "Listing Tour", group: "tour", start: 16 },
+    // Active listings (Jean sent these links 2026-12-14; facts from her own video descriptions).
+    { id: "jOOeVsYNECI", title: "Mira Mesa Condo — 8646 New Salem St, Unit 9", category: "Listing Tour", group: "tour" },
+    { id: "s7LujW7yPvo", title: "Mira Mesa — 8646 New Salem St, Unit 9", category: "Listing Video", group: "tour" },
+    { id: "Cxh2R15_ZcE", title: "Golden Years, Golden Views — 12252 Horado Rd, Rancho Bernardo", category: "Listing Video", group: "tour" },
+    { id: "-ryQ0dLtQLc", title: "A View to Call Home — 12252 Horado Rd, Rancho Bernardo", category: "Listing Video", group: "tour" },
     { id: "3zFIAsaw6cg", title: "Escondido, CA — July 4th", category: "Neighborhood", group: "tour" },
     { id: "H4XkLDxTEPw", title: "Why you should hire Jean as your agent", category: "Agent Testimonial", group: "testimonial" },
     { id: "x0SCTO79CTY", title: "Why You Should Hire Jean as your Agent", category: "Agent Testimonial", group: "testimonial" },
