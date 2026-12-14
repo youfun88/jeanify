@@ -56,8 +56,8 @@ function EstimatorPage({ lang, go }) {
         features: data.notes || "",
         best_time_to_contact: data.time,
       }, {
-        subject: "JeanRiley.com — Home valuation request: " + (data.address || data.name || "no address given"),
-        formName: "JeanRiley.com Home Valuation",
+        subject: "SoldByJean.com — Home valuation request: " + (data.address || data.name || "no address given"),
+        formName: "SoldByJean.com Home Valuation",
       });
       setStatus("sent");
     } catch (err) {
@@ -197,8 +197,8 @@ function ContactPage({ lang, go }) {
     setStatus("sending"); setErrorMsg("");
     const fd = new FormData(e.currentTarget);
     fd.set("access_key", WEB3FORMS_KEY);
-    fd.set("subject", "JeanRiley.com — New inquiry from " + (fd.get("name") || "site visitor"));
-    fd.set("from_name", "JeanRiley.com Contact Form");
+    fd.set("subject", "SoldByJean.com — New inquiry from " + (fd.get("name") || "site visitor"));
+    fd.set("from_name", "SoldByJean.com Contact Form");
     try {
       const res = await fetch("https://api.web3forms.com/submit", {
         method: "POST",

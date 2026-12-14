@@ -346,8 +346,8 @@ function NewsletterSignup({ lang, go }) {
       const body = new FormData();
       body.set("access_key", "b5f6ae82-dc56-42c1-b3a0-79ee29d3586d");
       body.set("email", email);
-      body.set("subject", "JeanRiley.com — Market briefing signup: " + email);
-      body.set("from_name", "JeanRiley.com Newsletter");
+      body.set("subject", "SoldByJean.com — Market briefing signup: " + email);
+      body.set("from_name", "SoldByJean.com Newsletter");
       const res = await fetch("https://api.web3forms.com/submit", {
         method: "POST", headers: { Accept: "application/json" }, body,
       });
