@@ -45,7 +45,7 @@ Largest recent featured closings (≥ $1M):
 ## Content
 
 - [Home](https://www.soldbyjean.com/): Overview, hero, recent featured closings, 1031 Exchange highlight, client voices, video reel.
-- [Featured Homes (sold)](https://www.soldbyjean.com/listings/): 21 closings ≥ $1M with photos, prices, addresses, side represented (Buy / Listing / Both).
+- [Featured Homes (sold)](https://www.soldbyjean.com/listings/): 22 closings (21 of them ≥ $1M, plus a 2017 Downtown sale at 708 Kettner Blvd) with photos, prices, addresses, side represented (Buy / Listing / Both).
 - [About Jean](https://www.soldbyjean.com/about/): Bio, mission, Jeanify practice services, four-phase process, all client testimonials.
 - [Videos](https://www.soldbyjean.com/videos/): Listing songs, property tours, neighborhood walkthroughs, client voice-overs, agent testimonials. Source: https://www.youtube.com/@soldbyjean
 - [Resources](https://www.soldbyjean.com/articles/): Buyer Guide, Seller Guide, 1031 Exchange Primer, seasonal PDF market briefings, and the articles listed below.

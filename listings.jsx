@@ -47,8 +47,8 @@ function ListingsPage({ lang, go, sub }) {
             <>
               <div style={{ marginTop: 32, fontFamily:'var(--font-mono)', fontSize: 12, letterSpacing:'.18em', textTransform:'uppercase', color:'var(--ink-faint)' }}>
                 {lang==="en"
-                  ? <>Showing {items.length} closings ≥ $1M · {D2.agent.totalSold} total sales on Zillow</>
-                  : <>顯示 {items.length} 套 100 萬美元以上成交 · Zillow 總計 {D2.agent.totalSold} 套</>}
+                  ? <>Showing {items.length} closings, {items.filter(l => parseInt(String(l.price).replace(/\D/g, ""), 10) >= 1000000).length} of them ≥ $1M · {D2.agent.totalSold} total sales on Zillow</>
+                  : <>顯示 {items.length} 套成交，其中 {items.filter(l => parseInt(String(l.price).replace(/\D/g, ""), 10) >= 1000000).length} 套 100 萬美元以上 · Zillow 總計 {D2.agent.totalSold} 套</>}
               </div>
               <div style={{ marginTop: 24, padding: 32, border: '1px solid var(--line)', background: 'var(--bg-elev)', display:'flex', justifyContent:'space-between', alignItems:'center', gap: 24, flexWrap:'wrap' }}>
                 <div>
@@ -106,7 +106,7 @@ function ListingDetail({ id, lang, go }) {
     [lang==="en"?"Beds":"臥室", l.beds],
     [lang==="en"?"Baths":"衛浴", l.baths],
     [lang==="en"?"Interior":"室內面積", l.sqft && l.sqft + (lang==="en" ? " sq ft" : " 平方英尺")],
-    [lang==="en"?"Lot":"地坪", l.lot],
+    [lang==="en"?"Lot":"地坪", l.lot && l.lot + (lang==="en" ? " sq ft" : " 平方英尺")],
     [lang==="en"?"Closed":"成交時間", l.soldDate && l.soldDate.replace(" · ", "/")],
     [lang==="en"?"Represented":"代理方", l.side && SIDE[l.side]],
   ].filter(([, v]) => v !== undefined && v !== null && v !== "" && v !== "—");

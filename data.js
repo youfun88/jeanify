@@ -93,11 +93,12 @@ window.JR_DATA = {
     // Active listings Jean asked to add (Suggestions, 2026-11-21). Only the address and
     // her Zillow listing link are verified; price, beds/baths, size and photos are asked
     // in the /pending Questions box. `url` = the listing's own page.
-    { id: "a1", status: "active", street: "8646 New Salem St Unit 9", area: "San Diego, CA 92126", beds: 1, baths: 1, videoId: "jOOeVsYNECI", url: "https://www.zillow.com/homedetails/8646-New-Salem-St-UNIT-9-San-Diego-CA-92126/16788110_zpid/" , image: "uploads/house/8646 New Salem St Unit 9.webp" },
-    { id: "a2", status: "active", street: "12252 Horado Rd", area: "San Diego, CA 92128", beds: 2, baths: 2, sqft: "1,402", videoId: "Cxh2R15_ZcE", url: "https://www.zillow.com/homedetails/12252-Horado-Rd-San-Diego-CA-92128/16743501_zpid/" , image: "uploads/house/12252 Horado Rd.webp" },
+    { id: "a1", status: "active", price: "$400,000", street: "8646 New Salem St Unit 9", area: "San Diego, CA 92126", beds: 1, baths: 1, sqft: "581", videoId: "jOOeVsYNECI", url: "https://www.zillow.com/homedetails/8646-New-Salem-St-UNIT-9-San-Diego-CA-92126/16788110_zpid/" , image: "uploads/house/8646 New Salem St Unit 9.webp" },
+    { id: "a2", status: "active", price: "$780,000", street: "12252 Horado Rd", area: "San Diego, CA 92128", beds: 2, baths: 2, sqft: "1,402", lot: "5,700", videoId: "Cxh2R15_ZcE", url: "https://www.zillow.com/homedetails/12252-Horado-Rd-San-Diego-CA-92128/16743501_zpid/" , image: "uploads/house/12252 Horado Rd.webp" },
 
-    // Real sold history from Zillow (jean's profile @JeanSD) — closings ≥ $1M
-    // Total Zillow-verified sales: 197 (this list is the >$1M subset).
+    // Real sold history from Zillow (jean's profile @JeanSD) — closings ≥ $1M,
+    // plus s22 (708 Kettner Blvd, Downtown; Jean's own answer in the Questions box, 2026-12-15).
+    // Total Zillow-verified sales: 197 (this list is a subset).
     // `side` = "list" (Jean represented seller) | "buy" | "both"
     // `videoId` = optional YouTube video tour (matches data.videos[].id)
     { id: "s1", status: "sold", price: "$1,340,000", street: "11149 Blythe Rd", area: "San Diego, CA 92126", soldDate: "2026 · 01", side: "buy", image: "uploads/house/11149 Blythe Rd.webp" },
@@ -121,6 +122,7 @@ window.JR_DATA = {
     { id: "s19", status: "sold", price: "$1,671,167", street: "13060 Callcott Way", area: "San Diego, CA 92130", soldDate: "2023 · 09", side: "buy", image: "uploads/house/13060 Callcott Way.jpg" },
     { id: "s20", status: "sold", price: "$1,090,000", street: "16391 Veridian Cir", area: "San Diego, CA 92127", soldDate: "2023 · 08", side: "buy", image: "uploads/house/16391 Veridian Cir.webp" },
     { id: "s21", status: "sold", price: "$1,300,000", street: "1875 Gamay Ter", area: "Chula Vista, CA 91913", soldDate: "2023 · 07", side: "both", image: "uploads/house/1875 Gamay Ter.webp" },
+    { id: "s22", status: "sold", price: "$760,000", street: "708 Kettner Blvd", area: "San Diego, CA 92101", soldDate: "2017 · 02", side: "list" },
 
   ],
 
