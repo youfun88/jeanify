@@ -4,15 +4,15 @@ window.JR_DATA = {
     name: "Jean Riley",
     title: "Realtor® · San Diego Coastal Specialist",
     phone: "(858) 598-3888",
-    email: "Jean@CentermacSD.com",
     license: "DRE# 02004228",
     team: "Jeanify",
-    brokerage: "Jeanify",
+    brokerage: "Jeanify, Inc",
+    brokerageLicense: "DRE# 02414799",
     years: 10,
     youtube: "https://www.youtube.com/@soldbyjean",
     youtubeHandle: "@soldbyjean",
     zillow: "https://www.zillow.com/profile/JeanSD",
-    // Google Business Profile "Jean Riley, Centermac SD, Inc" (place ChIJRZ2EBmr524ARvhj_ceEXBXE).
+    // Google Business Profile (place ChIJRZ2EBmr524ARvhj_ceEXBXE).
     googleMaps: "https://maps.google.com/?cid=8143941758217033918",
     googleReviews: "https://search.google.com/local/reviews?placeid=ChIJRZ2EBmr524ARvhj_ceEXBXE",
     // Keyless Google Maps embed of the same profile (cid). Contact page only, lazy-loaded.

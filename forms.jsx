@@ -74,8 +74,8 @@ function EstimatorPage({ lang, go }) {
     } catch (err) {
       setStatus("error");
       setErrorMsg(lang==="en"
-        ? "That didn't send. Please call (858) 598-3888 or email Jean@CentermacSD.com and your request will be handled right away."
-        : "傳送失敗。請致電 (858) 598-3888 或來信 Jean@CentermacSD.com，我們將立即為您處理。");
+        ? "That didn't send. Please call (858) 598-3888 or message Jean on LINE (JeanRiley8585983888) and your request will be handled right away."
+        : "傳送失敗。請致電 (858) 598-3888 或透過 LINE（JeanRiley8585983888）留言，我們將立即為您處理。");
     }
   };
 
@@ -218,10 +218,10 @@ function ContactPage({ lang, go }) {
       });
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.success) { setStatus("sent"); e.target.reset(); }
-      else { setStatus("error"); setErrorMsg(data.message || "Something went wrong. Please call or email Jean directly."); }
+      else { setStatus("error"); setErrorMsg(data.message || "Something went wrong. Please call Jean directly at (858) 598-3888."); }
     } catch (err) {
       setStatus("error");
-      setErrorMsg("Network error. Please call or email Jean directly.");
+      setErrorMsg("Network error. Please call Jean directly at (858) 598-3888.");
     } finally {
       // Copy for Jean's admin inbox, sent or not (fire-and-forget). fd was read before the form reset.
       copyToAdmin({ formName: "SoldByJean.com Contact Form", name: fd.get("name"), email: fd.get("email"), phone: fd.get("phone"), interest: fd.get("interest"), message: fd.get("message"), botcheck: fd.get("botcheck") });
@@ -249,13 +249,13 @@ function ContactPage({ lang, go }) {
                   <a className="reach-btn reach-call" href={"tel:" + D4.agent.phone.replace(/[^0-9+]/g, "")}>{lang==="en"?"Call":"打電話"}</a>
                 </div>
                 {wcNote && <p className="reach-note" role="status">{wcNote}</p>}
-                {/* Phone and email are links — on mobile these are the primary conversion. */}
+                {/* Phone and office are links — on mobile these are the primary conversion. */}
                 {[
                   ["LINE", lang==="en"?"Add Jean on LINE":"加 Jean 的 LINE", (lang==="en"?"LINE ID: ":"LINE ID：") + D4.agent.lineId + (lang==="en"?" · or scan the code below":" · 或掃描下方 QR code"), D4.agent.line],
                   ["WeChat", (lang==="en"?"WeChat ID: ":"微信 ID：") + D4.agent.wechatId, lang==="en"?"Search the ID in WeChat, or scan the code below":"在微信搜尋 ID，或掃描下方 QR code", null],
                   [lang==="en"?"Phone":"電話", D4.agent.phone, lang==="en"?"Direct line, 9am – 7pm PT":"直線，太平洋時間 9 - 19 時", "tel:" + D4.agent.phone.replace(/[^0-9+]/g, "")],
-                  [lang==="en"?"Email":"電子郵件", D4.agent.email, lang==="en"?"Replies within one business day":"一個工作日內回覆", "mailto:" + D4.agent.email],
                   [lang==="en"?"Office":"辦公室", "9888 Carroll Centre Rd, Ste 200", "San Diego, California 92126", D4.agent.googleMaps],
+                  [lang==="en"?"License":"執照", D4.agent.license, D4.agent.brokerage + " (" + D4.agent.brokerageLicense + ")", null],
                   [lang==="en"?"Languages":"語言", "English · 中文 · 台語", lang==="en"?"All documents reviewable in either language":"所有檔案支援中英雙語審閱", null],
                 ].map(([k, v, d, href]) => (
                   <div key={k} style={{ paddingBottom: 24, borderBottom:'1px solid var(--line)' }}>
@@ -282,7 +282,7 @@ function ContactPage({ lang, go }) {
                     <a className="contact-link" href={D4.agent.googleMaps} target="_blank" rel="noopener noreferrer">{lang==="en"?"Find us on Google Maps":"在 Google 地圖查看"}</a>
                     <a className="contact-link" href={D4.agent.googleReviews} target="_blank" rel="noopener noreferrer">{lang==="en"?"Read reviews on Google":"查看 Google 評論"}</a>
                   </div>
-                  <div style={{ color:'var(--ink-dim)', fontSize: 14, marginTop: 4 }}>{lang==="en"?"Jean Riley, Centermac SD, Inc on Google":"Google 上的 Jean Riley, Centermac SD, Inc"}</div>
+                  <div style={{ color:'var(--ink-dim)', fontSize: 14, marginTop: 4 }}>{lang==="en"?"Jean Riley on Google Maps":"Jean Riley 的 Google 地圖"}</div>
                 </div>
 
                 {/* LINE and WeChat: scan from a phone camera (LINE) or inside WeChat (WeChat has no web link). */}
@@ -356,7 +356,7 @@ function ContactPage({ lang, go }) {
                   </button>
                   {status === "error" && (
                     <p style={{ marginTop: 16, color: 'var(--error, #e08b8b)', fontSize: 13, fontFamily: 'var(--font-mono)' }}>
-                      {errorMsg || (lang==="en"?"Send failed. Please call (858) 598-3888 or email Jean@CentermacSD.com.":"傳送失敗，請致電 (858) 598-3888 或寄信至 Jean@CentermacSD.com。")}
+                      {errorMsg || (lang==="en"?"Send failed. Please call (858) 598-3888 or message Jean on LINE (JeanRiley8585983888).":"傳送失敗，請致電 (858) 598-3888 或透過 LINE（JeanRiley8585983888）留言。")}
                     </p>
                   )}
                   <p className="est-note">{lang==="en"?"Goes directly to Jean's inbox. No auto-replies.":"直送 Jean 信箱，無自動回覆。"}</p>

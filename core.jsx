@@ -304,7 +304,6 @@ function Nav({ route, go, lang, setLang }) {
               <a className="nav-mobile-call" href={"tel:" + D.agent.phone.replace(/[^0-9+]/g, "")}>
                 {lang === "en" ? "Call " : "撥打 "}{D.agent.phone}
               </a>
-              <a className="nav-mobile-email" href={"mailto:" + D.agent.email}>{D.agent.email}</a>
             </div>
           </aside>
         </div>
@@ -451,7 +450,6 @@ function Footer({ lang, go }) {
             <h2>{lang === "en" ? "Contact" : "聯絡"}</h2>
             <ul>
               <li><a href={"tel:" + D.agent.phone.replace(/[^0-9+]/g, "")}>{D.agent.phone}</a></li>
-              <li><a href={"mailto:" + D.agent.email}>{D.agent.email}</a></li>
               <li><a href={D.agent.line} target="_blank" rel="noopener noreferrer">{lang === "en" ? "LINE: add Jean" : "LINE：加好友"}</a></li>
               <li><a href={D.agent.wechatQr} target="_blank" rel="noopener noreferrer">{lang === "en" ? "WeChat ID: " + D.agent.wechatId : "微信 ID：" + D.agent.wechatId}</a></li>
               <li style={{ color: "var(--ink-faint)", fontSize: 13 }}>9888 Carroll Centre Rd, Ste 200<br/>San Diego, CA 92126</li>
@@ -476,7 +474,7 @@ function Footer({ lang, go }) {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© 2026 Jean Riley · {D.agent.license} · {D.agent.brokerage}</span>
+          <span>© 2026 Jean Riley · {D.agent.license} · {D.agent.brokerage} ({D.agent.brokerageLicense})</span>
           <span>{lang === "en" ? "Equal Housing Opportunity · MLS Member" : "公平住房機會 · MLS 會員"}</span>
           <span className="footer-credit">{lang === "en" ? "Website by " : "網站設計："}<a href={lang === "en" ? "https://www.shiptolive.com/en/" : "https://www.shiptolive.com/"} target="_blank" rel="noopener">{lang === "en" ? "Ship to Live 夏裕科技" : "夏裕科技 Ship to Live"}</a></span>
         </div>

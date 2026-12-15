@@ -35,9 +35,9 @@ const AGENT = {
   license: "DRE# 02004228",
   phone: "+1-858-598-3888",
   phoneDisplay: "(858) 598-3888",
-  email: "Jean@CentermacSD.com",
   team: "Jeanify",
-  brokerage: "Jeanify",
+  brokerage: "Jeanify, Inc",
+  brokerageLicense: "DRE# 02414799",
   logo: SITE + "/uploads/jeanify-logo-brass.png",
 };
 
@@ -145,7 +145,7 @@ function articleSchema(a, url, lang, faqs) {
         "jobTitle": "Realtor®",
         "url": SITE + appPath("/about/", lang),
         "identifier": AGENT.license,
-        "worksFor": { "@type": "RealEstateOrganization", "name": AGENT.brokerage },
+        "worksFor": { "@type": "RealEstateOrganization", "@id": SITE + "/#org", "name": AGENT.brokerage },
       },
       "publisher": {
         "@type": "RealEstateAgent",
@@ -248,7 +248,7 @@ function nav(lang, enPath, zhPath) {
 const footer = (lang) => `<footer class="footer">
   <div class="container">
     <div class="footer-bottom" style="border-top:none;">
-      <span>© 2026 ${esc(AGENT.name)} · ${esc(AGENT.license)} · ${esc(AGENT.brokerage)}</span>
+      <span>© 2026 ${esc(AGENT.name)} · ${esc(AGENT.license)} · ${esc(AGENT.brokerage)} (${esc(AGENT.brokerageLicense)})</span>
       <span>${T[lang].footer}</span>
     </div>
   </div>
@@ -365,8 +365,7 @@ ${related.map((r) => `        <a class="article-card" href="${artPath(r.slug, la
       <h2 style="margin:16px 0 24px">${t.nextH}</h2>
       <a class="btn btn-primary arrow-right" href="${appPath("/contact/", lang)}">${t.cta}</a>
       <p style="margin-top:24px;color:var(--ink-faint);font-size:14px">
-        ${esc(AGENT.name)} · <a href="tel:${AGENT.phone}" style="color:var(--brass)">${AGENT.phoneDisplay}</a> ·
-        <a href="mailto:${AGENT.email}" style="color:var(--brass)">${AGENT.email}</a>
+        ${esc(AGENT.name)} · <a href="tel:${AGENT.phone}" style="color:var(--brass)">${AGENT.phoneDisplay}</a>
       </p>
     </div>
   </section>

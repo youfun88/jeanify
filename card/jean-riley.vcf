@@ -2,11 +2,10 @@ BEGIN:VCARD
 VERSION:3.0
 N:Riley;Jean;;;
 FN:Jean Riley
-ORG:Jeanify
+ORG:Jeanify\, Inc
 TITLE:Realtor® · DRE# 02004228
 TEL;TYPE=CELL,VOICE:+18585983888
 TEL;TYPE=WORK,VOICE:+18585983888
-EMAIL;TYPE=INTERNET,PREF:Jean@CentermacSD.com
 ADR;TYPE=WORK:;;9888 Carroll Centre Rd\, Ste 200;San Diego;CA;92126;USA
 URL:https://www.soldbyjean.com/card/
 X-SOCIALPROFILE;TYPE=youtube:https://www.youtube.com/@soldbyjean

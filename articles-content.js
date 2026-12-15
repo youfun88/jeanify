@@ -643,7 +643,7 @@ window.JR_ARTICLES = [
         "Inspections, appraisal and escrow: what the reports say, what the lender and escrow officer need from you, and what is normal versus what needs a decision.",
         "Offers and counteroffers: we talk through each one, and your options, before you decide.",
       ] },
-      { t: "p", x: "You can reach me by phone, email, LINE or WeChat, whichever is easiest for you and your family." },
+      { t: "p", x: "You can reach me by phone, LINE, WeChat or the contact form on this site, whichever is easiest for you and your family." },
 
       { t: "h", x: "Can a Mandarin-speaking realtor help me sell my San Diego home?" },
       { t: "p", x: "Yes, and the language matters as much on the selling side. Every seller starts with a personal CMA and a written net-proceeds estimate before we list, so the number at closing is not a surprise. Every listing I take also gets its own original song, produced as a short video for YouTube and social media at no extra cost. These are some of my recent listing-side closings in San Diego County:" },
@@ -665,7 +665,7 @@ window.JR_ARTICLES = [
       { t: "callout", x: "Ask any agent you interview how they will explain the inspection report and the disclosures to you. That conversation, more than the showing, is where working in your own language pays off." },
 
       { t: "h", x: "How do I get started?" },
-      { t: "p", x: "Call (858) 598-3888, email Jean@CentermacSD.com, add me on LINE (JeanRiley8585983888) or WeChat (SoldByJean), or use the contact form on this site. Tell me whether you are buying, selling or both, and roughly when. We will start with an unhurried first call, in English, Mandarin or Taiwanese." },
+      { t: "p", x: "Call (858) 598-3888, add me on LINE (JeanRiley8585983888) or WeChat (SoldByJean), or use the contact form on this site. Tell me whether you are buying, selling or both, and roughly when. We will start with an unhurried first call, in English, Mandarin or Taiwanese." },
     ],
     faqs: [
       { q: "Is there a realtor in San Diego who speaks Mandarin?",
@@ -677,7 +677,7 @@ window.JR_ARTICLES = [
       { q: "Does Jean Riley help both buyers and sellers?",
         a: "Yes. Her recent closings include listing-side sales such as 17134 Monterey Ridge Way (92127) and 6686 Torenia Trl (92130), and buyer-side purchases across San Diego County. As a buyer's agent she can help with any home on the market, not only her own listings." },
       { q: "How can I contact Jean Riley in Mandarin or Taiwanese?",
-        a: "Call (858) 598-3888, email Jean@CentermacSD.com, or message her on LINE (JeanRiley8585983888) or WeChat (SoldByJean)." },
+        a: "Call (858) 598-3888, message her on LINE (JeanRiley8585983888) or WeChat (SoldByJean), or use the contact form on this site." },
     ],
     sources: [
       { name: "California Department of Real Estate — public license lookup", url: "https://www2.dre.ca.gov/PublicASP/pplinfo.asp" },
@@ -742,7 +742,7 @@ window.JR_ARTICLES = [
       { t: "p", x: "If the replacement property is outside California instead, the California Franchise Tax Board requires an annual information return (Form 3840) for the exchange. Your tax advisor will handle it; it is worth knowing about before you decide where to buy." },
 
       { t: "h", x: "How do I start?" },
-      { t: "p", x: "Call (858) 598-3888, email Jean@CentermacSD.com, or use the contact form on this site, ideally before you list the property you plan to sell. Tell me what you own, roughly what you want to buy, and when. We can talk in English, Mandarin or Taiwanese." },
+      { t: "p", x: "Call (858) 598-3888 or use the contact form on this site, ideally before you list the property you plan to sell. Tell me what you own, roughly what you want to buy, and when. We can talk in English, Mandarin or Taiwanese." },
       { t: "callout", x: "This article is general information, not tax or legal advice. Confirm your plan with a qualified intermediary and a tax advisor before you sell." },
     ],
     faqs: [
@@ -839,7 +839,7 @@ window.JR_ARTICLES = [
         ] },
 
       { t: "h", x: "How do I get started?" },
-      { t: "p", x: "Call (858) 598-3888, email Jean@CentermacSD.com, add me on LINE (JeanRiley8585983888) or WeChat (SoldByJean), or use the contact form on this site. Tell me roughly where you want to live, your budget if you know it, and your timing. If you are not yet pre-approved, I can introduce you to lenders first." },
+      { t: "p", x: "Call (858) 598-3888, add me on LINE (JeanRiley8585983888) or WeChat (SoldByJean), or use the contact form on this site. Tell me roughly where you want to live, your budget if you know it, and your timing. If you are not yet pre-approved, I can introduce you to lenders first." },
     ],
     faqs: [
       { q: "I want to buy a house in San Diego. Who can help me?",

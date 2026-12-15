@@ -51,7 +51,6 @@
   "url": "https://www.soldbyjean.com/",
   "image": "https://www.soldbyjean.com/assets/jean-portrait.jpg",
   "telephone": "+1-858-598-3888",
-  "email": "Jean@CentermacSD.com",
   "knowsLanguage": [
     "en",
     "zh-Hant",
@@ -160,15 +159,8 @@
   ],
   "memberOf": {
     "@type": "RealEstateOrganization",
-    "name": "Jeanify",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "9888 Carroll Centre Rd, Ste 200",
-      "addressLocality": "San Diego",
-      "addressRegion": "CA",
-      "postalCode": "92126",
-      "addressCountry": "US"
-    }
+    "@id": "https://www.soldbyjean.com/#org",
+    "name": "Jeanify, Inc"
   },
   "sameAs": [
     "https://www.youtube.com/@soldbyjean",
@@ -223,7 +215,12 @@
       },
       "reviewBody": "Jean is full of passion and explains every step along the way. She's deeply professional, detail-oriented, and walked me through every contract item line by line."
     }
-  ]
+  ],
+  "worksFor": {
+    "@type": "RealEstateOrganization",
+    "@id": "https://www.soldbyjean.com/#org",
+    "name": "Jeanify, Inc"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -231,20 +228,20 @@
   "@context": "https://schema.org",
   "@type": "RealEstateAgent",
   "@id": "https://www.soldbyjean.com/#office",
-  "name": "Jean Riley, Jeanify",
+  "name": "Jean Riley, Jeanify, Inc",
   "alternateName": [
     "Jeanify",
     "Sold by Jean"
   ],
   "parentOrganization": {
     "@type": "RealEstateOrganization",
-    "name": "Jeanify"
+    "@id": "https://www.soldbyjean.com/#org",
+    "name": "Jeanify, Inc"
   },
   "image": "https://www.soldbyjean.com/uploads/jeanify-logo-brass.png",
   "logo": "https://www.soldbyjean.com/uploads/jeanify-logo-brass.png",
   "url": "https://www.soldbyjean.com/",
   "telephone": "+1-858-598-3888",
-  "email": "Jean@CentermacSD.com",
   "priceRange": "$$$",
   "address": {
     "@type": "PostalAddress",
@@ -282,6 +279,42 @@
   "areaServed": {
     "@type": "AdministrativeArea",
     "name": "San Diego County"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateOrganization",
+  "@id": "https://www.soldbyjean.com/#org",
+  "name": "Jeanify, Inc",
+  "legalName": "Jeanify, Inc",
+  "alternateName": "Jeanify",
+  "description": "Jeanify, Inc (California DRE# 02414799) is the San Diego real estate company of Realtor® Jean Riley (DRE# 02004228).",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "California DRE license",
+    "value": "02414799"
+  },
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "credentialCategory": "license",
+    "name": "California DRE Corporation License",
+    "identifier": "DRE# 02414799"
+  },
+  "url": "https://www.soldbyjean.com/",
+  "logo": "https://www.soldbyjean.com/uploads/jeanify-logo-brass.png",
+  "telephone": "+1-858-598-3888",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "9888 Carroll Centre Rd, Ste 200",
+    "addressLocality": "San Diego",
+    "addressRegion": "CA",
+    "postalCode": "92126",
+    "addressCountry": "US"
+  },
+  "founder": {
+    "@id": "https://www.soldbyjean.com/#agent"
   }
 }
 </script>
@@ -402,7 +435,7 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
 <body>
 <div id="root"></div>
 
-<script>(function(){var s=["vendor/react.production.min.js?v=d949f1c368","vendor/react-dom.production.min.js?v=35f4f974f4","data.js?v=1a1d4637e9","articles-content.js?v=a6b86a4f4d","tweaks-panel.compiled.js?v=8ce3d3be96","core.compiled.js?v=647f247eb9","home.compiled.js?v=45ee4b8388","listings.compiled.js?v=c4e8ee8647","pages.compiled.js?v=3b75f84c65","forms.compiled.js?v=302784568a","app.compiled.js?v=d7263a6ad8"],d=0;function go(){if(d)return;d=1;removeEventListener("pointerdown",go,true);removeEventListener("keydown",go,true);s.forEach(function(u){var e=document.createElement("script");e.src=u;e.async=false;document.body.appendChild(e)})}if(document.readyState==="complete")go();else addEventListener("load",go);addEventListener("pointerdown",go,true);addEventListener("keydown",go,true)})();</script>
+<script>(function(){var s=["vendor/react.production.min.js?v=d949f1c368","vendor/react-dom.production.min.js?v=35f4f974f4","data.js?v=c991b63646","articles-content.js?v=5e1d5857b0","tweaks-panel.compiled.js?v=8ce3d3be96","core.compiled.js?v=a470e6293e","home.compiled.js?v=45ee4b8388","listings.compiled.js?v=c4e8ee8647","pages.compiled.js?v=a490e6a997","forms.compiled.js?v=16b7aefea1","app.compiled.js?v=d7263a6ad8"],d=0;function go(){if(d)return;d=1;removeEventListener("pointerdown",go,true);removeEventListener("keydown",go,true);s.forEach(function(u){var e=document.createElement("script");e.src=u;e.async=false;document.body.appendChild(e)})}if(document.readyState==="complete")go();else addEventListener("load",go);addEventListener("pointerdown",go,true);addEventListener("keydown",go,true)})();</script>
 
 <script>
 document.addEventListener("click", function (e) {

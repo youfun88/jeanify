@@ -52,7 +52,6 @@ const lines = [
   `TITLE:${vEsc(AGENT.title + " · " + AGENT.license)}`,
   `TEL;TYPE=CELL,VOICE:${AGENT.phone}`,
   `TEL;TYPE=WORK,VOICE:${AGENT.phone}`,
-  `EMAIL;TYPE=INTERNET,PREF:${AGENT.email}`,
   `ADR;TYPE=WORK:;;${vEsc(AGENT.street)};${vEsc(AGENT.city)};${AGENT.region};${AGENT.postal};${AGENT.country}`,
   `URL:${CARD_URL}`,
   `X-SOCIALPROFILE;TYPE=youtube:${AGENT.youtube}`,
@@ -87,7 +86,7 @@ const html = `<!DOCTYPE html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>${esc(AGENT.name)} — ${esc(AGENT.title)} · ${esc(AGENT.brokerage)}</title>
-<meta name="description" content="${esc(AGENT.name)}, ${esc(AGENT.title)} (${esc(AGENT.license)}). ${esc(AGENT.tagline)} Tap to call, email, or save to your contacts." />
+<meta name="description" content="${esc(AGENT.name)}, ${esc(AGENT.title)} (${esc(AGENT.license)}). ${esc(AGENT.tagline)} Tap to call, message, or save to your contacts." />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="${CARD_URL}" />
 <meta property="og:type" content="profile" />
@@ -110,7 +109,6 @@ const html = `<!DOCTYPE html>
   "jobTitle": "${esc(AGENT.title)}",
   "identifier": "${esc(AGENT.license)}",
   "telephone": "${AGENT.phone}",
-  "email": "${AGENT.email}",
   "url": "${CARD_URL}",
   "image": "${SITE}/assets/jean-portrait.jpg",
   "worksFor": { "@type": "RealEstateOrganization", "name": "${esc(AGENT.brokerage)}" },
@@ -151,10 +149,6 @@ addEventListener('load',function(){setTimeout(function(){var s=document.createEl
       <a class="card-row" href="tel:${AGENT.phone}">
         <span class="card-row-k">Phone</span>
         <span class="card-row-v">${esc(AGENT.phoneDisplay)}</span>
-      </a>
-      <a class="card-row" href="mailto:${AGENT.email}">
-        <span class="card-row-k">Email</span>
-        <span class="card-row-v">${esc(AGENT.email)}</span>
       </a>
       <a class="card-row" href="https://line.me/ti/p/rgReXM2fJe" target="_blank" rel="noopener noreferrer">
         <span class="card-row-k">LINE</span>
