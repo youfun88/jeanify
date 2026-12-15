@@ -198,15 +198,15 @@ window.JR_ARTICLES = [
     dekZh: "期限本身很單純。真正出事的幾乎都不是算錯天數，而是順序，以及一條多數投資人沒聽過的規定。",
     answerZh: "1031 交換給您的是：自原房產交割日起 45 個日曆天內以書面指定替代房產，180 個日曆天內完成交割。兩個時鐘同一天起算、同時進行，180 天並不是 45 天之後才開始。最常見的失敗不是算術，而是合格中介介入得太晚：只要售屋款項曾經進到您手上，哪怕只是短暫，這筆交換就作廢，而且無法補救。",
     category: "Investor",
-    title: "1031 Exchange timing — what trips up most investors",
+    title: "1031 Exchange timeline and time limits — what trips up most investors",
     dek: "The deadlines are simple. The failures are almost never about arithmetic — they are about sequencing, and about one rule most investors have never heard of.",
     read: "10 min",
     date: "2026-04-30",
     updated: "2026-07-15",
     image: "uploads/articles/1031-exchange.jpg",
     credit: { name: "Clemens van Lay", url: "https://unsplash.com/@clemensvanlay" },
-    metaTitle: "1031 Exchange Timing in 2026: 45-Day and 180-Day Deadlines",
-    metaDesc: "The 45-day and 180-day 1031 exchange deadlines explained for 2026, including the tax-return trap that shortens your window, identification rules, and what the One Big Beautiful Bill Act did and did not change.",
+    metaTitle: "1031 Exchange Timeline 2026: 45-Day and 180-Day Time Limits",
+    metaDesc: "The 1031 exchange timeline explained for 2026: the 45-day and 180-day time limits, plus the tax-return trap that shortens your window, identification rules, and what the One Big Beautiful Bill Act did and did not change.",
     answer:
       "A 1031 exchange gives you 45 calendar days from the close of your relinquished property to identify replacement property in writing, and 180 calendar days to close on it. Both clocks start the same day and run concurrently — the 180 is not an extension of the 45. The most common failure is not missing a deadline by arithmetic but engaging a qualified intermediary too late: if you take receipt of the sale proceeds, even briefly, the exchange is dead and cannot be repaired.",
     sections: [
