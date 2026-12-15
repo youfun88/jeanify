@@ -255,7 +255,7 @@ function ContactPage({ lang, go }) {
                   ["WeChat", (lang==="en"?"WeChat ID: ":"微信 ID：") + D4.agent.wechatId, lang==="en"?"Search the ID in WeChat, or scan the code below":"在微信搜尋 ID，或掃描下方 QR code", null],
                   [lang==="en"?"Phone":"電話", D4.agent.phone, lang==="en"?"Direct line, 9am – 7pm PT":"直線，太平洋時間 9 - 19 時", "tel:" + D4.agent.phone.replace(/[^0-9+]/g, "")],
                   [lang==="en"?"Email":"電子郵件", D4.agent.email, lang==="en"?"Replies within one business day":"一個工作日內回覆", "mailto:" + D4.agent.email],
-                  [lang==="en"?"Office":"辦公室", "9888 Carroll Centre Rd, Ste 200", "San Diego, California 92126", "https://maps.google.com/?q=9888+Carroll+Centre+Rd+Ste+200+San+Diego+CA+92126"],
+                  [lang==="en"?"Office":"辦公室", "9888 Carroll Centre Rd, Ste 200", "San Diego, California 92126", D4.agent.googleMaps],
                   [lang==="en"?"Languages":"語言", "English · 中文 · 台語", lang==="en"?"All documents reviewable in either language":"所有檔案支援中英雙語審閱", null],
                 ].map(([k, v, d, href]) => (
                   <div key={k} style={{ paddingBottom: 24, borderBottom:'1px solid var(--line)' }}>
@@ -268,6 +268,22 @@ function ContactPage({ lang, go }) {
                     <div style={{ color:'var(--ink-dim)', fontSize: 14, marginTop: 4 }}>{d}</div>
                   </div>
                 ))}
+
+                {/* Jean's Google Business Profile: map and reviews live on Google. No star count or
+                    review number here: those change, and Google's own page always shows them current. */}
+                <div style={{ paddingBottom: 24, borderBottom:'1px solid var(--line)' }}>
+                  <div className="eyebrow" style={{ marginBottom: 12 }}>Google</div>
+                  {/* The map itself (Contact page only: never on home or in the footer, home mobile speed).
+                      Lazy iframe, no API key; the links below stay for anyone who wants Google Maps itself. */}
+                  <iframe src={D4.agent.googleMapsEmbed} title={lang==="en"?"Map: Jean Riley's office":"地圖：Jean Riley 辦公室"}
+                    loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen
+                    style={{ display:'block', width:'100%', height: 360, border:'1px solid var(--line)', borderRadius: 8, background:'var(--bg-elev)', marginBottom: 16 }}></iframe>
+                  <div style={{ fontFamily:'var(--font-display)', fontSize: 22, color:'var(--ink)', display:'flex', flexDirection:'column', gap: 8 }}>
+                    <a className="contact-link" href={D4.agent.googleMaps} target="_blank" rel="noopener noreferrer">{lang==="en"?"Find us on Google Maps":"在 Google 地圖查看"}</a>
+                    <a className="contact-link" href={D4.agent.googleReviews} target="_blank" rel="noopener noreferrer">{lang==="en"?"Read reviews on Google":"查看 Google 評論"}</a>
+                  </div>
+                  <div style={{ color:'var(--ink-dim)', fontSize: 14, marginTop: 4 }}>{lang==="en"?"Jean Riley, Centermac SD, Inc on Google":"Google 上的 Jean Riley, Centermac SD, Inc"}</div>
+                </div>
 
                 {/* LINE and WeChat: scan from a phone camera (LINE) or inside WeChat (WeChat has no web link). */}
                 <div className="contact-im">

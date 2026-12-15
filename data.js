@@ -12,6 +12,11 @@ window.JR_DATA = {
     youtube: "https://www.youtube.com/@soldbyjean",
     youtubeHandle: "@soldbyjean",
     zillow: "https://www.zillow.com/profile/JeanSD",
+    // Google Business Profile "Jean Riley, Centermac SD, Inc" (place ChIJRZ2EBmr524ARvhj_ceEXBXE).
+    googleMaps: "https://maps.google.com/?cid=8143941758217033918",
+    googleReviews: "https://search.google.com/local/reviews?placeid=ChIJRZ2EBmr524ARvhj_ceEXBXE",
+    // Keyless Google Maps embed of the same profile (cid). Contact page only, lazy-loaded.
+    googleMapsEmbed: "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!3m2!1m1!4s8143941758217033918",
     line: "https://line.me/ti/p/rgReXM2fJe",
     lineId: "JeanRiley8585983888",
     wechatId: "SoldByJean",

@@ -130,7 +130,8 @@
     },
     "sameAs": [
       "https://www.youtube.com/@soldbyjean",
-      "https://www.zillow.com/profile/JeanSD"
+      "https://www.zillow.com/profile/JeanSD",
+      "https://maps.google.com/?cid=8143941758217033918"
     ],
     "aggregateRating": {
       "@type": "AggregateRating",
@@ -203,6 +204,10 @@
       "postalCode": "92126",
       "addressCountry": "US"
     },
+    "hasMap": "https://maps.google.com/?cid=8143941758217033918",
+    "sameAs": [
+      "https://maps.google.com/?cid=8143941758217033918"
+    ],
     "geo": {
       "@type": "GeoCoordinates",
       "latitude": "32.9061",
