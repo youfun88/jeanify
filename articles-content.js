@@ -861,4 +861,81 @@ window.JR_ARTICLES = [
     ],
     related: ["mello-roos-san-diego", "mandarin-taiwanese-speaking-realtor-san-diego"],
   },
+  // ---------------------------------------------------------------- 11
+  {
+    slug: "commercial-realtor-san-diego",
+    titleZh: "聖地牙哥商業不動產：買賣辦公室和商用物件，可以找誰幫忙？",
+    dekZh: "買賣辦公室或小型商用物件，和買賣住家有什麼不同、房仲負責哪些事，以及 Jean Riley 實際經手過的商業案例。",
+    answerZh: "聖地牙哥 Realtor® Jean Riley（DRE# 02004228）除了住宅，也代表買方和賣方處理商業不動產：她代表賣方賣出 Sorrento Valley 的辦公室（5830 Oberlin Dr, Ste 303, San Diego 92121），也代表買方買進 Whittier 14564 Hawes St（2018 年成交）和奧克蘭 2100 5th Ave（預計 2027 年 1 月交割）兩處教會物件，也協助商業租賃。她能用英語、國語和台語溝通，商業物件也可以搭配 1031 交換。",
+    category: "Investor",
+    title: "Commercial realtor in San Diego: who helps you buy or sell an office or commercial property?",
+    dek: "How buying or selling an office suite or small commercial property differs from a home sale, what your agent handles, and the commercial deals Jean Riley has worked on.",
+    read: "6 min",
+    date: "2026-12-19",
+    updated: "2026-12-19",
+    image: "uploads/articles/commercial-realtor.jpg",
+    credit: { name: "Dimitris Asproloupos", url: "https://unsplash.com/@dimaspros" },
+    metaTitle: "Commercial Realtor in San Diego: Offices & Small Commercial",
+    metaDesc: "Looking for a commercial realtor in San Diego? Realtor® Jean Riley represents buyers and sellers of offices and commercial property, in English, Mandarin and Taiwanese.",
+    answer:
+      "San Diego Realtor® Jean Riley (DRE# 02004228) represents buyers and sellers of commercial property as well as homes. She represented the seller of an office suite in Sorrento Valley (5830 Oberlin Dr, Ste 303, San Diego 92121) and the buyer of two church properties, 14564 Hawes St in Whittier (closed in 2018) and 2100 5th Ave in Oakland (scheduled to close in January 2027). She also helps with commercial leasing. She works in English, Mandarin and Taiwanese, and a commercial sale or purchase can also be part of a 1031 exchange.",
+    sections: [
+      { t: "h", x: "Which San Diego realtor can help with commercial property?" },
+      { t: "p", x: "I'm Jean Riley, a San Diego Realtor® (DRE# 02004228). Most of my work is homes, but I also represent buyers, sellers and investors in commercial property: office suites, church properties, small commercial buildings and investment property. I also help with commercial leasing. I work in English, Mandarin and Taiwanese, and documents can be reviewed in either language." },
+      { t: "p", x: "If you are an owner-user buying an office for your own business, or an investor selling one property, you want an agent who handles your deal personally from the first showing to the close of escrow." },
+
+      { t: "h", x: "What commercial deals has Jean worked on?" },
+      { t: "p", x: "A few of the commercial transactions I have worked on:" },
+      { t: "table",
+        head: ["Property", "Jean represented"],
+        rows: [
+          ["Office suite, 5830 Oberlin Dr, Ste 303, San Diego 92121 (Sorrento Valley)", "The seller"],
+          ["Church property, 2100 5th Ave, Oakland (scheduled to close January 2027)", "The buyer"],
+          ["Church property, 14564 Hawes St, Whittier (closed 2018)", "The buyer"],
+        ] },
+      { t: "p", x: "One client bought a home in National City with me and later worked with me on both the purchase and the sale of a commercial office in Sorrento Valley. Their review is on the home page." },
+
+      { t: "h", x: "How is buying commercial property different from buying a home?" },
+      { t: "p", x: "The steps look similar, an offer, escrow, inspections and a close, but the questions you have to answer during escrow are different:" },
+      { t: "ul", x: [
+        "Use: can your business legally operate there? Confirm the zoning and permitted use with the city before you remove contingencies.",
+        "Income: if the property has tenants, read every lease and confirm the rent, the term and who pays which expenses.",
+        "Association costs: an office condo has owners' association dues and rules, just like a residential condo. Ask for the budget and the rules early.",
+        "Financing: commercial lenders look at the property and, for investment property, at its income, not only at your own finances. Talk to a commercial lender before you make an offer.",
+      ] },
+      { t: "callout", x: "Leave enough time in escrow for this review. A commercial contract with a short due-diligence period leaves little room to find a problem and still walk away." },
+
+      { t: "h", x: "How do you sell an office suite or small commercial property?" },
+      { t: "ol", x: [
+        "Price it from recent comparable sales and, for a leased property, from its income.",
+        "Gather the documents buyers will ask for: leases, expenses, association documents for a condo, and any permits or improvements.",
+        "Market it to both kinds of buyer: owner-users looking for space for their own business, and investors looking for income.",
+        "Negotiate the offer, the due-diligence period and the close, and keep escrow on schedule.",
+      ] },
+
+      { t: "h", x: "Can a commercial property be part of a 1031 exchange?" },
+      { t: "p", x: "Often, yes. A 1031 exchange applies to real property held for productive use in a trade or business or for investment, and the IRS says real properties are generally like-kind to each other, whether improved or unimproved. So an investor can sell a rental and buy commercial property, or the other way around. The deadlines (45 days to identify, 180 days to close) and the qualified intermediary still apply. My article on the realtor's part of a 1031 exchange explains the order of steps." },
+      { t: "callout", x: "This is general information, not tax or legal advice. Confirm your plan with a qualified intermediary and a tax advisor before you sell." },
+
+      { t: "h", x: "How do I start?" },
+      { t: "p", x: "Call (858) 598-3888 or use the contact form on this site. Tell me what kind of property you want to buy, sell or lease, where, and when. We can talk in English, Mandarin or Taiwanese." },
+    ],
+    faqs: [
+      { q: "Which San Diego realtor can help me buy or sell commercial property?",
+        a: "Jean Riley, a San Diego Realtor® (DRE# 02004228), represents buyers and sellers of commercial property as well as homes, including an office suite she sold in Sorrento Valley. She works in English, Mandarin and Taiwanese." },
+      { q: "Does Jean represent commercial buyers or sellers?",
+        a: "Both. She represented the seller of an office suite at 5830 Oberlin Dr in San Diego and the buyer of church properties in Whittier (closed in 2018) and Oakland (scheduled to close in January 2027)." },
+      { q: "Does Jean help with commercial leasing?",
+        a: "Yes. Besides buying and selling commercial property, Jean Riley also helps with commercial leasing." },
+      { q: "What should I check before buying an office or commercial property?",
+        a: "Whether your use is allowed there (confirm zoning and permitted use with the city), the leases if the property has tenants, the association budget and rules for an office condo, and financing from a commercial lender. Leave enough time in escrow to review all of it." },
+      { q: "Can I use a 1031 exchange to buy commercial property?",
+        a: "Often, yes. The IRS treats real properties held for business or investment as generally like-kind to each other, so a rental can be exchanged for commercial property. This is general information: confirm your plan with a qualified intermediary and a tax advisor." },
+    ],
+    sources: [
+      { name: "IRS — Instructions for Form 8824, Like-Kind Exchanges", url: "https://www.irs.gov/instructions/i8824" },
+      { name: "California Department of Real Estate — public license lookup", url: "https://www2.dre.ca.gov/PublicASP/pplinfo.asp" },
+    ],
+    related: ["1031-exchange-realtor-san-diego", "1031-exchange-timing"],
+  },
 ];

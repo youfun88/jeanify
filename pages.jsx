@@ -22,20 +22,32 @@ function AboutPage({ lang, go }) {
           <div className="bio-grid">
             <div className="bio-portrait" style={{backgroundImage:'url(assets/jean-portrait.jpg)', backgroundSize:'cover', backgroundPosition:'center top'}}></div>
             <div>
+              {/* Jean's own bio (her Suggestion, 2026-12-17). The clause "that very few agents in
+                  San Diego can match" after the CRS sentence was left out: unsourced comparative claim. */}
               <p className="lede" style={{ fontSize: 22, fontFamily: 'var(--font-display)', fontStyle:'italic', color:'var(--ink)' }}>
                 {lang==="en"
-                  ? "Buying or selling a home can be overwhelming — my work is to relieve that, and to make sure my clients feel like royalty from the first conversation through the last signature."
-                  : "買房或賣房，常令人不知所措。我的工作就是化解這份壓力，讓客戶從第一次洽談到最後簽約，全程備受尊重與禮遇。"}
+                  ? "Some agents list homes. I launch them."
+                  : "有些經紀人只是把房子上架，我讓房子隆重登場。"}
               </p>
               <p style={{ color:'var(--ink-dim)', marginTop: 28, lineHeight: 1.8 }}>
                 {lang==="en"
-                  ? <>At <strong style={{color:'var(--ink)'}}>Jeanify</strong> — one of the most trusted real estate groups in California — we consult, negotiate, and handle every detail so our clients successfully buy or sell what is, for most of them, the largest asset they will ever own. That orientation guides everything I do.</>
-                  : <>在 <strong style={{color:'var(--ink)'}}>Jeanify</strong>——加州最受信賴的房地產團隊之一——我們提供諮詢、代為談判，並照顧每一個細節，讓客戶順利買賣他們一生中最重要的資產。這樣的信念，貫穿我所做的每一件事。</>}
+                  ? "After a decade as a business consultant, I learned something that most people never put into words: the way you present an opportunity changes everything. That insight followed me into real estate, and it shapes every client conversation, every strategy session, and every listing I take on. I bring a consultative mindset to what is often the biggest financial decision of my clients' lives, asking the right questions, building a custom game plan, and making sure every move is intentional."
+                  : "在擔任企業顧問十年之後，我學到一件很少人說得出口的事：一個機會怎麼被呈現，決定了一切。這個體悟一路跟著我走進房地產，也影響著我和每位客戶的對話、每一次策略討論，以及我接下的每一筆委託。買賣房子往往是客戶一生中最大的財務決定，我用顧問的方式來面對：問對問題、量身規劃行動方案，確保每一步都經過深思熟慮。"}
               </p>
               <p style={{ color:'var(--ink-dim)', marginTop: 20, lineHeight: 1.8 }}>
                 {lang==="en"
-                  ? "I came to real estate out of a passion for helping others pursue their dreams with clarity and confidence. I speak English, Mandarin and Taiwanese — and I specialize in the buying and selling of single-family homes and commercial properties across San Diego."
-                  : "我之所以投入房地產，是因為喜歡幫助別人把夢想看得更清楚、走得更篤定。我能以英語、國語與台語溝通，專注於聖地牙哥地區的獨立住宅與商業不動產買賣。"}
+                  ? "Closing over $200 million in sales taught me something no training course ever could: relationships outlast transactions. Every deal in that number represents a family, a dream, a next chapter, and that weight is something I carry into every single closing. What sets me apart is how I go to market. I create custom lifestyle videos and original music for my listings, because I believe your home deserves more than a slideshow. It deserves a story that reaches buyers wherever they are and makes them feel something before they ever walk through the door. Whether I am working with a first-time buyer, a move-up family, a luxury client, or a savvy investor, the energy and attention I bring never changes."
+                  : "累積超過 2 億美元的成交金額，讓我學到任何訓練課程都教不了的一件事：人與人的關係，比交易本身走得更長遠。這個數字裡的每一筆交易，都代表一個家庭、一個夢想、一段新的人生篇章，我把這份重量帶進每一次成交。我和別人最不一樣的地方，是把房子推向市場的方式：我為委託銷售的房子拍攝客製化的生活風格影片、創作原創音樂，因為我相信您的房子值得的不只是一組幻燈片，而是一個故事，能觸及各地的買家，讓他們還沒踏進門就已經心動。不論是首購族、換屋家庭、豪宅客戶，還是精打細算的投資人，我投入的熱情與用心始終如一。"}
+              </p>
+              <p style={{ color:'var(--ink-dim)', marginTop: 20, lineHeight: 1.8 }}>
+                {lang==="en"
+                  ? "I hold a BA in Psychology from Mount Saint Mary's College and an MA in Industrial and Organizational Psychology from Alliant International University, credentials that give me a genuine edge in negotiation, communication, and understanding what motivates people. As a Certified Residential Specialist (CRS), I bring advanced expertise in digital marketing and complex negotiations. I also work fluently in Mandarin and Taiwanese, which allows me to serve a broader community with authenticity. I grew up in Taiwan and came to the United States at 18, and that journey gave me a deep appreciation for what it means to plant roots somewhere and call it home."
+                  : "我擁有 Mount Saint Mary's College 心理學學士，以及 Alliant International University 工業與組織心理學碩士學位，這些背景讓我在談判、溝通，以及理解人們真正的動機上，有實實在在的優勢。身為認證住宅專家（CRS，Certified Residential Specialist），我在數位行銷與複雜談判上具備進階的專業能力。我也能流利使用國語和台語，更真誠地服務更多元的社群。我在台灣長大，18 歲來到美國，這段經歷讓我深深體會，在一個地方落地生根、把它當成家，是什麼樣的感受。"}
+              </p>
+              <p style={{ color:'var(--ink-dim)', marginTop: 20, lineHeight: 1.8 }}>
+                {lang==="en"
+                  ? "When I am not closing deals, I am in the garden, which is actually more connected to my work than it sounds. I have a real passion for curb appeal, and I use that hands-on knowledge to help my sellers make a stunning first impression. I share my San Diego home with my husband and a wonderfully chaotic crew of rescue animals, including a chihuahua, a sulcata tortoise, parrots, and chickens. Life is full, loud, and exactly the way I like it."
+                  : "不忙著成交的時候，我多半在花園裡，這其實和我的工作比想像中更有關係。我非常重視房子的門面（curb appeal），也把親手打理花園的經驗，用來幫賣家打造令人驚豔的第一印象。我和先生住在聖地牙哥，家裡還有一群熱鬧到有點混亂的救援動物：一隻吉娃娃、一隻蘇卡達象龜、幾隻鸚鵡，還有雞。生活充實又熱鬧，正是我喜歡的樣子。"}
               </p>
               <div className="bio-credits">
                 <div className="bio-credit"><div className="num" style={{fontSize:28, lineHeight:1.1}}>{lang==="en"?<>Rising<br/>Star</>:<>新星<br/>獎</>}</div><div className="lbl">{lang==="en"?"San Diego Award":"聖地牙哥獎項"}</div></div>
