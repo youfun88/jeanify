@@ -185,7 +185,8 @@ function countWords(a) {
 
 const GA = `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-YS26F5FFHR');
 addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=G-YS26F5FFHR';document.head.appendChild(s);},1500);});</script>
-<script src="https://admin.shiptolive.com/stl-track.js" data-site="soldbyjean" data-leads="1" defer></script>`;
+<script src="https://admin.shiptolive.com/stl-track.js" data-site="soldbyjean" data-leads="1" defer></script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zwgrwwmk18");</script>`;
 
 function head(a, lang, url, enUrl, zhUrl, faqs) {
   const t = T[lang];

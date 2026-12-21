@@ -68,6 +68,13 @@ html = swap(
   `<meta name="robots" content="noindex, nofollow" />`,
   "robots meta",
 );
+// Microsoft Clarity records the live site only, not this review copy.
+html = swap(
+  html,
+  /\n<script>\(function\(c,l,a,r,i,t,y\)\{[^\n]*?"clarity","script","zwgrwwmk18"\);<\/script>/,
+  ``,
+  "Clarity tag",
+);
 html = swap(
   html,
   `<meta name="theme-color" content="#0b0d10" />`,

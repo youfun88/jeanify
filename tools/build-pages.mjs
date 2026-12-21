@@ -79,7 +79,8 @@ const LANGS = ["en", "zh"];
 const NAV = { en: D.i18n.en.nav, zh: D.i18n.zh.nav };
 const GA = `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-YS26F5FFHR');
 addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=G-YS26F5FFHR';document.head.appendChild(s);},1500);});</script>
-<script src="https://admin.shiptolive.com/stl-track.js" data-site="soldbyjean" data-leads="1" defer></script>`;
+<script src="https://admin.shiptolive.com/stl-track.js" data-site="soldbyjean" data-leads="1" defer></script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zwgrwwmk18");</script>`;
 
 // Old links and bookmarks used hash routes (/#/faq). Forward them to the real page
 // before anything paints. A reader who last chose 中文 lands on the Chinese page.
