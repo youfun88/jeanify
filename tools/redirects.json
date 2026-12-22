@@ -1,0 +1,11 @@
+{
+  "_comment": "Old addresses that crawlers still request, and the page each one now lives at. tools/build-redirects.mjs turns every entry into a small forwarding page at <from>index.html (meta refresh 0 + canonical + location.replace + a link). Keys must start and end with '/'. 'zh' is the Chinese page to offer as a second link. Old IDX listing URLs (/idx/details/..., /idx/photogallery/... and so on) are deliberately NOT here: they were other agents' MLS listings from the previous site's feed, are gone, and should stay 404 so Google drops them.",
+  "redirects": {
+    "/home/": { "to": "/", "zh": "/zh/", "note": "old site's home link (Clarity + GSC)" },
+    "/blog/": { "to": "/articles/", "zh": "/zh/articles/", "note": "old site's blog index, still in Google Search" },
+    "/guides/": { "to": "/articles/", "zh": "/zh/articles/", "note": "parent of /guides/buyer/ etc.; 404 in GSC" },
+    "/zh/guides/": { "to": "/zh/articles/", "note": "Chinese twin of /guides/" },
+    "/idx/contact/": { "to": "/contact/", "zh": "/zh/contact/", "note": "old IDX contact page (Clarity)" },
+    "/idx/map/mapsearch/": { "to": "/listings/active/", "zh": "/zh/listings/active/", "note": "old IDX map search (Clarity)" }
+  }
+}

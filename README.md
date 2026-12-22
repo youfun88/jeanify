@@ -32,6 +32,7 @@ npm run build    # compile JSX + regenerate article pages and sitemap
 | `npm run build:pages` | Prerenders every app page, English and Chinese, + `sitemap.xml` |
 | `npm run build:card` | `card/` (digital business card) |
 | `npm run build:v2` | `index.html` → `v2/index.html`, the white-background review build |
+| `npm run build:redirects` | `tools/redirects.json` → forwarding pages at old paths (`/home/`, `/guides/`, `/blog/` …) |
 | `npm run build` | All of the above, then `check:zh` |
 
 ## Layout
@@ -80,6 +81,9 @@ Every page is a real URL with its own static HTML, in English and Chinese:
 - **Old `#/` links** (`/#/faq`, `/index.html#/exchange`) are forwarded to the real path by a
   small inline script in each page's `<head>` (built from `routePath`), so bookmarks keep
   working. A visitor who last chose 中文 lands on the Chinese page.
+- **Old addresses** that crawlers still ask for are listed in `tools/redirects.json`; the build
+  writes a noindex forwarding page (meta refresh 0 + canonical + `location.replace`) at each one.
+  Add new ones there, never by hand. Old IDX listing URLs (`/idx/details/…`) stay 404 on purpose.
 - **Articles** are standalone static pages from `tools/build-articles.mjs` (no React), so if
   you add a block type, implement it in **both** `ArticleBlock` (`pages.jsx`) and
   `renderBlock` (`tools/build-articles.mjs`). `tools/check-zh.mjs` checks the Chinese overlay
