@@ -177,7 +177,7 @@ function ListingDetail({ id, lang, go }) {
               <h4>Jean Riley</h4>
               <div style={{ color:'var(--ink-dim)', fontSize:13, marginBottom: 24 }}>{lang==="en"?"Listing Agent":"委託經紀"} · {D2.agent.brokerage}</div>
               <TourRequest l={l} lang={lang} go={go} />
-              <a className="btn btn-ghost" style={{ width:'100%', justifyContent:'center' }}>{D2.agent.phone}</a>
+              <a className="btn btn-ghost" style={{ width:'100%', justifyContent:'center' }} href={"tel:" + D2.agent.phone.replace(/[^0-9+]/g, "")}>{D2.agent.phone}</a>
             </aside>
           </div>
         </div>
@@ -198,7 +198,11 @@ const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
 function TourRequest({ l, lang, go }) {
   const en = lang !== "zh";
-  const prefill = (lg) => lg === "zh" ? "我想預約參觀 " + l.street + "。" : "I'd like to tour " + l.street + ".";
+  // Sold homes can't be toured (12-23, Yufan): same form, asking for similar homes instead.
+  const sold = l.status === "sold";
+  const prefill = (lg) => sold
+    ? (lg === "zh" ? "我想找類似 " + l.street + " 的房子。" : "I'm interested in homes like " + l.street + ".")
+    : (lg === "zh" ? "我想預約參觀 " + l.street + "。" : "I'd like to tour " + l.street + ".");
   const [open, setOpen] = uS2(false);
   const [data, setData] = uS2(null); // null = not started; kept across close/reopen
   const [errors, setErrors] = uS2({});
@@ -223,16 +227,16 @@ function TourRequest({ l, lang, go }) {
   return (
     <>
       <a ref={triggerRef} className="btn btn-primary arrow-right" style={{ width:'100%', justifyContent:'center', marginBottom: 12 }}
-        href={link.href} onClick={openForm} aria-haspopup="dialog">{en?"Schedule Tour":"預約看屋"}</a>
+        href={link.href} onClick={openForm} aria-haspopup="dialog">{sold ? (en ? "Ask About Similar Homes" : "詢問類似房源") : (en ? "Schedule Tour" : "預約看屋")}</a>
       {open && data && (
-        <TourDialog l={l} en={en} data={data} setData={setData} errors={errors} setErrors={setErrors}
+        <TourDialog l={l} en={en} sold={sold} data={data} setData={setData} errors={errors} setErrors={setErrors}
           status={status} setStatus={setStatus} onClose={close} />
       )}
     </>
   );
 }
 
-function TourDialog({ l, en, data, setData, errors, setErrors, status, setStatus, onClose }) {
+function TourDialog({ l, en, sold, data, setData, errors, setErrors, status, setStatus, onClose }) {
   const dlgRef = uR2(null);
   const refs = { name: uR2(null), email: uR2(null) };
   const titleId = "tour-title-" + l.id;
@@ -291,14 +295,14 @@ function TourDialog({ l, en, data, setData, errors, setErrors, status, setStatus
         phone: data.phone.trim(),
         listing: address + " (" + l.id + ")",
         listing_url: location.origin + location.pathname,
-        preferred_time: data.when.trim(),
+        ...(sold ? {} : { preferred_time: data.when.trim() }),
         message: data.message.trim(),
         page_language: en ? "English" : "中文",
         ...(bot ? { botcheck: "on" } : {}),
       }, {
-        subject: "Tour request: " + l.street + " (SoldByJean.com)",
-        formName: "SoldByJean.com Tour Request",
-        interest: "Tour request: " + l.street,
+        subject: (sold ? "Similar homes request: " : "Tour request: ") + l.street + " (SoldByJean.com)",
+        formName: sold ? "SoldByJean.com Similar Homes Request" : "SoldByJean.com Tour Request",
+        interest: (sold ? "Similar homes request: " : "Tour request: ") + l.street,
       });
       setStatus("sent");
     } catch (_) {
@@ -327,26 +331,28 @@ function TourDialog({ l, en, data, setData, errors, setErrors, status, setStatus
       onClick={(e) => { if (e.target === dlgRef.current) onClose(); }}>
       <div className="tour-inner">
         <button type="button" className="tour-close" onClick={onClose} aria-label={en ? "Close" : "關閉"}>×</button>
-        <span className="eyebrow">{en ? "Schedule a Tour" : "預約看屋"}</span>
+        <span className="eyebrow">{sold ? (en ? "Similar Homes" : "類似房源") : (en ? "Schedule a Tour" : "預約看屋")}</span>
         <h3 id={titleId} className="tour-title">{l.street}</h3>
         <div className="tour-area">{l.area}</div>
         {status === "sent" ? (
           <div className="tour-sent" role="status">
-            <div className="tour-sent-head">{en ? "Thank you. Your request is with Jean." : "已收到，謝謝您。預約已送到 Jean 手上。"}</div>
+            <div className="tour-sent-head">{en ? "Thank you. Your request is with Jean." : sold ? "已收到，謝謝您。訊息已送到 Jean 手上。" : "已收到，謝謝您。預約已送到 Jean 手上。"}</div>
             <p>{en
-              ? <>She will reply within one business day to confirm a time. Need it sooner? Call <a href={tel}>{phone}</a>.</>
-              : <>Jean 會在一個工作日內回覆，與您確認時間。急件請直接致電 <a href={tel}>{phone}</a>。</>}</p>
+              ? <>She will reply within one business day{sold ? "" : " to confirm a time"}. Need it sooner? Call <a href={tel}>{phone}</a>.</>
+              : <>Jean 會在一個工作日內回覆{sold ? "" : "，與您確認時間"}。急件請直接致電 <a href={tel}>{phone}</a>。</>}</p>
             <button type="button" className="btn btn-ghost tour-done" onClick={onClose}>{en ? "Close" : "關閉"}</button>
           </div>
         ) : (
           <form onSubmit={onSubmit} noValidate aria-label={en ? "Tour request" : "預約看屋"}>
-            <p className="tour-lede">{en ? "Send Jean a few details and she will confirm a time with you." : "留下聯絡方式，Jean 會親自與您確認看屋時間。"}</p>
+            <p className="tour-lede">{sold
+              ? (en ? "This home has sold. Tell Jean what you're looking for and she will share similar homes." : "這間已成交。告訴 Jean 您想找的條件，她會推薦類似的房子。")
+              : (en ? "Send Jean a few details and she will confirm a time with you." : "留下聯絡方式，Jean 會親自與您確認看屋時間。")}</p>
             <div className="form-row-2">
               {field("name", en ? "Name" : "姓名", { autoComplete: "name" })}
               {field("phone", en ? "Phone" : "電話", { type: "tel", autoComplete: "tel" }, true)}
             </div>
             {field("email", en ? "Email" : "電子郵件", { type: "email", autoComplete: "email", inputMode: "email" })}
-            {field("when", en ? "Preferred date and time" : "希望看屋時間", { placeholder: en ? "e.g. Saturday afternoon" : "例如：週六下午" }, true)}
+            {!sold && field("when", en ? "Preferred date and time" : "希望看屋時間", { placeholder: en ? "e.g. Saturday afternoon" : "例如：週六下午" }, true)}
             {field("message", en ? "Message" : "訊息", null, true)}
             {/* Honeypot: hidden from people; bots tick it and Web3Forms drops the submission. */}
             <input type="checkbox" name="botcheck" style={{ display: "none" }} tabIndex="-1" autoComplete="off" />
@@ -359,7 +365,7 @@ function TourDialog({ l, en, data, setData, errors, setErrors, status, setStatus
             )}
             <button type="submit" className="btn btn-primary arrow-right tour-submit" onClick={onSubmitClick}
               disabled={status === "sending"} aria-disabled={status === "sending" ? "true" : undefined}>
-              {status === "sending" ? (en ? "Sending…" : "傳送中…") : status === "error" ? (en ? "Try Again" : "再試一次") : (en ? "Send Tour Request" : "送出預約")}
+              {status === "sending" ? (en ? "Sending…" : "傳送中…") : status === "error" ? (en ? "Try Again" : "再試一次") : sold ? (en ? "Send Request" : "送出") : (en ? "Send Tour Request" : "送出預約")}
             </button>
             <p className="est-note">{en ? "Goes directly to Jean's inbox." : "直接送到 Jean 的信箱。"}</p>
           </form>
