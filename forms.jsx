@@ -11,9 +11,10 @@ const WEB3FORMS_KEY = "b5f6ae82-dc56-42c1-b3a0-79ee29d3586d";
 async function submitLead(fields, { subject, formName, interest }) {
   // Copy for the admin inbox (fire-and-forget, after Web3Forms answers or fails): name, email, phone as they are,
   // every other field as "key: value" lines in the message.
-  const { name, email, phone, ...rest } = fields;
+  // botcheck (honeypot) goes to the admin copy as its own field, as the contact form does, not into the message.
+  const { name, email, phone, botcheck, ...rest } = fields;
   const extra = Object.entries(rest).filter(([, v]) => v != null && String(v).trim() !== "").map(([k, v]) => k.replace(/_/g, " ") + ": " + v).join("\n");
-  const copy = () => copyToAdmin({ formName, name, email, phone, interest, message: extra });
+  const copy = () => copyToAdmin({ formName, name, email, phone, interest, message: extra, botcheck });
   try { return await sendWeb3(fields, subject, formName); }
   finally { copy(); }
 }
@@ -479,4 +480,4 @@ function VideosPage({ lang, go }) {
   );
 }
 
-window.JR_FORMS = { EstimatorPage, ContactPage, VideosPage };
+window.JR_FORMS = { EstimatorPage, ContactPage, VideosPage, submitLead };

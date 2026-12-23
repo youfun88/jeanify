@@ -1,5 +1,5 @@
 /* global React */
-const { useState: uS2, useEffect: uE2 } = React;
+const { useState: uS2, useEffect: uE2, useRef: uR2 } = React;
 const { D: D2, ListingCard: LC } = window.JR_CORE;
 
 // ---------- LISTINGS ----------
@@ -176,13 +176,196 @@ function ListingDetail({ id, lang, go }) {
               <div className="test-avatar" style={{ width:64, height:64, fontSize:24, marginBottom:16 }}>JR</div>
               <h4>Jean Riley</h4>
               <div style={{ color:'var(--ink-dim)', fontSize:13, marginBottom: 24 }}>{lang==="en"?"Listing Agent":"委託經紀"} · {D2.agent.brokerage}</div>
-              <a className="btn btn-primary arrow-right" style={{ width:'100%', justifyContent:'center', marginBottom: 12 }} {...go.link("contact")}>{lang==="en"?"Schedule Tour":"預約看屋"}</a>
+              <TourRequest l={l} lang={lang} go={go} />
               <a className="btn btn-ghost" style={{ width:'100%', justifyContent:'center' }}>{D2.agent.phone}</a>
             </aside>
           </div>
         </div>
       </section>
     </div>
+  );
+}
+
+// ---------- TOUR REQUEST ----------
+// "Schedule Tour" opens a short form in a modal on the listing itself; it used to send
+// visitors to /contact/, where they had to start over (one left without sending, 12-23).
+// The link keeps its /contact/ href, so without JS (or before hydration) it still works.
+// Sends through the same Web3Forms + admin-copy helper as every other form (forms.jsx).
+// stl-track.js logs the form's submit event as generate_lead (label = aria-label), so
+// validation runs on the submit button's click: an invalid form never fires submit.
+const TOUR_EMPTY = { name: "", email: "", phone: "", when: "", message: "" };
+const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+function TourRequest({ l, lang, go }) {
+  const en = lang !== "zh";
+  const prefill = (lg) => lg === "zh" ? "我想預約參觀 " + l.street + "。" : "I'd like to tour " + l.street + ".";
+  const [open, setOpen] = uS2(false);
+  const [data, setData] = uS2(null); // null = not started; kept across close/reopen
+  const [errors, setErrors] = uS2({});
+  const [status, setStatus] = uS2("idle"); // idle | sending | sent | error
+  const triggerRef = uR2(null);
+  const link = go.link("contact");
+
+  const openForm = (e) => {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    if (status === "sent") setStatus("idle");
+    if (!data) setData({ ...TOUR_EMPTY, message: prefill(lang) });
+    setOpen(true);
+  };
+  const close = () => {
+    setOpen(false);
+    if (status === "sent") { setData(null); setStatus("idle"); setErrors({}); }
+    // Focus back on the button that opened it.
+    setTimeout(() => { if (triggerRef.current) triggerRef.current.focus(); }, 0);
+  };
+
+  return (
+    <>
+      <a ref={triggerRef} className="btn btn-primary arrow-right" style={{ width:'100%', justifyContent:'center', marginBottom: 12 }}
+        href={link.href} onClick={openForm} aria-haspopup="dialog">{en?"Schedule Tour":"預約看屋"}</a>
+      {open && data && (
+        <TourDialog l={l} en={en} data={data} setData={setData} errors={errors} setErrors={setErrors}
+          status={status} setStatus={setStatus} onClose={close} />
+      )}
+    </>
+  );
+}
+
+function TourDialog({ l, en, data, setData, errors, setErrors, status, setStatus, onClose }) {
+  const dlgRef = uR2(null);
+  const refs = { name: uR2(null), email: uR2(null) };
+  const titleId = "tour-title-" + l.id;
+  const phone = D2.agent.phone;
+  const tel = "tel:" + phone.replace(/[^0-9+]/g, "");
+
+  const closeRef = uR2(onClose);
+  closeRef.current = onClose;
+  // After a successful send the form is replaced: put focus on the Close button.
+  uE2(() => {
+    if (status === "sent" && dlgRef.current) { const b = dlgRef.current.querySelector("button.tour-done"); if (b) b.focus(); }
+  }, [status]);
+  uE2(() => {
+    const dlg = dlgRef.current;
+    if (!dlg) return;
+    if (dlg.showModal && !dlg.open) dlg.showModal();
+    const lock = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = "hidden";
+    // Escape: the browser fires "cancel"; React state decides when it closes.
+    const onCancel = (e) => { e.preventDefault(); closeRef.current(); };
+    dlg.addEventListener("cancel", onCancel);
+    const first = dlg.querySelector("input:not([type=checkbox]), button.tour-done");
+    if (first) first.focus();
+    return () => { dlg.removeEventListener("cancel", onCancel); document.documentElement.style.overflow = lock; };
+  }, []);
+
+  const set = (k) => (e) => {
+    const v = e.target.value;
+    setData(d => ({ ...d, [k]: v }));
+    if (errors[k]) setErrors(er => ({ ...er, [k]: "" }));
+  };
+
+  const validate = () => {
+    const er = {};
+    if (!data.name.trim()) er.name = en ? "Please enter your name." : "請填寫姓名。";
+    if (!data.email.trim()) er.email = en ? "Please enter your email." : "請填寫電子郵件。";
+    else if (!EMAIL_RE.test(data.email.trim())) er.email = en ? "Please check your email address." : "電子郵件格式不正確，請再確認。";
+    setErrors(er);
+    const bad = ["name", "email"].find(k => er[k]);
+    if (bad && refs[bad].current) refs[bad].current.focus();
+    return !bad;
+  };
+
+  const onSubmitClick = (e) => { if (status === "sending" || !validate()) e.preventDefault(); };
+
+  const onSubmit = async (e) => {
+    e.preventDefault();
+    if (status === "sending") return;
+    const bot = e.currentTarget.elements.botcheck && e.currentTarget.elements.botcheck.checked;
+    setStatus("sending");
+    const address = l.street + ", " + l.area;
+    try {
+      await window.JR_FORMS.submitLead({
+        name: data.name.trim(),
+        email: data.email.trim(),
+        phone: data.phone.trim(),
+        listing: address + " (" + l.id + ")",
+        listing_url: location.origin + location.pathname,
+        preferred_time: data.when.trim(),
+        message: data.message.trim(),
+        page_language: en ? "English" : "中文",
+        ...(bot ? { botcheck: "on" } : {}),
+      }, {
+        subject: "Tour request: " + l.street + " (SoldByJean.com)",
+        formName: "SoldByJean.com Tour Request",
+        interest: "Tour request: " + l.street,
+      });
+      setStatus("sent");
+    } catch (_) {
+      setStatus("error");
+    }
+  };
+
+  const field = (k, label, props, optional) => {
+    const err = errors[k];
+    const id = "tour-" + k + "-" + l.id;
+    return (
+      <div className="input-row">
+        <label htmlFor={id}>{label}{optional && <span className="tour-opt">{en ? " (optional)" : "（選填）"}</span>}</label>
+        {k === "message"
+          ? <textarea id={id} name={k} value={data[k]} onChange={set(k)} rows={3} />
+          : <input id={id} name={k} ref={refs[k]} value={data[k]} onChange={set(k)}
+              aria-invalid={err ? "true" : undefined} aria-describedby={err ? id + "-err" : undefined}
+              aria-required={optional ? undefined : "true"} {...props} />}
+        {err && <span id={id + "-err"} className="tour-err">{err}</span>}
+      </div>
+    );
+  };
+
+  return (
+    <dialog ref={dlgRef} className="tour-dialog" aria-labelledby={titleId}
+      onClick={(e) => { if (e.target === dlgRef.current) onClose(); }}>
+      <div className="tour-inner">
+        <button type="button" className="tour-close" onClick={onClose} aria-label={en ? "Close" : "關閉"}>×</button>
+        <span className="eyebrow">{en ? "Schedule a Tour" : "預約看屋"}</span>
+        <h3 id={titleId} className="tour-title">{l.street}</h3>
+        <div className="tour-area">{l.area}</div>
+        {status === "sent" ? (
+          <div className="tour-sent" role="status">
+            <div className="tour-sent-head">{en ? "Thank you. Your request is with Jean." : "已收到，謝謝您。預約已送到 Jean 手上。"}</div>
+            <p>{en
+              ? <>She will reply within one business day to confirm a time. Need it sooner? Call <a href={tel}>{phone}</a>.</>
+              : <>Jean 會在一個工作日內回覆，與您確認時間。急件請直接致電 <a href={tel}>{phone}</a>。</>}</p>
+            <button type="button" className="btn btn-ghost tour-done" onClick={onClose}>{en ? "Close" : "關閉"}</button>
+          </div>
+        ) : (
+          <form onSubmit={onSubmit} noValidate aria-label={en ? "Tour request" : "預約看屋"}>
+            <p className="tour-lede">{en ? "Send Jean a few details and she will confirm a time with you." : "留下聯絡方式，Jean 會親自與您確認看屋時間。"}</p>
+            <div className="form-row-2">
+              {field("name", en ? "Name" : "姓名", { autoComplete: "name" })}
+              {field("phone", en ? "Phone" : "電話", { type: "tel", autoComplete: "tel" }, true)}
+            </div>
+            {field("email", en ? "Email" : "電子郵件", { type: "email", autoComplete: "email", inputMode: "email" })}
+            {field("when", en ? "Preferred date and time" : "希望看屋時間", { placeholder: en ? "e.g. Saturday afternoon" : "例如：週六下午" }, true)}
+            {field("message", en ? "Message" : "訊息", null, true)}
+            {/* Honeypot: hidden from people; bots tick it and Web3Forms drops the submission. */}
+            <input type="checkbox" name="botcheck" style={{ display: "none" }} tabIndex="-1" autoComplete="off" />
+            {status === "error" && (
+              <div className="form-status error" role="alert">
+                {en
+                  ? <>That didn't send. Please try again, or call <a href={tel}>{phone}</a> or message Jean on LINE ({D2.agent.lineId}).</>
+                  : <>傳送失敗。請再試一次，或致電 <a href={tel}>{phone}</a>、透過 LINE（{D2.agent.lineId}）留言。</>}
+              </div>
+            )}
+            <button type="submit" className="btn btn-primary arrow-right tour-submit" onClick={onSubmitClick}
+              disabled={status === "sending"} aria-disabled={status === "sending" ? "true" : undefined}>
+              {status === "sending" ? (en ? "Sending…" : "傳送中…") : status === "error" ? (en ? "Try Again" : "再試一次") : (en ? "Send Tour Request" : "送出預約")}
+            </button>
+            <p className="est-note">{en ? "Goes directly to Jean's inbox." : "直接送到 Jean 的信箱。"}</p>
+          </form>
+        )}
+      </div>
+    </dialog>
   );
 }
 

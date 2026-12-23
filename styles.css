@@ -2302,3 +2302,50 @@ a.article-card { text-decoration: none; color: inherit; }
 @media (min-width: 1025px) and (max-width: 1320px) {
   .nav-phone { display: none; }
 }
+
+/* ---------- Tour request (listing pages: Schedule Tour opens this modal) ---------- */
+.tour-dialog {
+  width: calc(100% - 32px);
+  max-width: 560px;
+  max-height: calc(100dvh - 48px);
+  padding: 0;
+  margin: auto;
+  background: var(--bg-elev);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.tour-dialog::backdrop { background: rgba(5, 6, 8, 0.78); }
+.tour-inner { position: relative; padding: 40px 40px 32px; }
+.tour-close {
+  position: absolute; top: 8px; right: 8px;
+  width: 44px; height: 44px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px; line-height: 1; color: var(--ink-dim);
+  background: none; border: 0; cursor: pointer;
+}
+.tour-close:hover, .tour-close:focus-visible { color: var(--brass); }
+.tour-title { margin: 14px 44px 4px 0; font-size: clamp(26px, 4vw, 34px); }
+.tour-area { color: var(--ink-dim); font-size: 14px; margin-bottom: 20px; }
+.tour-lede { color: var(--ink-dim); font-size: 15px; line-height: 1.6; margin: 0 0 24px; }
+.tour-dialog .input-row { margin-bottom: 16px; }
+.tour-dialog .input-row input, .tour-dialog .input-row textarea { min-height: 44px; }
+.tour-dialog .input-row textarea { min-height: 88px; }
+.tour-dialog .input-row input[aria-invalid="true"] { border-color: #d9534f; }
+.tour-opt { text-transform: none; letter-spacing: 0.04em; }
+.tour-err { color: #e08b8b; font-size: 13px; line-height: 1.4; }
+.tour-dialog .form-status { margin: 4px 0 16px; }
+.tour-dialog .form-status a, .tour-sent a { color: var(--brass); }
+.tour-submit { width: 100%; justify-content: center; min-height: 52px; margin-top: 8px; }
+.tour-submit[disabled] { opacity: 0.6; cursor: progress; }
+.tour-sent { padding: 28px 24px; border: 1px solid var(--brass); background: var(--brass-soft); text-align: center; }
+.tour-sent-head { font-family: var(--font-display); font-size: 26px; color: var(--brass); margin-bottom: 8px; }
+.tour-sent p { color: var(--ink-dim); font-size: 15px; line-height: 1.6; margin: 0; }
+.tour-done { margin-top: 20px; min-height: 44px; }
+@media (max-width: 640px) {
+  /* Phones: a bottom sheet, full width, 16px inputs so iOS doesn't zoom on focus. */
+  .tour-dialog { width: 100%; max-width: 100%; max-height: 92dvh; margin: auto 0 0; border-width: 1px 0 0; }
+  .tour-inner { padding: 28px 20px calc(24px + env(safe-area-inset-bottom)); }
+  .tour-dialog .input-row input, .tour-dialog .input-row textarea { font-size: 16px; }
+}
