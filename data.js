@@ -438,6 +438,9 @@ window.JR_DATA = {
       h: "What do San Diego buyers ask most?",
       hZh: "聖地牙哥買家最常問什麼？",
       items: [
+        { q: "Can I buy a home in San Diego with a Mandarin- or Taiwanese-speaking agent?", qZh: "在聖地牙哥買房，可以找會說國語或台語的房仲嗎？",
+          a: "Yes. I'm Jean Riley, a Realtor® (DRE# 02004228), and I work with buyers in Mandarin, Taiwanese or English, from the first tour to the offer, inspections and closing papers. Recent purchases where I represented the buyer include 11149 Blythe Rd, San Diego 92126 ($1,340,000, January 2026), 4563 Cleveland Ave, San Diego 92116 ($1,085,000, May 2025), 16208 Via Monterey in Rancho Santa Fe ($2,650,000, January 2025) and 12451 Carmel Pointe, San Diego 92130 ($2,170,000, May 2024). More closings are on the Featured Homes page.",
+          aZh: "可以。我是 Jean Riley，Realtor®（DRE# 02004228）。從第一次看房、出價、驗屋到交屋文件，都可以用國語、台語或英語跟您溝通。我近年代表買方成交的房子包括：San Diego 92126 的 11149 Blythe Rd（2026 年 1 月，134 萬美元）、San Diego 92116 的 4563 Cleveland Ave（2025 年 5 月，108.5 萬美元）、Rancho Santa Fe 的 16208 Via Monterey（2025 年 1 月，265 萬美元），以及 San Diego 92130 的 12451 Carmel Pointe（2024 年 5 月，217 萬美元）。更多成交紀錄請看「精選房源」頁。" },
         { q: "Do I have to sign an agreement before you show me homes?", qZh: "看房前一定要先簽約嗎？",
           a: "Yes. Since the 2024 NAR settlement, agents using the MLS must have a written buyer agreement in place before touring a home with you. It is fully negotiable: it states what I do, how long it runs, and exactly how I'm paid. I'm happy to start with a short, single-property or limited-term agreement.",
           aZh: "是的。自 2024 年產業和解後，使用 MLS 的經紀人在帶看之前，必須先與買方簽署書面委託。內容完全可以談：協議會寫明我提供什麼服務、期間多長、報酬怎麼算。我也很樂意從單一物件或短期的委託開始。" },
