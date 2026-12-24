@@ -645,7 +645,7 @@ function FAQPage({ lang, go }) {
 function GuideDetail({ kind, lang, go }) {
   const titles = {
     buyer: { en: "The Buyer's Guide", zh: "買家指南", sub: { en: "From pre-approval to keys in hand.", zh: "從預先批貸到拿到鑰匙" } },
-    seller: { en: "The Seller's Guide", zh: "賣家指南", sub: { en: "Pricing, preparation, marketing and negotiation.", zh: "定價、準備、營銷與談判" } },
+    seller: { en: "The Seller's Guide", zh: "賣家指南", h1Zh: "聖地牙哥賣家指南", sub: { en: "Pricing, preparation, marketing and negotiation.", zh: "定價、準備、營銷與談判" } },
     "1031": { en: "1031 Exchange Primer", zh: "1031 交換入門", sub: { en: "Identification windows and replacement strategy.", zh: "識別期與替代房產策略" } },
   };
   const meta = titles[kind] || titles.buyer;
@@ -731,7 +731,7 @@ function GuideDetail({ kind, lang, go }) {
         <div className="container">
           <div className="breadcrumbs"><a {...go.link("articles")}>{lang==="en"?"Resources":"資源"}</a><span>/</span>{lang==="en" ? meta.en : meta.zh}</div>
           <span className="eyebrow">{lang==="en"?"Guide":"指南"}</span>
-          <h1 style={{ marginTop: 20 }}><em>{lang==="en" ? meta.en : meta.zh}</em></h1>
+          <h1 style={{ marginTop: 20 }}><em>{lang==="en" ? meta.en : (meta.h1Zh || meta.zh)}</em></h1>
           <p className="lede">{lang==="en" ? meta.sub.en : meta.sub.zh}</p>
         </div>
       </header>

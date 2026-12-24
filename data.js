@@ -456,6 +456,9 @@ window.JR_DATA = {
       h: "What do San Diego sellers ask most?",
       hZh: "聖地牙哥賣家最常問什麼？",
       items: [
+        { q: "Can I sell my San Diego home with a Mandarin- or Taiwanese-speaking agent?", qZh: "在聖地牙哥賣房，可以找會說國語或台語的房仲嗎？",
+          a: "Yes. I'm Jean Riley, a Realtor® (DRE# 02004228), and I can handle every step of your sale in Mandarin, Taiwanese or English, from pricing and preparation to the contract and closing papers. Recent sales where I represented the seller include 17134 Monterey Ridge Way in 4S Ranch ($2,050,000, November 2025), 13360 Russet Leaf Ln, San Diego 92129 ($1,487,000, May 2025), 7155 Calabria Ct Unit D, San Diego 92122 ($1,080,000, November 2024) and 6686 Torenia Trl, San Diego 92130 ($1,880,000, February 2024). More closings are on the Featured Homes page.",
+          aZh: "可以。我是 Jean Riley，Realtor®（DRE# 02004228）。賣房的每一步，從定價、上市前準備到合約和交屋文件，都可以用國語、台語或英語跟您溝通。我近年代表賣方成交的房子包括：4S Ranch 的 17134 Monterey Ridge Way（2025 年 11 月，205 萬美元）、San Diego 92129 的 13360 Russet Leaf Ln（2025 年 5 月，148.7 萬美元）、San Diego 92122 的 7155 Calabria Ct Unit D（2024 年 11 月，108 萬美元），以及 San Diego 92130 的 6686 Torenia Trl（2024 年 2 月，188 萬美元）。更多成交紀錄請看「精選房源」頁。" },
         { q: "Do you sell homes in Carmel Valley and 4S Ranch?", qZh: "您有在 Carmel Valley 和 4S Ranch 賣房嗎？",
           a: "Yes. Along with the coastal corridor, I work the North County master-planned communities: Carmel Valley, Pacific Highlands Ranch, 4S Ranch, Del Sur, Carlsbad and Rancho Santa Fe. My listing-side closings include 17134 Monterey Ridge Way in 4S Ranch.",
           aZh: "有。除了沿海一帶，我也經營北郡的規劃社區：Carmel Valley、Pacific Highlands Ranch、4S Ranch、Del Sur、Carlsbad 與 Rancho Santa Fe。我代表賣方成交的物件，包括 4S Ranch 的 17134 Monterey Ridge Way。" },
