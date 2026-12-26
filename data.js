@@ -98,6 +98,7 @@ window.JR_DATA = {
 
     // Real sold history from Zillow (jean's profile @JeanSD) — closings ≥ $1M,
     // plus s22 (708 Kettner Blvd, Downtown; Jean's own answer in the Questions box, 2026-12-15).
+    // plus s23 (2500 Torrey Pines Rd #703, La Jolla, buyer side, $860,000, 2017-03-17; Jean's Questions answers 2026-12-24 and 12-26).
     // Total Zillow-verified sales: 197 (this list is a subset).
     // `side` = "list" (Jean represented seller) | "buy" | "both"
     // `videoId` = optional YouTube video tour (matches data.videos[].id)
@@ -122,6 +123,7 @@ window.JR_DATA = {
     { id: "s19", status: "sold", price: "$1,671,167", street: "13060 Callcott Way", area: "San Diego, CA 92130", soldDate: "2023 · 09", side: "buy", image: "uploads/house/13060 Callcott Way.jpg" },
     { id: "s20", status: "sold", price: "$1,090,000", street: "16391 Veridian Cir", area: "San Diego, CA 92127", soldDate: "2023 · 08", side: "buy", image: "uploads/house/16391 Veridian Cir.webp" },
     { id: "s21", status: "sold", price: "$1,300,000", street: "1875 Gamay Ter", area: "Chula Vista, CA 91913", soldDate: "2023 · 07", side: "both", image: "uploads/house/1875 Gamay Ter.webp" },
+    { id: "s23", status: "sold", price: "$860,000", street: "2500 Torrey Pines Rd #703", area: "La Jolla, CA 92037", soldDate: "2017 · 03", side: "buy" },
     { id: "s22", status: "sold", price: "$760,000", street: "708 Kettner Blvd", area: "San Diego, CA 92101", soldDate: "2017 · 02", side: "list" },
 
   ],
