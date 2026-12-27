@@ -424,7 +424,7 @@ window.JR_DATA = {
       items: [
         { q: "What is Jeanify?", qZh: "Jeanify 是什麼？",
           a: "Jeanify is my team. I'm Jean Riley, a Realtor® (DRE# 02004228). The name is a verb: the work of turning what you are looking for into where you actually live.",
-          aZh: "Jeanify 是我的團隊。我是 Realtor® Jean Riley（DRE# 02004228）。這個名字是一個動詞：把您所尋找的，變成您真正居住的地方。" },
+          aZh: "Jeanify 是我的團隊。我是 Realtor® Jean Riley 謝宜君（DRE# 02004228）。這個名字是一個動詞：把您所尋找的，變成您真正居住的地方。" },
         { q: "Which languages do you speak?", qZh: "您會說哪些語言？",
           a: "English, Mandarin and Taiwanese. About 40% of my clients prefer to do business in Mandarin, and all documents can be reviewed in either language.",
           aZh: "英語、國語與台語。約有四成客戶偏好用中文洽談，文件也可以中英對照說明。" },
@@ -440,6 +440,9 @@ window.JR_DATA = {
       h: "What do San Diego buyers ask most?",
       hZh: "聖地牙哥買家最常問什麼？",
       items: [
+        { q: "Can I buy a home in San Diego with a Mandarin- or Taiwanese-speaking agent?", qZh: "在聖地牙哥買房，可以找會說國語或台語的房仲嗎？",
+          a: "Yes. I'm Jean Riley, a Realtor® (DRE# 02004228), and I work with buyers in Mandarin, Taiwanese or English, from the first tour to the offer, inspections and closing papers. Recent purchases where I represented the buyer include 11149 Blythe Rd, San Diego 92126 ($1,340,000, January 2026), 4563 Cleveland Ave, San Diego 92116 ($1,085,000, May 2025), 16208 Via Monterey in Rancho Santa Fe ($2,650,000, January 2025) and 12451 Carmel Pointe, San Diego 92130 ($2,170,000, May 2024). More closings are on the Featured Homes page.",
+          aZh: "可以。我是 Jean Riley 謝宜君，Realtor®（DRE# 02004228）。從第一次看房、出價、驗屋到交屋文件，都可以用國語、台語或英語跟您溝通。我近年代表買方成交的房子包括：San Diego 92126 的 11149 Blythe Rd（2026 年 1 月，134 萬美元）、San Diego 92116 的 4563 Cleveland Ave（2025 年 5 月，108.5 萬美元）、Rancho Santa Fe 的 16208 Via Monterey（2025 年 1 月，265 萬美元），以及 San Diego 92130 的 12451 Carmel Pointe（2024 年 5 月，217 萬美元）。更多成交紀錄請看「精選房源」頁。" },
         { q: "Do I have to sign an agreement before you show me homes?", qZh: "看房前一定要先簽約嗎？",
           a: "Yes. Since the 2024 NAR settlement, agents using the MLS must have a written buyer agreement in place before touring a home with you. It is fully negotiable: it states what I do, how long it runs, and exactly how I'm paid. I'm happy to start with a short, single-property or limited-term agreement.",
           aZh: "是的。自 2024 年產業和解後，使用 MLS 的經紀人在帶看之前，必須先與買方簽署書面委託。內容完全可以談：協議會寫明我提供什麼服務、期間多長、報酬怎麼算。我也很樂意從單一物件或短期的委託開始。" },
@@ -460,7 +463,7 @@ window.JR_DATA = {
       items: [
         { q: "Can I sell my San Diego home with a Mandarin- or Taiwanese-speaking agent?", qZh: "在聖地牙哥賣房，可以找會說國語或台語的房仲嗎？",
           a: "Yes. I'm Jean Riley, a Realtor® (DRE# 02004228), and I can handle every step of your sale in Mandarin, Taiwanese or English, from pricing and preparation to the contract and closing papers. Recent sales where I represented the seller include 17134 Monterey Ridge Way in 4S Ranch ($2,050,000, November 2025), 13360 Russet Leaf Ln, San Diego 92129 ($1,487,000, May 2025), 7155 Calabria Ct Unit D, San Diego 92122 ($1,080,000, November 2024) and 6686 Torenia Trl, San Diego 92130 ($1,880,000, February 2024). More closings are on the Featured Homes page.",
-          aZh: "可以。我是 Jean Riley，Realtor®（DRE# 02004228）。賣房的每一步，從定價、上市前準備到合約和交屋文件，都可以用國語、台語或英語跟您溝通。我近年代表賣方成交的房子包括：4S Ranch 的 17134 Monterey Ridge Way（2025 年 11 月，205 萬美元）、San Diego 92129 的 13360 Russet Leaf Ln（2025 年 5 月，148.7 萬美元）、San Diego 92122 的 7155 Calabria Ct Unit D（2024 年 11 月，108 萬美元），以及 San Diego 92130 的 6686 Torenia Trl（2024 年 2 月，188 萬美元）。更多成交紀錄請看「精選房源」頁。" },
+          aZh: "可以。我是 Jean Riley 謝宜君，Realtor®（DRE# 02004228）。賣房的每一步，從定價、上市前準備到合約和交屋文件，都可以用國語、台語或英語跟您溝通。我近年代表賣方成交的房子包括：4S Ranch 的 17134 Monterey Ridge Way（2025 年 11 月，205 萬美元）、San Diego 92129 的 13360 Russet Leaf Ln（2025 年 5 月，148.7 萬美元）、San Diego 92122 的 7155 Calabria Ct Unit D（2024 年 11 月，108 萬美元），以及 San Diego 92130 的 6686 Torenia Trl（2024 年 2 月，188 萬美元）。更多成交紀錄請看「精選房源」頁。" },
         { q: "Do you sell homes in Carmel Valley and 4S Ranch?", qZh: "您有在 Carmel Valley 和 4S Ranch 賣房嗎？",
           a: "Yes. Along with the coastal corridor, I work the North County master-planned communities: Carmel Valley, Pacific Highlands Ranch, 4S Ranch, Del Sur, Carlsbad and Rancho Santa Fe. My listing-side closings include 17134 Monterey Ridge Way in 4S Ranch.",
           aZh: "有。除了沿海一帶，我也經營北郡的規劃社區：Carmel Valley、Pacific Highlands Ranch、4S Ranch、Del Sur、Carlsbad 與 Rancho Santa Fe。我代表賣方成交的物件，包括 4S Ranch 的 17134 Monterey Ridge Way。" },

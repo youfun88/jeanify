@@ -14,7 +14,7 @@ function AboutPage({ lang, go }) {
               constructed. 始終 stays in ink so the brass accent lands on the idiom
               intact rather than splitting it. */}
           <h1 style={{ marginTop: 20 }}>{lang==="en" ? <>Treating clients <em>like royalty</em>.</> : <>始終 <em>以客為尊</em></>}</h1>
-          <p className="lede">{lang==="en"?<>Realtor® Jean Riley · {D3.agent.license} · {D3.agent.brokerage} ({D3.agent.brokerageLicense}) · San Diego's Rising Star Real Estate Agent.</>:<>Realtor® Jean Riley · {D3.agent.license} · {D3.agent.brokerage} ({D3.agent.brokerageLicense}) · 聖地牙哥新星地產經紀。</>}</p>
+          <p className="lede">{lang==="en"?<>Realtor® Jean Riley · {D3.agent.license} · {D3.agent.brokerage} ({D3.agent.brokerageLicense}) · San Diego's Rising Star Real Estate Agent.</>:<>Realtor® Jean Riley 謝宜君 · {D3.agent.license} · {D3.agent.brokerage} ({D3.agent.brokerageLicense}) · 聖地牙哥新星地產經紀。</>}</p>
         </div>
       </header>
       <section className="section">
@@ -130,7 +130,7 @@ function AboutPage({ lang, go }) {
               ? <>Our mission is for you to be so <em style={{color:'var(--brass)'}}>outrageously happy</em> with your buying or selling experience that you naturally and gladly recommend us to friendly people who would also love our service.</>
               : <>讓您對買賣體驗 <em style={{color:'var(--brass)'}}>滿意至極</em>，自然而然樂意將我們推薦給同樣會欣賞這份服務的友人。</>}"
           </p>
-          <div style={{marginTop:32, fontFamily:'var(--font-display)', fontStyle:'italic', fontSize:24, color:'var(--brass)'}}>— Jean Riley</div>
+          <div style={{marginTop:32, fontFamily:'var(--font-display)', fontStyle:'italic', fontSize:24, color:'var(--brass)'}}>{lang==="en" ? "— Jean Riley" : "— Jean Riley 謝宜君"}</div>
         </div>
       </section>
 
