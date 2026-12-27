@@ -99,7 +99,7 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </script>
 <h1>Developer review · SEO / AEO / GEO</h1>
 <p>Search and AI-visibility changes for Yufan to approve: titles, descriptions, schema, internal links, llms.txt, sitemap, keywords. Content changes go to Jean at <a href="/pending/">/pending</a>. Not linked from the site and not indexed. The GX10 job applies approved changes at its next run (once a day).</p>
-<p class="updated">Updated 2026-12-25.</p>
+<p class="updated">Updated 2026-12-28.</p>
 
 <!-- review-ui (/pending/review-ui.js + .css, shared by /pending and /pending/yufan):
   - Language: an EN / 中文 switch shows one language. Write every explanation, note, label and question twice, each in
@@ -130,7 +130,16 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </div>
 -->
 <h2>Waiting for approval</h2>
-<p class="empty">Nothing yet.</p>
+<div class="item" data-item="[Yufan] Agent schema: add 謝宜君 as alternateName" data-type="setting" data-status="approved" data-approved="2026-12-28">
+<h3>1. [Yufan] Agent schema: add 謝宜君 as alternateName</h3>
+<p lang="zh-Hant"><strong>改了什麼：</strong>首頁 RealEstateAgent 結構化資料（#agent）的 alternateName 加上中文名字。頁面文字不變（tools/home-schema.json，branch seo/agent-schema-zh-name）。</p>
+<p lang="en"><strong>What changes:</strong> the home page RealEstateAgent schema (#agent) gets Jean's Chinese name as alternateName. No visible text changes (tools/home-schema.json, branch seo/agent-schema-zh-name).</p>
+<p lang="zh-Hant"><strong>為什麼：</strong>Jean 12/26 要求中文內容寫出 謝宜君，12/27 已上線到中文「關於」和賣家/買家指南；schema 裡還沒有這個名字。AI 檢查（12-23）兩題中文問題：Q1、Q2 各被提名 1 次、引用 1 次，加上中文名字讓 AI 把中文名和這個實體連起來。</p>
+<p lang="en"><strong>Why:</strong> Jean asked on Dec 26 for her Chinese name in Chinese text; it went live on zh About and both guide FAQs on Dec 27, but the entity schema doesn't carry it. AI check 12-23: the two Chinese questions (Q1, Q2) are named 1 and cited 1 each; the alternateName ties 謝宜君 to the same entity.</p>
+<ul>
+<li><strong>#agent alternateName:</strong><span class="ba was"><b>Before</b>"alternateName": "Sold by Jean"</span><span class="ba now"><b>After</b>"alternateName": ["Sold by Jean", "謝宜君", "Jean Riley 謝宜君"]</span></li>
+</ul>
+</div>
 <script>
 (function(){
   var API='https://admin.shiptolive.com/api/contact';
