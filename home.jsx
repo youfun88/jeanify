@@ -65,7 +65,7 @@ function HomePage({ lang, go }) {
                   ? "Buying or selling a home can feel overwhelming. My role is to make it feel inevitable — calm, clear, and on your terms."
                   : "買房或賣房常令人不知所措。我的工作，是讓這一切變得從容、清晰、由您主導。"}
               </div>
-              <div className="bio-sig">— Jean Riley</div>
+              <div className="bio-sig">{lang==="en" ? "— Jean Riley" : "— Jean Riley 謝宜君"}</div>
               <div className="bio-credits">
                 <div className="bio-credit"><div className="num">10</div><div className="lbl">{lang==="en"?"Years Practicing":"從業年數"}</div></div>
                 <div className="bio-credit"><div className="num">{D.agent.totalSold}</div><div className="lbl">{lang==="en"?"Closed Transactions":"成交數"}</div></div>

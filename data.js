@@ -31,7 +31,7 @@ window.JR_DATA = {
       // the home page — but the labels are still used by the footer and breadcrumbs.
       nav: { home: "Home", listings: "Listings", videos: "Videos", about: "About", articles: "Resources", guides: "Guides", faq: "FAQ", exchange: "1031 Exchange", contact: "Contact" },
       hero: {
-        eyebrow: "San Diego · Established 2015",
+        eyebrow: "San Diego · Established 2016",
         h1: ["A discerning approach to", "California coastal living."],
         sub: "A decade guiding buyers, sellers and investors through San Diego's most coveted neighborhoods, in English, Mandarin or Taiwanese — from La Jolla bluff homes to Mission Hills craftsmans and 1031 portfolio plays.",
         cta1: "Schedule a Consultation",
@@ -57,7 +57,7 @@ window.JR_DATA = {
     zh: {
       nav: { home: "首頁", listings: "房源", videos: "影片", about: "關於", articles: "資源", guides: "指南", faq: "常見問題", exchange: "1031 交換", contact: "聯絡" },
       hero: {
-        eyebrow: "聖地牙哥 · 始於 2015",
+        eyebrow: "聖地牙哥 · 始於 2016",
         h1: ["以專業態度", "服務加州海岸生活"],
         sub: "十年深耕聖地牙哥最受歡迎的社區：從 La Jolla 的海崖住宅、Mission Hills 的工藝美術風老宅，到 1031 投資配置，全程以國語、台語或英語陪伴買家、賣家與投資人。",
         cta1: "預約諮詢",

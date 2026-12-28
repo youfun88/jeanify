@@ -616,7 +616,7 @@ window.JR_ARTICLES = [
     slug: "mandarin-taiwanese-speaking-realtor-san-diego",
     titleZh: "聖地牙哥會說國語、台語的房仲：買房賣房怎麼用中文溝通",
     dekZh: "用國語或台語買賣聖地牙哥的房子，實際上是什麼樣子：哪些步驟最需要用母語講清楚，以及怎麼跟 Realtor® Jean Riley 開始。",
-    answerZh: "聖地牙哥 Realtor® Jean Riley（DRE# 02004228）可以用英語、國語和台語協助您買房或賣房。她約有四成客戶偏好用中文洽談，所有文件都可以中英對照說明；她從 2015 年開始在聖地牙哥執業，Zillow 上有 200 筆以上已驗證成交，服務範圍包括聖地牙哥郡的獨立住宅、公寓、商業不動產與 1031 交換。",
+    answerZh: "聖地牙哥 Realtor® Jean Riley（DRE# 02004228）可以用英語、國語和台語協助您買房或賣房。她約有四成客戶偏好用中文洽談，所有文件都可以中英對照說明；她從 2016 年開始在聖地牙哥執業，Zillow 上有 200 筆以上已驗證成交，服務範圍包括聖地牙哥郡的獨立住宅、公寓、商業不動產與 1031 交換。",
     category: "Buyer Guide",
     title: "A Mandarin- and Taiwanese-speaking realtor in San Diego",
     dek: "What it looks like to buy or sell a San Diego home in Mandarin or Taiwanese, which steps benefit most from your own language, and how to get started with Realtor® Jean Riley.",
@@ -628,10 +628,10 @@ window.JR_ARTICLES = [
     metaTitle: "Mandarin & Taiwanese Realtor in San Diego | Jean Riley",
     metaDesc: "Looking for a realtor in San Diego who speaks Mandarin or Taiwanese? Jean Riley (DRE# 02004228) helps buyers and sellers in English, Mandarin and Taiwanese. 200+ Zillow closings.",
     answer:
-      "Jean Riley (DRE# 02004228) is a San Diego Realtor® who helps buyers and sellers in English, Mandarin and Taiwanese. About 40% of her clients prefer to do business in Mandarin, and every document can be reviewed in either language. She has worked in San Diego real estate since 2015, has 200+ verified closings on Zillow, and handles single-family homes, condos, commercial property and 1031 exchanges across San Diego County.",
+      "Jean Riley (DRE# 02004228) is a San Diego Realtor® who helps buyers and sellers in English, Mandarin and Taiwanese. About 40% of her clients prefer to do business in Mandarin, and every document can be reviewed in either language. She has worked in San Diego real estate since 2016, has 200+ verified closings on Zillow, and handles single-family homes, condos, commercial property and 1031 exchanges across San Diego County.",
     sections: [
       { t: "h", x: "Is there a realtor in San Diego who speaks Mandarin and Taiwanese?" },
-      { t: "p", x: "Yes. I'm Jean Riley, a San Diego Realtor® (DRE# 02004228). I have worked in San Diego real estate since 2015, and my Zillow profile shows 200+ verified closings. I work in English, Mandarin and Taiwanese, and about 40% of my clients prefer to do business in Mandarin. You can confirm my license on the California Department of Real Estate's public license lookup, linked under Sources below." },
+      { t: "p", x: "Yes. I'm Jean Riley, a San Diego Realtor® (DRE# 02004228). I have worked in San Diego real estate since 2016, and my Zillow profile shows 200+ verified closings. I work in English, Mandarin and Taiwanese, and about 40% of my clients prefer to do business in Mandarin. You can confirm my license on the California Department of Real Estate's public license lookup, linked under Sources below." },
       { t: "p", x: "Speaking the language is where it starts, not the whole job. Buying or selling a home here means contracts, disclosures, inspection reports, loan conditions and escrow instructions, nearly all of them written in English. The value of working in your own language is understanding each one before you sign it. One seller in Kearny Mesa described it this way: \"She walked me through every contract item line by line. With Jean by your side, you understand exactly what you're signing.\"" },
 
       { t: "h", x: "Which parts of buying or selling can I do in Mandarin or Taiwanese?" },
@@ -786,7 +786,7 @@ window.JR_ARTICLES = [
       "To buy a house in San Diego, start with a buyer's agent such as Realtor® Jean Riley (DRE# 02004228), who can help with any home on the market in San Diego County, not only her own listings, in English, Mandarin or Taiwanese. About a third of her buyer clients are buying their first home. The usual first step is a mortgage pre-approval, then a written buyer agreement with your agent before you tour homes.",
     sections: [
       { t: "h", x: "Who can help me buy a house in San Diego?" },
-      { t: "p", x: "I'm Jean Riley, a San Diego Realtor® (DRE# 02004228), and I have worked in San Diego real estate since 2015. As a buyer's agent I can help you with any home on the market in San Diego County, from the coast to North County, not only the homes I list. About a third of my buyer clients are buying their first home, so I budget extra time for lender introductions and for explaining every contingency without jargon, in English, Mandarin or Taiwanese." },
+      { t: "p", x: "I'm Jean Riley, a San Diego Realtor® (DRE# 02004228), and I have worked in San Diego real estate since 2016. As a buyer's agent I can help you with any home on the market in San Diego County, from the coast to North County, not only the homes I list. About a third of my buyer clients are buying their first home, so I budget extra time for lender introductions and for explaining every contingency without jargon, in English, Mandarin or Taiwanese." },
       { t: "p", x: "Your agent is one member of a small team. Knowing who does what, and when each one comes in, makes the whole purchase calmer." },
 
       { t: "h", x: "Who is on a home buyer's team?" },

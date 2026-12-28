@@ -4,7 +4,11 @@
     "@type": "RealEstateAgent",
     "@id": "https://www.soldbyjean.com/#agent",
     "name": "Jean Riley",
-    "alternateName": "Sold by Jean",
+    "alternateName": [
+      "Sold by Jean",
+      "謝宜君",
+      "Jean Riley 謝宜君"
+    ],
     "description": "San Diego Realtor® with the Jeanify team, specializing in coastal homes, commercial property and 1031 Exchange. 200+ verified Zillow closings. Bilingual English / Mandarin / Taiwanese.",
     "url": "https://www.soldbyjean.com/",
     "image": "https://www.soldbyjean.com/assets/jean-portrait.jpg",
