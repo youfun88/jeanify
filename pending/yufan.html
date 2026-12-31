@@ -99,7 +99,7 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </script>
 <h1>Developer review · SEO / AEO / GEO</h1>
 <p>Search and AI-visibility changes for Yufan to approve: titles, descriptions, schema, internal links, llms.txt, sitemap, keywords. Content changes go to Jean at <a href="/pending/">/pending</a>. Not linked from the site and not indexed. The GX10 job applies approved changes at its next run (once a day).</p>
-<p class="updated">Updated 2026-12-28.</p>
+<p class="updated">Updated 2027-01-01.</p>
 
 <!-- review-ui (/pending/review-ui.js + .css, shared by /pending and /pending/yufan):
   - Language: an EN / 中文 switch shows one language. Write every explanation, note, label and question twice, each in
@@ -130,7 +130,30 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </div>
 -->
 <h2>Waiting for approval</h2>
-<p class="empty" lang="zh-Hant">目前沒有等待上線的項目。</p><p class="empty" lang="en">Nothing waiting right now.</p>
+<div class="item" data-item="[Yufan] La Jolla article: related links add 'Buying a house near the coast in San Diego'" data-type="setting" data-page="Article: buying in La Jolla" data-page-zh="文章：La Jolla 買房" data-status="approved" data-approved="2027-01-01">
+<h3>1. [Yufan] La Jolla article: related links add 'Buying a house near the coast in San Diego'</h3>
+<p lang="zh-Hant">新文章「聖地牙哥海邊買房」1/1 上線，除了文章列表沒有其他頁面連過去。La Jolla 文章是最接近的主題，「相關文章」加上它（中英文），原本兩篇保留。分支 seo/la-jolla-related-coast。</p><p lang="en">The coast article went live 2027-01-01 with no inbound links except the article index. The La Jolla article is the closest topic, so its Related articles block gets it first (EN+ZH); the two existing links stay. Branch seo/la-jolla-related-coast.</p>
+<ul>
+<li><strong lang="zh-Hant">位置：articles-content.js related</strong><strong lang="en">Where: articles-content.js related</strong><span class="ba was"><b>Before</b>mello-roos-san-diego, reading-a-cma</span><span class="ba now"><b>After</b>buying-near-the-coast-san-diego, mello-roos-san-diego, reading-a-cma</span></li>
+</ul>
+<div class="links"><a href="/articles/buying-in-la-jolla.html" target="_blank" rel="noopener">Live page</a><a href="/articles/buying-near-the-coast-san-diego.html" target="_blank" rel="noopener">Linked article</a></div>
+</div>
+<div class="item" data-item="[Yufan] Buying article: related links add 'Real estate agent in San Diego'" data-type="setting" data-page="Article: how to buy a house in San Diego" data-page-zh="文章：聖地牙哥買房" data-status="approved" data-approved="2027-01-01">
+<h3>2. [Yufan] Buying article: related links add 'Real estate agent in San Diego'</h3>
+<p lang="zh-Hant">新文章「聖地牙哥房地產經紀人」（每月約 3,600 次搜尋 real estate agent san diego）1/1 上線，除了文章列表沒有其他頁面連過去。買房文章「相關文章」加上它（中英文），原本兩篇保留。分支 seo/buying-article-related-agent。</p><p lang="en">The agent article ("real estate agent san diego", about 3,600 searches a month) went live 2027-01-01 with no inbound links except the index. The buying article's Related articles block gets it first (EN+ZH); the two existing links stay. Branch seo/buying-article-related-agent.</p>
+<ul>
+<li><strong lang="zh-Hant">位置：articles-content.js related</strong><strong lang="en">Where: articles-content.js related</strong><span class="ba was"><b>Before</b>mello-roos-san-diego, mandarin-taiwanese-speaking-realtor-san-diego</span><span class="ba now"><b>After</b>real-estate-agent-san-diego, mello-roos-san-diego, mandarin-taiwanese-speaking-realtor-san-diego</span></li>
+</ul>
+<div class="links"><a href="/articles/buying-a-house-in-san-diego.html" target="_blank" rel="noopener">Live page</a><a href="/articles/real-estate-agent-san-diego.html" target="_blank" rel="noopener">Linked article</a></div>
+</div>
+<div class="item" data-item="[Yufan] Chinese home page title: add 謝宜君" data-type="setting" data-page="Home (Chinese)" data-page-zh="首頁（中文）" data-status="approved" data-approved="2027-01-01">
+<h3>3. [Yufan] Chinese home page title: add 謝宜君</h3>
+<p lang="zh-Hant">Jean 12/26 要求中文內容寫出「謝宜君」；首頁署名和結構化資料 alternateName 已上線，但中文首頁的 &lt;title&gt; 和 og:title 還沒有，搜尋「謝宜君」時標題對不上。只改標題（core.jsx PAGE_META home.zh），描述不變。分支 seo/home-zh-title-name。</p><p lang="en">Jean asked (12-26) for her Chinese name in Chinese text; the home signature and schema alternateName already carry 謝宜君, but the zh home &lt;title&gt; / og:title do not. Title only (core.jsx PAGE_META home.zh); description unchanged. Branch seo/home-zh-title-name.</p>
+<ul>
+<li><strong lang="zh-Hant">位置：/zh/ &lt;title&gt; 和 og:title</strong><strong lang="en">Where: /zh/ &lt;title&gt; and og:title</strong><span class="ba was"><b>Before</b>Jean Riley — 聖地牙哥地產經紀 · 國語、台語、英語服務</span><span class="ba now"><b>After</b>Jean Riley 謝宜君 — 聖地牙哥地產經紀 · 國語、台語、英語服務</span></li>
+</ul>
+<div class="links"><a href="/zh/" target="_blank" rel="noopener">Live page</a></div>
+</div>
 <script>
 (function(){
   var API='https://admin.shiptolive.com/api/contact';

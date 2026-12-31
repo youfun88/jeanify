@@ -249,7 +249,7 @@ function nav(lang, enPath, zhPath) {
 const footer = (lang) => `<footer class="footer">
   <div class="container">
     <div class="footer-bottom" style="border-top:none;">
-      <span>© 2026 ${esc(AGENT.name)} · ${esc(AGENT.license)} · ${esc(AGENT.brokerage)} (${esc(AGENT.brokerageLicense)})</span>
+      <span>© ${new Date().getFullYear()} ${esc(AGENT.name)} · ${esc(AGENT.license)} · ${esc(AGENT.brokerage)} (${esc(AGENT.brokerageLicense)})</span>
       <span>${T[lang].footer}</span>
     </div>
   </div>

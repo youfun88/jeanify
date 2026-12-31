@@ -474,7 +474,7 @@ function Footer({ lang, go }) {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© 2026 Jean Riley · {D.agent.license} · {D.agent.brokerage} ({D.agent.brokerageLicense})</span>
+          <span>© {new Date().getFullYear()} Jean Riley · {D.agent.license} · {D.agent.brokerage} ({D.agent.brokerageLicense})</span>
           <span>{lang === "en" ? "Equal Housing Opportunity · MLS Member" : "公平住房機會 · MLS 會員"}</span>
           <span className="footer-credit">{lang === "en" ? "Website by " : "網站設計："}<a href={lang === "en" ? "https://www.shiptolive.com/en/" : "https://www.shiptolive.com/"} target="_blank" rel="noopener">{lang === "en" ? "Ship to Live 夏裕科技" : "夏裕科技 Ship to Live"}</a></span>
         </div>
