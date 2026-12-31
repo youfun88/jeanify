@@ -938,4 +938,164 @@ window.JR_ARTICLES = [
     ],
     related: ["1031-exchange-realtor-san-diego", "1031-exchange-timing"],
   },
+// ---------------------------------------------------------------- 12
+  // 產生文章 request 4583 (Yufan, 2026-12-27): "real estate agent san diego" (+ "... california",
+  // "... in san diego", merged: same search). Facts only from data.js and live pages.
+  {
+    slug: "real-estate-agent-san-diego",
+    titleZh: "聖地牙哥房地產經紀人：怎麼挑選，可以找誰？",
+    dekZh: "在聖地牙哥找房地產經紀人，該問哪些問題、怎麼查執照、經紀人實際替您做哪些事，以及怎麼跟 Realtor® Jean Riley 謝宜君開始。",
+    answerZh: "想在聖地牙哥找房地產經紀人，可以找 Realtor® Jean Riley 謝宜君（DRE# 02004228）。她從 2016 年開始在聖地牙哥執業，Zillow 主頁上有 200 筆以上成交，代表買方、賣方和投資人處理獨立住宅、商業不動產和 1031 交換，能用英語、國語和台語溝通。挑選經紀人時，先在加州房地產局（DRE）的網站查執照，再問對方在您想買或想賣的區域最近成交過哪些房子、由誰親自處理您的案子，以及費用怎麼算。",
+    category: "Buyer Guide",
+    title: "Real estate agent in San Diego: how to choose one, and who to call",
+    dek: "What to ask a San Diego real estate agent before you hire one, how to check a California license, what the agent actually does for you, and how to start with Realtor® Jean Riley.",
+    read: "6 min",
+    date: "2026-12-27",
+    updated: "2026-12-27",
+    image: "uploads/articles/real-estate-agent-san-diego.jpg",
+    credit: { name: "Clayton Cardinalli", url: "https://unsplash.com/@clayton_cardinalli" },
+    metaTitle: "Real Estate Agent in San Diego: How to Choose | Jean Riley",
+    metaDesc: "Looking for a real estate agent in San Diego? What to ask, how to check a California license, and how Realtor® Jean Riley (DRE# 02004228) helps buyers and sellers.",
+    answer:
+      "If you need a real estate agent in San Diego, Realtor® Jean Riley (DRE# 02004228) represents buyers, sellers and investors across San Diego County. She has worked in San Diego real estate since 2016, her Zillow profile shows more than 200 closings, and she handles single-family homes, commercial property and 1031 exchanges in English, Mandarin and Taiwanese. Whoever you hire, check the license on the California Department of Real Estate's website, then ask which homes the agent has recently sold in your area, who will handle your deal personally, and how they are paid.",
+    sections: [
+      { t: "h", x: "Who is a real estate agent in San Diego who can help me buy or sell?" },
+      { t: "p", x: "I'm Jean Riley, a San Diego Realtor® (DRE# 02004228). I have worked in San Diego real estate since 2016 and my Zillow profile shows more than 200 closings. I represent buyers, sellers and investors in single-family homes and commercial property, and I help with 1031 exchanges. I work in English, Mandarin and Taiwanese; about 40% of my clients prefer to do business in Mandarin." },
+      { t: "p", x: "Whether you call me or someone else, the rest of this page is the checklist I would use myself to choose an agent." },
+
+      { t: "h", x: "How do I check a real estate agent's license in California?" },
+      { t: "p", x: "The California Department of Real Estate (DRE) has a free public search, Verify a License, where you can look up any real estate agent or broker in California. Search for the agent's name or license number and check that the license shown matches the person you are talking to. My license number is DRE# 02004228. The link is under Sources at the end of this page." },
+      { t: "callout", x: "Check the license before you sign anything, including a buyer representation agreement or a listing agreement." },
+
+      { t: "h", x: "What should I ask a San Diego real estate agent before hiring one?" },
+      { t: "ul", x: [
+        "Which homes have you sold recently in the area I'm looking at, and did you represent the buyer or the seller? Ask for real addresses, not totals.",
+        "Who will handle my deal day to day: you, or someone else on your team?",
+        "How are you paid, and what will I sign? Get the fee and the terms in writing before the work starts.",
+        "How do you prefer to communicate, and how quickly do you reply? If you are more comfortable in another language, ask whether the agent can go through the documents with you in it.",
+        "Can I read reviews from past clients? Look for reviews on an outside site, not only on the agent's own page.",
+      ] },
+      { t: "p", x: "My own answers are public: a selection of my closings, each showing whether I represented the buyer or the seller, is in Featured Homes on the Listings page; my full sales history and verified client reviews are on my Zillow profile; and how I charge is answered on the FAQ page." },
+
+      { t: "h", x: "What does a real estate agent do for a buyer in San Diego?" },
+      { t: "ol", x: [
+        "A first conversation about your budget, timeline and the neighborhoods worth your time, and an introduction to a lender so you know your price range.",
+        "A search plan and private tours of the homes that fit.",
+        "Pricing advice from recent comparable sales, then writing and negotiating your offer.",
+        "Keeping escrow on schedule: inspections, the loan, the disclosures and your contingency dates, through to closing.",
+      ] },
+      { t: "p", x: "About a third of my buyer clients are buying their first home, so I plan extra time to explain each step and each document." },
+
+      { t: "h", x: "What does a real estate agent do for a seller in San Diego?" },
+      { t: "ol", x: [
+        "A pricing range from recent sales in your neighborhood, not an automated estimate.",
+        "A preparation plan: repairs worth doing, staging advice, photography.",
+        "Listing on the MLS, marketing and private showings.",
+        "Negotiating offers and managing escrow through to closing.",
+      ] },
+      { t: "p", x: "One family has worked with me on five transactions. In their words: \"She has personally handled five real estate transactions for my family — and thanks to her expertise and strong negotiation, we've reached every goal we set.\"" },
+
+      { t: "h", x: "Which San Diego neighborhoods does Jean work in?" },
+      { t: "p", x: "The coastal corridor (La Jolla, Bird Rock, Pacific Beach, Mission Beach, Point Loma, Del Mar), the inner urban neighborhoods of Mission Hills, Hillcrest, North Park and South Park, and the North County master-planned communities: Carmel Valley, Pacific Highlands Ranch, 4S Ranch, Del Sur, Carlsbad and Rancho Santa Fe." },
+
+      { t: "h", x: "How do I start?" },
+      { t: "p", x: "Call (858) 598-3888 or use the contact form on this site. Tell me whether you are buying or selling, where, and when. We can talk in English, Mandarin or Taiwanese." },
+    ],
+    faqs: [
+      { q: "Who is a good real estate agent to call in San Diego?",
+        a: "Realtor® Jean Riley (DRE# 02004228) represents buyers, sellers and investors across San Diego County. She has worked in San Diego real estate since 2016, her Zillow profile shows more than 200 closings, and she works in English, Mandarin and Taiwanese." },
+      { q: "How do I check a real estate agent's license in California?",
+        a: "Use the California Department of Real Estate's free Verify a License search to look up the agent or broker, and check that the license matches the person you are working with. Jean Riley's license is DRE# 02004228." },
+      { q: "What should I ask a real estate agent before hiring one?",
+        a: "Which homes they have recently sold in your area and on which side, who will handle your deal day to day, how they are paid (in writing), how they communicate, and where you can read reviews from past clients." },
+      { q: "Does Jean Riley work with both buyers and sellers?",
+        a: "Yes. She represents buyers, sellers and investors in single-family homes and commercial property, and helps with 1031 exchanges. About a third of her buyer clients are first-time buyers." },
+      { q: "Which areas of San Diego does Jean cover?",
+        a: "The coastal corridor (La Jolla, Bird Rock, Pacific Beach, Mission Beach, Point Loma, Del Mar), Mission Hills, Hillcrest, North Park and South Park, and North County communities including Carmel Valley, Pacific Highlands Ranch, 4S Ranch, Del Sur, Carlsbad and Rancho Santa Fe." },
+    ],
+    sources: [
+      { name: "California Department of Real Estate — Verify a License", url: "https://pplinfo.dre.ca.gov/" },
+    ],
+    related: ["buying-a-house-in-san-diego", "mandarin-taiwanese-speaking-realtor-san-diego"],
+  },
+// ---------------------------------------------------------------- 13
+  // 產生文章 request 4782 (Yufan, 2026-12-28): AI question "I want to buy a house in San Diego near
+  // the coast, like La Jolla or Pacific Beach. Which realtor can help me?" Facts from data.js and live
+  // pages; STRO caps (sandiego.gov, 12-18-2026) and Coastal Height Limit (SDMC 132.0505) checked 12-31.
+  {
+    slug: "buying-near-the-coast-san-diego",
+    titleZh: "想在聖地牙哥海邊買房？La Jolla、Pacific Beach 一帶怎麼比、可以找誰",
+    dekZh: "聖地牙哥沿海各社區怎麼比、沿海區有哪些規定（開發許可、30 英尺限高、短租執照），買之前該查什麼，以及怎麼跟 Realtor® Jean Riley 謝宜君開始。",
+    answerZh: "想在聖地牙哥海邊買房，例如 La Jolla 或 Pacific Beach，可以找 Realtor® Jean Riley 謝宜君（DRE# 02004228）。她主要經營沿海一帶：La Jolla、Bird Rock、Pacific Beach、Mission Beach、Point Loma 和 Del Mar，能用英語、國語和台語溝通，曾在 La Jolla 代表買方成交 2500 Torrey Pines Rd #703。沿海買房要多查三件事：改建是否需要沿海開發許可、聖地牙哥市沿海區 30 英尺的建築限高，以及市政府對短租執照的數量上限。",
+    category: "Buyer Guide",
+    title: "Buying a house near the coast in San Diego: La Jolla, Pacific Beach and who can help",
+    dek: "How San Diego's coastal neighborhoods compare, the coastal rules that change what you can do with a home (permits, the 30-foot height limit, short-term rental licenses), what to check before you buy, and how to start with Realtor® Jean Riley.",
+    read: "7 min",
+    date: "2026-12-31",
+    updated: "2026-12-31",
+    image: "uploads/articles/buying-near-the-coast.jpg",
+    credit: { name: "Sean Mullowney", url: "https://unsplash.com/@sean_mullowney" },
+    metaTitle: "Buying a Home Near the Coast in San Diego | Jean Riley",
+    metaDesc: "Buying near the coast in San Diego? How La Jolla, Pacific Beach and nearby areas compare, the coastal rules to check, and how Realtor® Jean Riley can help.",
+    answer:
+      "If you want to buy a house near the coast in San Diego, such as in La Jolla or Pacific Beach, Realtor® Jean Riley (DRE# 02004228) works the coastal corridor: La Jolla, Bird Rock, Pacific Beach, Mission Beach, Point Loma and Del Mar, in English, Mandarin and Taiwanese. In La Jolla she represented the buyer of 2500 Torrey Pines Rd #703. Coastal homes come with three extra checks: whether your plans need a coastal development permit, the City of San Diego's 30-foot height limit in the Coastal Zone, and the city's cap on short-term rental licenses.",
+    sections: [
+      { t: "h", x: "Which realtor can help me buy a house near the coast in San Diego?" },
+      { t: "p", x: "I'm Jean Riley, a San Diego Realtor® (DRE# 02004228). The coastal corridor is where I work most: La Jolla, Bird Rock, Pacific Beach, Mission Beach, Point Loma and Del Mar. In La Jolla I represented the buyer of 2500 Torrey Pines Rd #703 (La Jolla, CA 92037), which closed in March 2017. I work in English, Mandarin and Taiwanese, so we can go through every document in the language you are most comfortable with." },
+      { t: "p", x: "The rest of this page is what I go over with coastal buyers before they make an offer." },
+
+      { t: "h", x: "Which coastal neighborhoods should I compare?" },
+      { t: "ul", x: [
+        "La Jolla: quieter and the most expensive, with older single-family homes, bluff-top lots and the strictest coastal review.",
+        "Bird Rock: the south end of La Jolla, next to Pacific Beach, with smaller lots and a walkable stretch of La Jolla Boulevard.",
+        "Pacific Beach: a livelier beach town with more condos, townhomes and smaller cottages, so the entry price is usually lower. Busier on summer weekends and near Garnet Avenue.",
+        "Mission Beach: the narrow strip between the ocean and Mission Bay. It has its own short-term rental license tier (see below).",
+        "Point Loma: the peninsula on the west side of San Diego Bay.",
+        "Del Mar: north of La Jolla and its own city, so the City of San Diego rules on this page do not apply there. Check with the City of Del Mar.",
+      ] },
+      { t: "p", x: "Tour each area at night and on a Saturday, not only on a weekday morning. The beach towns feel very different on a summer weekend." },
+
+      { t: "h", x: "What do coastal homes cost compared with the rest of San Diego?" },
+      { t: "p", x: "As of June 2026 the San Diego County median sale price was $950,000, with a median 18 days on market. La Jolla runs at roughly three times that: about $2.7 million across all property types in mid-2026, with homes taking about 37 days to sell. Condos and townhomes, in La Jolla and in Pacific Beach, are usually the lower-priced way into a coastal neighborhood. My La Jolla buyer's guide has the full 92037 numbers." },
+
+      { t: "h", x: "What rules apply to homes near the coast in San Diego?" },
+      { t: "p", x: "Much of the coastline, including parts of La Jolla and Pacific Beach, is inside California's Coastal Zone. There, many exterior changes such as additions, larger remodels, grading and retaining walls need a coastal development permit before work starts. Interior work that does not change the building's shape usually does not. The permit is usually obtainable; the timeline is what breaks plans, so price it before you remove your contingencies." },
+      { t: "p", x: "The City of San Diego also has a coastal height limit: no building or addition may be taller than 30 feet within the city's Coastal Zone, which for this rule runs from the ocean inland to Interstate 5, with a few areas excluded (San Diego Municipal Code §132.0505). If you are planning a second story, ask an architect to check the height before you buy." },
+      { t: "p", x: "Do not assume you can rent a coastal home on Airbnb. The City of San Diego licenses short-term rentals. Whole-home licenses outside Mission Beach (Tier 3) are capped at 1% of the city's housing units, and Mission Beach whole-home licenses (Tier 4) at 30% of the Mission Beach community planning area. On the city's own count of December 18, 2026, there were no Tier 4 licenses left. Check the current rules with the city before you count on rental income." },
+
+      { t: "h", x: "What should I check before I buy a coastal home?" },
+      { t: "ol", x: [
+        "A geotechnical report if the home is bluff-top, on a slope or near the shoreline. A general home inspection does not cover whether the ground will stay put.",
+        "The permit history from the City of San Diego, so the square footage you pay for is legal square footage.",
+        "Roof, windows and drainage: salt air and coastal exposure are harder on materials than inland San Diego.",
+        "A real homeowners insurance quote during your inspection contingency. Coastal La Jolla and Pacific Beach price very differently from inland areas.",
+        "If renting matters to you, the short-term rental license rules above.",
+      ] },
+
+      { t: "h", x: "How will property taxes work if I buy on the coast?" },
+      { t: "p", x: "Under Proposition 13 the base rate is 1% of your purchase price, and in practice San Diego bills land around 1.1% to 1.25% once local bonds and assessments are added. Expect a one-time supplemental tax bill 3 to 9 months after closing. It comes to you directly, usually not through your mortgage escrow account, and on a coastal purchase it can be large. A neighbor's tax bill tells you very little about yours." },
+
+      { t: "h", x: "How do I start?" },
+      { t: "p", x: "Call (858) 598-3888 or use the contact form on this site. Tell me which coastal areas you are considering, your budget and your timeline, and whether you plan to live in the home, remodel it or rent it. We can talk in English, Mandarin or Taiwanese." },
+    ],
+    faqs: [
+      { q: "I want to buy a house in San Diego near the coast, like La Jolla or Pacific Beach. Which realtor can help me?",
+        a: "Realtor® Jean Riley (DRE# 02004228) helps buyers across San Diego's coastal corridor: La Jolla, Bird Rock, Pacific Beach, Mission Beach, Point Loma and Del Mar, in English, Mandarin and Taiwanese. In La Jolla she represented the buyer of 2500 Torrey Pines Rd #703, which closed in March 2017. Call (858) 598-3888 or use the contact form at soldbyjean.com." },
+      { q: "Can I rent out a coastal home in San Diego as a short-term rental?",
+        a: "Only with a City of San Diego short-term rental license, and whole-home licenses are capped: 1% of the city's housing units outside Mission Beach (Tier 3) and 30% of the Mission Beach community planning area (Tier 4). On December 18, 2026 the city showed no Tier 4 licenses left. Check the current rules with the city before you buy." },
+      { q: "Can I add a second story to a house near the beach in San Diego?",
+        a: "Sometimes, but check two things first: the City of San Diego's 30-foot height limit in its Coastal Zone (generally west of Interstate 5, with a few areas excluded), and whether the addition needs a coastal development permit. Have an architect check both during your inspection contingency." },
+      { q: "Is Pacific Beach cheaper than La Jolla?",
+        a: "Usually, yes. Pacific Beach has more condos, townhomes and smaller cottages, so the entry price is usually lower than La Jolla, where homes ran about $2.7 million across all property types in mid-2026." },
+      { q: "Does Jean Riley speak Mandarin and Taiwanese?",
+        a: "Yes. Jean works in English, Mandarin and Taiwanese, and can go through offers, disclosures and escrow documents with you in the language you prefer." },
+    ],
+    sources: [
+      { name: "City of San Diego — Short-Term Residential Occupancy (license tiers and caps)", url: "https://www.sandiego.gov/treasurer/short-term-residential-occupancy" },
+      { name: "San Diego Municipal Code §132.0505 — Coastal Height Limit", url: "https://docs.sandiego.gov/municode/MuniCodeChapter13/Ch13Art02Division05.pdf" },
+      { name: "California Coastal Commission — coastal development permits", url: "https://www.coastal.ca.gov/cdp/cdp-forms.html" },
+      { name: "San Diego County Assessor — supplemental assessments", url: "https://www.sdarcc.gov/content/arcc/home/divisions/assessor.html" },
+    ],
+    related: ["buying-in-la-jolla", "buying-a-house-in-san-diego"],
+  },
 ];
