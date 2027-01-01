@@ -99,7 +99,7 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </script>
 <h1>Developer review · SEO / AEO / GEO</h1>
 <p>Search and AI-visibility changes for Yufan to approve: titles, descriptions, schema, internal links, llms.txt, sitemap, keywords. Content changes go to Jean at <a href="/pending/">/pending</a>. Not linked from the site and not indexed. The GX10 job applies approved changes at its next run (once a day).</p>
-<p class="updated">Updated 2027-01-01.</p>
+<p class="updated">Updated 2027-01-02.</p>
 
 <!-- review-ui (/pending/review-ui.js + .css, shared by /pending and /pending/yufan):
   - Language: an EN / 中文 switch shows one language. Write every explanation, note, label and question twice, each in
@@ -130,7 +130,31 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 </div>
 -->
 <h2>Waiting for approval</h2>
-<p class="empty" lang="zh-Hant">目前沒有等待上線的項目。</p><p class="empty" lang="en">Nothing waiting right now.</p>
+<div class="item" data-item="[Yufan] 1031 timing article: drop the stale 2026 from title and meta" data-type="setting" data-page="Article: 1031 exchange timing" data-page-zh="文章：1031 交換時程" data-status="approved" data-approved="2027-01-02">
+<h3>1. [Yufan] 1031 timing article: drop the stale 2026 from title and meta</h3>
+<p lang="zh-Hant">Google 點擊 34 → 29（Search Console 12/1–12/28 對比前期）。點擊下降主要來自舊 IDX 網址消失，網站本身能改的，是曝光最多的這篇：1031 exchange timeline / deadlines / 45 day rule 等查詢合計數百次曝光、排名 60–90。現在已是 2027 年，標題和描述還寫「2026」會讓人以為內容過期。只拿掉年份（45/180 天規定是 IRC §1031(a)(3)，沒有變），內文不動。分支 seo/1031-timing-title-year。</p><p lang="en">Google clicks 34 → 29 (GSC 12-01..12-28 vs previous). Most of the drop is old IDX URLs falling out; the on-site lever is this article, which gets several hundred impressions for 1031 exchange timeline / deadlines / 45 day rule at positions 60–90. It is now 2027, and a title saying 2026 looks out of date. Year removed only (the 45/180-day rule is IRC §1031(a)(3), unchanged); body untouched. Branch seo/1031-timing-title-year.</p>
+<ul>
+<li><strong lang="zh-Hant">位置：&lt;title&gt; / og:title</strong><strong lang="en">Where: &lt;title&gt; / og:title</strong><span class="ba was"><b>Before</b>1031 Exchange Timeline 2026: 45-Day and 180-Day Time Limits</span><span class="ba now"><b>After</b>1031 Exchange Timeline: 45-Day and 180-Day Time Limits</span></li>
+<li><strong lang="zh-Hant">位置：meta description 開頭</strong><strong lang="en">Where: meta description start</strong><span class="ba was"><b>Before</b>The 1031 exchange timeline explained for 2026: the 45-day and 180-day time limits, …</span><span class="ba now"><b>After</b>The 1031 exchange timeline explained: the 45-day and 180-day time limits, …</span></li>
+</ul>
+<div class="links"><a href="/articles/1031-exchange-timing.html" target="_blank" rel="noopener">Live page</a></div>
+</div>
+<div class="item" data-item="[Yufan] CMA article: title leads with 'CMA analysis', drop 2026" data-type="setting" data-page="Article: reading a CMA" data-page-zh="文章：看懂 CMA" data-status="approved" data-approved="2027-01-02">
+<h3>2. [Yufan] CMA article: title leads with 'CMA analysis', drop 2026</h3>
+<p lang="zh-Hant">Search Console：「cma analysis」9 次曝光，排名 15。標題改成用這個搜尋詞開頭，同時拿掉已過期的「2026」。描述和內文不變。分支 seo/cma-title-year。</p><p lang="en">GSC: "cma analysis" 9 impressions at position 15. The title now leads with that search and drops the stale 2026. Description and body unchanged. Branch seo/cma-title-year.</p>
+<ul>
+<li><strong lang="zh-Hant">位置：&lt;title&gt; / og:title</strong><strong lang="en">Where: &lt;title&gt; / og:title</strong><span class="ba was"><b>Before</b>How to Read a Comparative Market Analysis (CMA) — 2026 Guide</span><span class="ba now"><b>After</b>CMA Analysis: How to Read a Comparative Market Analysis</span></li>
+</ul>
+<div class="links"><a href="/articles/reading-a-cma.html" target="_blank" rel="noopener">Live page</a></div>
+</div>
+<div class="item" data-item="[Yufan] Mello-Roos article: drop the stale 2026 from the title" data-type="setting" data-page="Article: Mello-Roos in San Diego" data-page-zh="文章：聖地牙哥 Mello-Roos" data-status="approved" data-approved="2027-01-02">
+<h3>3. [Yufan] Mello-Roos article: drop the stale 2026 from the title</h3>
+<p lang="zh-Hant">現在已是 2027 年，標題還寫「2026 Guide」。改成「Buyer Guide」，郵遞區號保留。描述和內文不變。分支 seo/mello-roos-title-year。</p><p lang="en">It is now 2027 and the title still says "2026 Guide". Now "Buyer Guide"; ZIP codes kept. Description and body unchanged. Branch seo/mello-roos-title-year.</p>
+<ul>
+<li><strong lang="zh-Hant">位置：&lt;title&gt; / og:title</strong><strong lang="en">Where: &lt;title&gt; / og:title</strong><span class="ba was"><b>Before</b>Mello-Roos in San Diego (92127, 92130, 92131): 2026 Guide</span><span class="ba now"><b>After</b>Mello-Roos in San Diego (92127, 92130, 92131): Buyer Guide</span></li>
+</ul>
+<div class="links"><a href="/articles/mello-roos-san-diego.html" target="_blank" rel="noopener">Live page</a></div>
+</div>
 <script>
 (function(){
   var API='https://admin.shiptolive.com/api/contact';
