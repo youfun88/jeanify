@@ -98,7 +98,7 @@ const SUFFIX = { en: " | Jean Riley, San Diego Realtor®", zh: " | Jean Riley �
 const PAGE_META = {
   home: {
     en: ["Jean Riley — San Diego Realtor® · Mandarin & Taiwanese", "San Diego real estate agent Jean Riley (DRE# 02004228): homes, commercial and 1031 exchanges in English, Mandarin and Taiwanese. 200+ Zillow closings."],
-    zh: ["Jean Riley — 聖地牙哥地產經紀 · 國語、台語、英語服務", "聖地牙哥地產經紀 Jean Riley（DRE# 02004228）可用國語、台語與英語服務：住宅、商業不動產與 1031 交換，Zillow 已驗證成交 200+。"],
+    zh: ["Jean Riley 謝宜君 — 聖地牙哥地產經紀 · 國語、台語、英語服務", "聖地牙哥地產經紀 Jean Riley（DRE# 02004228）可用國語、台語與英語服務：住宅、商業不動產與 1031 交換，Zillow 已驗證成交 200+。"],
   },
   about: {
     en: ["About Jean Riley · San Diego Realtor® · Mandarin & Taiwanese", "Realtor® Jean Riley · DRE# 02004228 · Jeanify · San Diego's Rising Star Real Estate Agent. I speak English, Mandarin and Taiwanese — and I specialize in the buying and selling of single-family homes and commercial properties across San Diego."],

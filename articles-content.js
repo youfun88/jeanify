@@ -108,7 +108,7 @@ window.JR_ARTICLES = [
       { name: "California Coastal Commission — coastal development permits", url: "https://www.coastal.ca.gov/cdp/cdp-forms.html" },
       { name: "San Diego County Assessor — supplemental assessments", url: "https://www.sdarcc.gov/content/arcc/home/divisions/assessor.html" },
     ],
-    related: ["mello-roos-san-diego", "reading-a-cma"],
+    related: ["buying-near-the-coast-san-diego", "mello-roos-san-diego", "reading-a-cma"],
   },
 
   // ---------------------------------------------------------------- 02
@@ -859,7 +859,7 @@ window.JR_ARTICLES = [
       { name: "California Community Facilities Act of 1982 (Mello-Roos)", url: "https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?tocCode=GOV&division=2.&title=5.&part=1.&chapter=2.5." },
       { name: "California Department of Real Estate — public license lookup", url: "https://www2.dre.ca.gov/PublicASP/pplinfo.asp" },
     ],
-    related: ["mello-roos-san-diego", "mandarin-taiwanese-speaking-realtor-san-diego"],
+    related: ["real-estate-agent-san-diego", "mello-roos-san-diego", "mandarin-taiwanese-speaking-realtor-san-diego"],
   },
   // ---------------------------------------------------------------- 11
   {

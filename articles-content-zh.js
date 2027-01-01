@@ -400,7 +400,7 @@ window.JR_ARTICLES_ZH = {
   "selling-carmel-valley-4s-ranch": {
     sections: [
       { t: "h", x: "在 Carmel Valley 或 4S Ranch 賣房，可以找誰幫忙？" },
-      { t: "p", x: "我是 Jean Riley，聖地牙哥的 Realtor®（DRE# 02004228）。除了沿海一帶，我也經營北郡的規劃社區：Carmel Valley、Pacific Highlands Ranch、4S Ranch 與 Del Sur，以及 Carlsbad 和 Rancho Santa Fe。我能用英語、國語和台語溝通，約有四成客戶偏好用中文洽談，所有文件也都可以中英對照說明。" },
+      { t: "p", x: "我是 Jean Riley 謝宜君，聖地牙哥的 Realtor®（DRE# 02004228）。除了沿海一帶，我也經營北郡的規劃社區：Carmel Valley、Pacific Highlands Ranch、4S Ranch 與 Del Sur，以及 Carlsbad 和 Rancho Santa Fe。我能用英語、國語和台語溝通，約有四成客戶偏好用中文洽談，所有文件也都可以中英對照說明。" },
       { t: "p", x: "這幾個郵遞區號是我近年經手最多的地方之一，買方、賣方都有：" },
       { t: "table",
         head: ["物件", "郵遞區號", "成交", "我代表"],
@@ -434,7 +434,7 @@ window.JR_ARTICLES_ZH = {
     ],
     faqs: [
       { q: "想在 Carmel Valley 或 4S Ranch 賣房，有推薦的房仲嗎？",
-        a: "聖地牙哥 Realtor® Jean Riley（DRE# 02004228）經營北郡的規劃社區，包括 Carmel Valley、Pacific Highlands Ranch、4S Ranch 與 Del Sur，可用英語、國語和台語服務。她代表賣方的成交包括 4S Ranch 的 17134 Monterey Ridge Way 與 92130 的 6686 Torenia Trl。可以先從一份客製化 CMA 開始，通常 48 小時內完成。" },
+        a: "聖地牙哥 Realtor® Jean Riley 謝宜君（DRE# 02004228）經營北郡的規劃社區，包括 Carmel Valley、Pacific Highlands Ranch、4S Ranch 與 Del Sur，可用英語、國語和台語服務。她代表賣方的成交包括 4S Ranch 的 17134 Monterey Ridge Way 與 92130 的 6686 Torenia Trl。可以先從一份客製化 CMA 開始，通常 48 小時內完成。" },
       { q: "在 Carmel Valley 或 4S Ranch 賣房，費用大概多少？",
         a: "整體大約抓售價的 6% 到 8%。經紀報酬是最大一筆，可以談，並會在上市前書面約定。房子上市前，您會先拿到一份書面淨收益試算。" },
       { q: "賣一間房子要多久？",
@@ -633,7 +633,7 @@ window.JR_ARTICLES_ZH = {
   "commercial-realtor-san-diego": {
     sections: [
       { t: "h", x: "在聖地牙哥買賣商業不動產，可以找哪位房仲？" },
-      { t: "p", x: "我是 Jean Riley，聖地牙哥的 Realtor®（DRE# 02004228）。我的工作以住宅為主，但也代表買方、賣方和投資人處理商業不動產，包括辦公室、教會物件、小型商用建物和投資物件，也協助商業租賃。我能用英語、國語和台語溝通，文件也可以中英對照說明。" },
+      { t: "p", x: "我是 Jean Riley 謝宜君，聖地牙哥的 Realtor®（DRE# 02004228）。我的工作以住宅為主，但也代表買方、賣方和投資人處理商業不動產，包括辦公室、教會物件、小型商用建物和投資物件，也協助商業租賃。我能用英語、國語和台語溝通，文件也可以中英對照說明。" },
       { t: "p", x: "如果您是要替自己的公司買一間辦公室的自用買家，或是只想賣掉一間物件的投資人，您需要的是一位從第一次看房到 escrow 交割都親自處理的經紀人。" },
 
       { t: "h", x: "Jean 經手過哪些商業案例？" },
@@ -674,7 +674,7 @@ window.JR_ARTICLES_ZH = {
     ],
     faqs: [
       { q: "在聖地牙哥買賣商業不動產，可以找哪位房仲？",
-        a: "聖地牙哥 Realtor® Jean Riley（DRE# 02004228）除了住宅，也代表商業不動產的買方和賣方，包括她在 Sorrento Valley 賣出的一間辦公室。她能用英語、國語和台語溝通。" },
+        a: "聖地牙哥 Realtor® Jean Riley 謝宜君（DRE# 02004228）除了住宅，也代表商業不動產的買方和賣方，包括她在 Sorrento Valley 賣出的一間辦公室。她能用英語、國語和台語溝通。" },
       { q: "Jean 代表商業物件的買方還是賣方？",
         a: "兩邊都有。她代表賣方賣出 San Diego 5830 Oberlin Dr 的辦公室，也代表買方買進 Whittier（2018 年成交）和奧克蘭（預計 2027 年 1 月交割）的教會物件。" },
       { q: "Jean 也協助商業租賃嗎？",
