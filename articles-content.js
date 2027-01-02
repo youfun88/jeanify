@@ -205,8 +205,8 @@ window.JR_ARTICLES = [
     updated: "2026-07-15",
     image: "uploads/articles/1031-exchange.jpg",
     credit: { name: "Clemens van Lay", url: "https://unsplash.com/@clemensvanlay" },
-    metaTitle: "1031 Exchange Timeline 2026: 45-Day and 180-Day Time Limits",
-    metaDesc: "The 1031 exchange timeline explained for 2026: the 45-day and 180-day time limits, plus the tax-return trap that shortens your window, identification rules, and what the One Big Beautiful Bill Act did and did not change.",
+    metaTitle: "1031 Exchange Timeline: 45-Day and 180-Day Time Limits",
+    metaDesc: "The 1031 exchange timeline explained: the 45-day and 180-day time limits, plus the tax-return trap that shortens your window, identification rules, and what the One Big Beautiful Bill Act did and did not change.",
     answer:
       "A 1031 exchange gives you 45 calendar days from the close of your relinquished property to identify replacement property in writing, and 180 calendar days to close on it. Both clocks start the same day and run concurrently — the 180 is not an extension of the 45. The most common failure is not missing a deadline by arithmetic but engaging a qualified intermediary too late: if you take receipt of the sale proceeds, even briefly, the exchange is dead and cannot be repaired.",
     sections: [
@@ -288,7 +288,7 @@ window.JR_ARTICLES = [
     updated: "2026-07-10",
     image: "uploads/articles/cma.jpg",
     credit: { name: "Jakub Żerdzicki", url: "https://unsplash.com/@jakubzerdzicki" },
-    metaTitle: "How to Read a Comparative Market Analysis (CMA) — 2026 Guide",
+    metaTitle: "CMA Analysis: How to Read a Comparative Market Analysis",
     metaDesc: "How to evaluate a comparative market analysis: which comparables count, how adjustments work, what sale-to-list ratio reveals, and how CMA accuracy compares to Zillow's Zestimate median error rate.",
     answer:
       "A comparative market analysis prices your home from recent sales of genuinely similar nearby properties, adjusted for differences in condition, size, view and lot. Judge one by its comparables and its adjustments, not by its conclusion. For off-market homes Zillow's own published median error rate is about 7.5% — roughly $150,000 on a $2 million San Diego property — which is why a CMA and an automated estimate are not interchangeable.",
@@ -374,7 +374,7 @@ window.JR_ARTICLES = [
     // 17134 Monterey Ridge Way — one of Jean's own 92127 closings, and exactly the
     // master-planned housing stock this article is about. No stock photo needed.
     image: "uploads/articles/mello-roos.jpg",
-    metaTitle: "Mello-Roos in San Diego (92127, 92130, 92131): 2026 Guide",
+    metaTitle: "Mello-Roos in San Diego (92127, 92130, 92131): Buyer Guide",
     metaDesc: "What Mello-Roos costs San Diego buyers in 4S Ranch, Del Sur, Carmel Valley and Pacific Highlands Ranch — typical annual amounts, how it affects mortgage qualification, when it expires, and how to verify a specific parcel before offering.",
     answer:
       "Mello-Roos is a special tax levied by a Community Facilities District to pay for infrastructure in newer California developments. In San Diego's newer master-planned communities — 4S Ranch, Del Sur, Santaluz and Pacific Highlands Ranch — it commonly runs $1,000 to $5,000+ per year on top of your regular property tax, while older Carmel Valley neighborhoods often carry none at all. Because lenders include it in your escrowed payment, it directly reduces how much home you qualify for.",
