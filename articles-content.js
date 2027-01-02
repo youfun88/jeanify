@@ -1099,3 +1099,7 @@ window.JR_ARTICLES = [
     related: ["buying-in-la-jolla", "buying-a-house-in-san-diego"],
   },
 ];
+
+// Newest first everywhere (home page, Resources page, schema, sitemap), so new entries can
+// still be appended above. On the same date, the later entry comes first.
+window.JR_ARTICLES.reverse().sort((a, b) => b.date.localeCompare(a.date));
