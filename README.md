@@ -96,7 +96,7 @@ purpose — those are the structures answer engines extract most reliably.
 
 ### Adding an article
 
-1. Append an entry to `window.JR_ARTICLES` in `articles-content.js` (keep `metaTitle` ≤ 60
+1. Append an entry (with its `date`; the site lists newest first) to `window.JR_ARTICLES` in `articles-content.js` (keep `metaTitle` ≤ 60
    characters), and its Chinese body to `articles-content-zh.js`.
 2. Optionally drop a hero image in `uploads/articles/` and set `image` (omit it and the
    card falls back to a typographic placeholder).
