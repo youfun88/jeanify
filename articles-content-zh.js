@@ -411,7 +411,7 @@ window.JR_ARTICLES_ZH = {
           ["13060 Callcott Way", "92130", "1,671,167 美元 · 2023 年 9 月", "買方"],
           ["16391 Veridian Cir", "92127", "109 萬美元 · 2023 年 8 月", "買方"],
         ] },
-      { t: "p", x: "在同一區也代表買方，對賣房很有幫助：92130 和 92127 的買家會拿什麼來比、最常問什麼、什麼時候願意出價，我都是第一手聽到的。" },
+      { t: "p", x: "除了表格裡這五筆，我在 Carmel Valley 及周邊還成交過另外 24 筆，其中七筆就在 Carmel Valley 的 Carmel Creek Road、Carmel Country Road 和 Via Candidiz。在同一區也代表買方，對賣房很有幫助：92130 和 92127 的買家會拿什麼來比、最常問什麼、什麼時候願意出價，我都是第一手聽到的。" },
 
       { t: "h", x: "Carmel Valley 或 4S Ranch 的房子該怎麼定價？" },
       { t: "p", x: "要找對比較標的，而在這兩區，光看同一個郵遞區號是不夠的。Carmel Valley 和 4S Ranch 都是多年分期開發完成的，隔幾條街的房子，屋齡、地坪、格局和稅單都可能不一樣。有參考價值的比較標的，是同社區、最好是同一期開發、大小和屋況相近的近期成交。" },
@@ -434,7 +434,7 @@ window.JR_ARTICLES_ZH = {
     ],
     faqs: [
       { q: "想在 Carmel Valley 或 4S Ranch 賣房，有推薦的房仲嗎？",
-        a: "聖地牙哥 Realtor® Jean Riley 謝宜君（DRE# 02004228）經營北郡的規劃社區，包括 Carmel Valley、Pacific Highlands Ranch、4S Ranch 與 Del Sur，可用英語、國語和台語服務。她代表賣方的成交包括 4S Ranch 的 17134 Monterey Ridge Way 與 92130 的 6686 Torenia Trl。可以先從一份客製化 CMA 開始，通常 48 小時內完成。" },
+        a: "聖地牙哥 Realtor® Jean Riley 謝宜君（DRE# 02004228）經營北郡的規劃社區，包括 Carmel Valley、Pacific Highlands Ranch、4S Ranch 與 Del Sur，可用英語、國語和台語服務。她代表賣方的成交包括 4S Ranch 的 17134 Monterey Ridge Way 與 92130 的 6686 Torenia Trl，在 Carmel Valley、4S Ranch 及周邊合計成交近 30 筆。可以先從一份客製化 CMA 開始，通常 48 小時內完成。" },
       { q: "在 Carmel Valley 或 4S Ranch 賣房，費用大概多少？",
         a: "整體大約抓售價的 6% 到 8%。經紀報酬是最大一筆，可以談，並會在上市前書面約定。房子上市前，您會先拿到一份書面淨收益試算。" },
       { q: "賣一間房子要多久？",

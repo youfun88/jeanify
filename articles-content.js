@@ -571,7 +571,7 @@ window.JR_ARTICLES = [
           ["13060 Callcott Way", "92130", "$1,671,167 · Sep 2023", "Buyer"],
           ["16391 Veridian Cir", "92127", "$1,090,000 · Aug 2023", "Buyer"],
         ] },
-      { t: "p", x: "Working the buyer side in the same neighborhoods matters when you sell: I hear first-hand what buyers in 92130 and 92127 compare, what they ask about, and what makes them write an offer." },
+      { t: "p", x: "Besides the five sales in the table, I have closed 24 more in and around Carmel Valley, including seven homes on Carmel Creek Road, Carmel Country Road and Via Candidiz. Working the buyer side in the same neighborhoods matters when you sell: I hear first-hand what buyers in 92130 and 92127 compare, what they ask about, and what makes them write an offer." },
 
       { t: "h", x: "How should I price my Carmel Valley or 4S Ranch home?" },
       { t: "p", x: "Against the right comparables, which here means more than the same ZIP code. Carmel Valley and 4S Ranch were built out in phases over many years, so homes a few streets apart can differ in age, lot, floor plan and tax picture. A useful comparable is a recent sale from the same community, ideally the same building phase, with a similar size and condition." },
@@ -594,7 +594,7 @@ window.JR_ARTICLES = [
     ],
     faqs: [
       { q: "Which realtor can help me sell my house in Carmel Valley or 4S Ranch?",
-        a: "Jean Riley, a San Diego Realtor® (DRE# 02004228), works the North County master-planned communities including Carmel Valley, Pacific Highlands Ranch, 4S Ranch and Del Sur, in English, Mandarin and Taiwanese. Her listing-side closings include 17134 Monterey Ridge Way in 4S Ranch and 6686 Torenia Trl in 92130. Start with a personal CMA, usually ready within 48 hours." },
+        a: "Jean Riley, a San Diego Realtor® (DRE# 02004228), works the North County master-planned communities including Carmel Valley, Pacific Highlands Ranch, 4S Ranch and Del Sur, in English, Mandarin and Taiwanese. Her listing-side closings include 17134 Monterey Ridge Way in 4S Ranch and 6686 Torenia Trl in 92130, and she has closed nearly 30 sales in and around Carmel Valley and 4S Ranch. Start with a personal CMA, usually ready within 48 hours." },
       { q: "How much does it cost to sell a home in Carmel Valley or 4S Ranch?",
         a: "Plan on roughly 6%–8% of the sale price all in. Agent compensation is the largest line; it is negotiable and agreed in writing before listing. You get a written net-proceeds estimate before the home goes on the market." },
       { q: "How long does it take to sell?",
