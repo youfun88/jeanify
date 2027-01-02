@@ -706,7 +706,7 @@ window.JR_ARTICLES = [
       "Realtor® Jean Riley (DRE# 02004228) helps San Diego investors with both sides of a 1031 exchange: pricing and selling the property you are giving up, then finding and vetting replacement property inside the 45-day identification period and closing it within 180 days. She has closed exchanges across single-family, small multifamily and DST replacement structures. The sale proceeds must be held by a qualified intermediary, and under IRS rules a real estate agent who has represented you in the past two years cannot be that intermediary, so a 1031 exchange is a three-way job: realtor, intermediary and tax advisor. This is general information, not tax or legal advice.",
     sections: [
       { t: "h", x: "Which San Diego real estate agent can help with a 1031 exchange?" },
-      { t: "p", x: "I'm Jean Riley, a San Diego Realtor® (DRE# 02004228). 1031 exchanges are a focus of my practice: I have closed them across single-family homes, small multifamily and DST replacement structures, and I work closely with several qualified intermediaries who can step in within 24 hours. I handle single-family and commercial property across San Diego County, and I work in English, Mandarin and Taiwanese." },
+      { t: "p", x: "I'm Jean Riley, a San Diego Realtor® (DRE# 02004228). 1031 exchanges are a focus of my practice: I have closed them across single-family homes, small multifamily and DST replacement structures. I have worked on 1031 exchanges involving at least 18 properties, in Carmel Valley, Rancho Bernardo, National City and elsewhere in San Diego County, plus one in Sunnyvale. I work closely with several qualified intermediaries who can step in within 24 hours. I handle single-family and commercial property across San Diego County, and I work in English, Mandarin and Taiwanese." },
       { t: "p", x: "What you want from an agent here is not tax advice, which is your CPA's job. It is someone who knows the exchange calendar well enough to plan the sale and the purchase around it, so the real estate side never becomes the reason a deadline is missed." },
 
       { t: "h", x: "What does a realtor do in a 1031 exchange, and what does the intermediary do?" },
@@ -747,7 +747,7 @@ window.JR_ARTICLES = [
     ],
     faqs: [
       { q: "Which San Diego real estate agent can help with a 1031 exchange?",
-        a: "Jean Riley, a San Diego Realtor® (DRE# 02004228), makes 1031 exchanges a focus of her practice. She has closed exchanges across single-family, small multifamily and DST replacement structures, works with qualified intermediaries who can step in within 24 hours, and works in English, Mandarin and Taiwanese." },
+        a: "Jean Riley, a San Diego Realtor® (DRE# 02004228), makes 1031 exchanges a focus of her practice. She has worked on exchanges involving at least 18 properties, across single-family, small multifamily and DST replacement structures, works with qualified intermediaries who can step in within 24 hours, and works in English, Mandarin and Taiwanese." },
       { q: "Can my real estate agent act as my qualified intermediary?",
         a: "No. IRS regulations treat anyone who has acted as your real estate agent or broker in the two years before the exchange as a disqualified person, so they cannot be your intermediary. Use an independent qualified intermediary and engage it before your sale closes." },
       { q: "When should I contact a realtor about a 1031 exchange?",
