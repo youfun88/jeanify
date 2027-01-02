@@ -125,7 +125,7 @@ window.JR_ARTICLES = [
     updated: "2026-07-20",
     image: "uploads/articles/pre-listing.jpg",
     credit: { name: "Zac Gudakov", url: "https://unsplash.com/@zacgudakov" },
-    metaTitle: "Pre-Listing Home Preparation: Seven-Point Checklist (2026)",
+    metaTitle: "Pre-Listing Home Preparation: Seven-Point Checklist",
     metaDesc: "A seven-point pre-listing preparation framework for San Diego sellers — what to spend, what returns, staging ROI data, and how to sequence the four weeks before your home hits the MLS.",
     answer:
       "Plan to spend 1–3% of your home's value preparing it for market, weighted toward paint, deep cleaning, landscaping and staging — the four items with the most consistent return. Industry data from the Real Estate Staging Association puts average staging spend near $3,800 against materially shorter time on market. Sequence the work over about four weeks so photography happens last, after everything is finished.",
